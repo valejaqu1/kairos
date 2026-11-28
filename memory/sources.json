@@ -18,10 +18,10 @@
   "comuniate": {
     "description": "Previas, alineaciones probables et bajas de LaLiga par jornada, utile pour les matchs espagnols.",
     "first_seen": "2026-10-19",
-    "score": 0.0034,
+    "score": 0.0038,
     "status": "kept",
     "url": "https://www.comuniate.com/",
-    "uses": 20
+    "uses": 21
   },
   "dave-sport": {
     "description": "Aperçus hebdomadaires des blessures et retours pour les 20 clubs de Premier League, utile pour les matchs anglais.",
@@ -74,9 +74,9 @@
   "sports-mole": {
     "description": "Listes de blessures, suspensions et compositions probables de Premier League par journée, utile pour les matchs anglais.",
     "first_seen": "2026-11-20",
-    "score": 0.0073,
-    "status": "test",
+    "score": 0.0026,
+    "status": "kept",
     "url": "https://www.sportsmole.co.uk/football/",
-    "uses": 8
+    "uses": 10
   }
 }

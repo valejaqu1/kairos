@@ -4,7 +4,7 @@
   "bets": [
     {
       "away": "Brentford",
-      "closing_odds": null,
+      "closing_odds": 2.25,
       "home": "Manchester United",
       "kickoff": "2026-11-28T15:00:00Z",
       "league": "Premier League",
@@ -12,14 +12,14 @@
       "odds_sim": 2.16,
       "p_kairos": 0.45,
       "p_market": 0.4218,
-      "payout_cents": null,
+      "payout_cents": 0,
       "selection": "1",
       "stake_cents": 200,
-      "status": "open"
+      "status": "lost"
     },
     {
       "away": "Atlético Madrid",
-      "closing_odds": null,
+      "closing_odds": 6.75,
       "home": "Elche CF",
       "kickoff": "2026-11-28T17:30:00Z",
       "league": "LaLiga",
@@ -124,18 +124,18 @@
     }
   ],
   "clv": {
-    "beats": 14,
-    "total": 21
+    "beats": 15,
+    "total": 23
   },
   "day": 47,
   "death_date": null,
-  "delta_cents": -348,
+  "delta_cents": -548,
   "diploma": null,
   "diploma_day": 56,
   "diploma_in": 9,
-  "equity_cents": 9652,
+  "equity_cents": 9452,
   "generation": 1,
-  "health": 0.804,
+  "health": 0.788,
   "history": [
     {
       "date": "2026-10-13",
@@ -323,11 +323,11 @@
     },
     {
       "date": "2026-11-28",
-      "equity_cents": 9652
+      "equity_cents": 9452
     }
   ],
   "hunger_total_cents": 1150,
-  "last_run": "2026-11-28T12:11:39.642245+00:00",
+  "last_run": "2026-11-28T20:53:29.502197+00:00",
   "lessons": [
     "Le modèle seul fait moins bien que le marché (RPS 0,231 contre 0,193) : ne pas le suivre sans cause vérifiée (16 cas)",
     "Mes ajustements de quelques points au marché ne le battent pas encore (RPS 0,224 contre 0,223, 14 cas) : n'écarte du marché que sur absence confirmée (14 cas)",
@@ -340,11 +340,11 @@
   "mood": "En chasse",
   "name": "Kairos",
   "rank": {
-    "division": null,
-    "next": null,
-    "progress": 1.0,
-    "score": 0.625,
-    "tier": "Platine"
+    "division": "III",
+    "next": "Platine",
+    "progress": 0.5,
+    "score": 0.608,
+    "tier": "Or"
   },
   "sources": [
     {
@@ -364,9 +364,9 @@
     {
       "description": "Previas, alineaciones probables et bajas de LaLiga par jornada, utile pour les matchs espagnols.",
       "id": "comuniate",
-      "score": 0.0034,
+      "score": 0.0038,
       "status": "kept",
-      "uses": 20
+      "uses": 21
     },
     {
       "description": "Aperçus hebdomadaires des blessures et retours pour les 20 clubs de Premier League, utile pour les matchs anglais.",
@@ -413,18 +413,18 @@
     {
       "description": "Listes de blessures, suspensions et compositions probables de Premier League par journée, utile pour les matchs anglais.",
       "id": "sports-mole",
-      "score": 0.0073,
-      "status": "test",
-      "uses": 8
+      "score": 0.0026,
+      "status": "kept",
+      "uses": 10
     }
   ],
   "stats": {
-    "bets": 21,
-    "clv_avg": 0.01399047619047619,
-    "roi": 0.19095238095238096,
+    "bets": 22,
+    "clv_avg": 0.011552173913043478,
+    "roi": 0.1368181818181818,
     "won": 11
   },
-  "streak": 1,
+  "streak": 0,
   "trophies": [
     {
       "date": "2026-10-28",
@@ -462,5 +462,5 @@
       "label": "Diplômé"
     }
   ],
-  "updated_at": "2026-11-28T12:11:39.642245+00:00"
+  "updated_at": "2026-11-28T20:53:29.502197+00:00"
 }
