@@ -463,7 +463,7 @@
   },
   {
     "away": "Brentford",
-    "closing_odds": null,
+    "closing_odds": 2.25,
     "commence_time": "2026-11-28T15:00:00Z",
     "date": "2026-11-28",
     "event_id": "ab87184803a63f7b679f1d12b01c3271",
