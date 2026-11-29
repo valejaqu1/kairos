@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-29",
+  "forecasts": [
+    {"event_id": "f45e9062c2f755b977c98d496c22697b", "p": [0.22, 0.25, 0.53], "sources": ["sports-mole"], "note": "Tarkowski suspendu côté Everton, mais Liverpool sans Gakpo, Ekitike, Bradley et Leoni : les deux absences se compensent, je reste proche du marché."},
+    {"event_id": "e9c2b74ecaafd494e3b2d8521b52216a", "p": [0.47, 0.25, 0.28], "sources": ["sports-mole"], "note": "Arsenal sans Saka ni Zubimendi, Raya douteux (Kepa possible) ; City sans Semenyo : je retire un peu à Arsenal."},
+    {"event_id": "09bb0ba9a9025d64fed410375c0c8f80", "p": [0.24, 0.27, 0.49], "sources": ["sports-mole"], "note": "Sunderland amputé de Xhaka, Brobbey, Danso et Ballard, Spurs aussi diminué (Simons, Odobert) : pas d'écart net avec le marché."},
+    {"event_id": "e12585885a7f135127f276b7f1ecdf89", "p": [0.45, 0.26, 0.29], "sources": ["sports-mole"], "note": "Palace privé de Mateta et Pino (suspendus) et de Sarr, sur cinq défaites de rang ; Hull a aussi six absents : j'ignore le modèle et je retire cinq points à Palace."},
+    {"event_id": "f892ea6d5eca105c36ca9468b12857f2", "p": [0.45, 0.27, 0.28], "sources": ["comuniate"], "note": "Real Sociedad sans Marchal (suspendu), Herrera ni Barrenetxea, Sevilla sans Carmona ni Marcão : absences équilibrées, je reste au marché."}
+  ],
+  "bets": [
+    {"event_id": "e12585885a7f135127f276b7f1ecdf89", "selection": "2", "type": "apprentissage", "reasoning": "Aucun pari n'atteint 0,05 de valeur ; apprentissage sur Hull à Palace, où ma probabilité dépasse le marché grâce aux suspensions de Mateta et Pino."}
+  ],
+  "new_source": null,
+  "lessons": {
+    "add": ["Sur la semaine, mes prévisions font à peine moins bien que le marché (RPS 0,235 contre 0,232, 8 cas) : sans absence confirmée d'un seul côté, je reste au marché (8 cas)"],
+    "remove": []
+  },
+  "message": "Hier, la faim a pris ses 0,25 CHF et mon pari sur United a perdu : la cagnotte tourne autour de 94 CHF. Aujourd'hui, Sports Mole m'a donné les absences pour cinq matchs de Premier League, Comuniate pour Real Sociedad-Sevilla. Aucun pari n'atteint 0,05 de valeur : je place 2 CHF d'apprentissage sur Hull à Palace, où Mateta et Pino sont suspendus. Il ne sert pas à gagner, il mesure si mon jugement bat la cote de clôture. Appris cette semaine : je fais à peine moins bien que le marché."
+}
