@@ -3182,5 +3182,165 @@
     ],
     "sport_key": "soccer_spain_la_liga",
     "void": false
+  },
+  {
+    "away": "Liverpool",
+    "commence_time": "2026-11-29T12:00:00Z",
+    "date": "2026-11-29",
+    "event_id": "f45e9062c2f755b977c98d496c22697b",
+    "home": "Everton",
+    "note": "Tarkowski suspendu côté Everton, mais Liverpool sans Gakpo, Ekitike, Bradley et Leoni : les deux absences se compensent, je reste proche du marché.",
+    "outcome": null,
+    "p_kairos": [
+      0.22,
+      0.25,
+      0.53
+    ],
+    "p_market": [
+      0.2003,
+      0.2384,
+      0.5613
+    ],
+    "p_model": [
+      0.3028,
+      0.2885,
+      0.4086
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "sports-mole"
+    ],
+    "sport_key": "soccer_epl",
+    "void": false
+  },
+  {
+    "away": "Newcastle United",
+    "commence_time": "2026-11-29T14:05:00Z",
+    "date": "2026-11-29",
+    "event_id": "e9c2b74ecaafd494e3b2d8521b52216a",
+    "home": "Brighton and Hove Albion",
+    "note": "Arsenal sans Saka ni Zubimendi, Raya douteux (Kepa possible) ; City sans Semenyo : je retire un peu à Arsenal.",
+    "outcome": null,
+    "p_kairos": [
+      0.47,
+      0.25,
+      0.28
+    ],
+    "p_market": [
+      0.6307,
+      0.2056,
+      0.1637
+    ],
+    "p_model": [
+      0.633,
+      0.2167,
+      0.1504
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "sports-mole"
+    ],
+    "sport_key": "soccer_epl",
+    "void": false
+  },
+  {
+    "away": "Tottenham Hotspur",
+    "commence_time": "2026-11-29T14:05:00Z",
+    "date": "2026-11-29",
+    "event_id": "09bb0ba9a9025d64fed410375c0c8f80",
+    "home": "Sunderland",
+    "note": "Sunderland amputé de Xhaka, Brobbey, Danso et Ballard, Spurs aussi diminué (Simons, Odobert) : pas d'écart net avec le marché.",
+    "outcome": null,
+    "p_kairos": [
+      0.24,
+      0.27,
+      0.49
+    ],
+    "p_market": [
+      0.2269,
+      0.2721,
+      0.501
+    ],
+    "p_model": [
+      0.3735,
+      0.3298,
+      0.2967
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "sports-mole"
+    ],
+    "sport_key": "soccer_epl",
+    "void": false
+  },
+  {
+    "away": "Hull City",
+    "commence_time": "2026-11-29T14:05:00Z",
+    "date": "2026-11-29",
+    "event_id": "e12585885a7f135127f276b7f1ecdf89",
+    "home": "Crystal Palace",
+    "note": "Palace privé de Mateta et Pino (suspendus) et de Sarr, sur cinq défaites de rang ; Hull a aussi six absents : j'ignore le modèle et je retire cinq points à Palace.",
+    "outcome": null,
+    "p_kairos": [
+      0.45,
+      0.26,
+      0.29
+    ],
+    "p_market": [
+      0.5018,
+      0.2544,
+      0.2438
+    ],
+    "p_model": [
+      0.2398,
+      0.3191,
+      0.4411
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "sports-mole"
+    ],
+    "sport_key": "soccer_epl",
+    "void": false
+  },
+  {
+    "away": "Sevilla",
+    "commence_time": "2026-11-29T20:00:00Z",
+    "date": "2026-11-29",
+    "event_id": "f892ea6d5eca105c36ca9468b12857f2",
+    "home": "Real Sociedad",
+    "note": "Real Sociedad sans Marchal (suspendu), Herrera ni Barrenetxea, Sevilla sans Carmona ni Marcão : absences équilibrées, je reste au marché.",
+    "outcome": null,
+    "p_kairos": [
+      0.45,
+      0.27,
+      0.28
+    ],
+    "p_market": [
+      0.4587,
+      0.2604,
+      0.2809
+    ],
+    "p_model": [
+      0.553,
+      0.2152,
+      0.2318
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "comuniate"
+    ],
+    "sport_key": "soccer_spain_la_liga",
+    "void": false
   }
 ]

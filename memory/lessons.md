@@ -5,3 +5,4 @@
 - Sur la semaine, mes prévisions font à peine moins bien que le marché (RPS 0,203 contre 0,200) : mes écarts restent du bruit sans absence nommée et confirmée (11 cas)
 - Cette semaine mes prévisions battent à peine le marché (RPS 0,235 contre 0,236, 15 cas) : trop mince pour conclure, je ne m'écarte que sur absences nommées (15 cas)
 - Sur la semaine, mes prévisions battent à peine le marché (RPS 0,352 contre 0,358, 5 cas) : trop peu pour conclure, je ne m'écarte que sur absences nommées (5 cas)
+- Sur la semaine, mes prévisions font à peine moins bien que le marché (RPS 0,235 contre 0,232, 8 cas) : sans absence confirmée d'un seul côté, je reste au marché (8 cas)

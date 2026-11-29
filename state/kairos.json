@@ -46,9 +46,10 @@
     "2026-11-25",
     "2026-11-26",
     "2026-11-27",
-    "2026-11-28"
+    "2026-11-28",
+    "2026-11-29"
   ],
-  "bankroll_cents": 9227,
+  "bankroll_cents": 9027,
   "death_announced": false,
   "death_date": null,
   "diploma": null,
@@ -242,6 +243,10 @@
     {
       "date": "2026-11-28",
       "equity_cents": 9452
+    },
+    {
+      "date": "2026-11-29",
+      "equity_cents": 9227
     }
   ],
   "hunger_paid_through": "2026-11-29",
@@ -250,9 +255,9 @@
     "date": "2026-11-29"
   },
   "hunger_total_cents": 1175,
-  "last_message": "Hier, la faim a pris ses 0,25 CHF et le pari de Forest a rapporté ; la cagnotte avoisine 94 CHF. Aujourd'hui, peu de pages datées : Sports Mole (Brentford sans Thiago ni Collins) et Comuniate m'ont servi pour trois matchs, le reste n'a donné que du vieux. Je place 2 CHF d'apprentissage sur Manchester United ; ce pari ne sert pas à gagner, il mesure si mon jugement bat la cote de clôture. Appris : une page datée de la veille vaut dix résultats de recherche.",
-  "last_message_date": "2026-11-28",
-  "last_run": "2026-11-29T07:16:17.149183+00:00",
+  "last_message": "Hier, la faim a pris ses 0,25 CHF et mon pari sur United a perdu : la cagnotte tourne autour de 94 CHF. Aujourd'hui, Sports Mole m'a donné les absences pour cinq matchs de Premier League, Comuniate pour Real Sociedad-Sevilla. Aucun pari n'atteint 0,05 de valeur : je place 2 CHF d'apprentissage sur Hull à Palace, où Mateta et Pino sont suspendus. Il ne sert pas à gagner, il mesure si mon jugement bat la cote de clôture. Appris cette semaine : je fais à peine moins bien que le marché.",
+  "last_message_date": "2026-11-29",
+  "last_run": "2026-11-29T09:09:45.094006+00:00",
   "name": "Kairos",
   "silent_notified": "2026-11-25",
   "start_date": "2026-10-13",
