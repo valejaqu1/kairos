@@ -3190,7 +3190,7 @@
     "event_id": "f45e9062c2f755b977c98d496c22697b",
     "home": "Everton",
     "note": "Tarkowski suspendu côté Everton, mais Liverpool sans Gakpo, Ekitike, Bradley et Leoni : les deux absences se compensent, je reste proche du marché.",
-    "outcome": null,
+    "outcome": 1,
     "p_kairos": [
       0.22,
       0.25,
@@ -3206,9 +3206,9 @@
       0.2885,
       0.4086
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.16465,
+    "rps_market": 0.177589,
+    "rps_model": 0.129362,
     "sources": [
       "sports-mole"
     ],
@@ -3222,7 +3222,7 @@
     "event_id": "e9c2b74ecaafd494e3b2d8521b52216a",
     "home": "Brighton and Hove Albion",
     "note": "Arsenal sans Saka ni Zubimendi, Raya douteux (Kepa possible) ; City sans Semenyo : je retire un peu à Arsenal.",
-    "outcome": null,
+    "outcome": 2,
     "p_kairos": [
       0.47,
       0.25,
@@ -3238,9 +3238,9 @@
       0.2167,
       0.1504
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.36965,
+    "rps_market": 0.54859,
+    "rps_model": 0.56134,
     "sources": [
       "sports-mole"
     ],
@@ -3254,7 +3254,7 @@
     "event_id": "09bb0ba9a9025d64fed410375c0c8f80",
     "home": "Sunderland",
     "note": "Sunderland amputé de Xhaka, Brobbey, Danso et Ballard, Spurs aussi diminué (Simons, Odobert) : pas d'écart net avec le marché.",
-    "outcome": null,
+    "outcome": 2,
     "p_kairos": [
       0.24,
       0.27,
@@ -3270,9 +3270,9 @@
       0.3298,
       0.2967
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.15885,
+    "rps_market": 0.150242,
+    "rps_model": 0.317067,
     "sources": [
       "sports-mole"
     ],
@@ -3286,7 +3286,7 @@
     "event_id": "e12585885a7f135127f276b7f1ecdf89",
     "home": "Crystal Palace",
     "note": "Palace privé de Mateta et Pino (suspendus) et de Sarr, sur cinq défaites de rang ; Hull a aussi six absents : j'ignore le modèle et je retire cinq points à Palace.",
-    "outcome": null,
+    "outcome": 2,
     "p_kairos": [
       0.45,
       0.26,
@@ -3302,9 +3302,9 @@
       0.3191,
       0.4411
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.3533,
+    "rps_market": 0.411821,
+    "rps_model": 0.184937,
     "sources": [
       "sports-mole"
     ],
