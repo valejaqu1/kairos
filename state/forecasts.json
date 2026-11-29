@@ -3034,7 +3034,7 @@
     "event_id": "40236ab976955345ebd1edb72abf6b22",
     "home": "Elche CF",
     "note": "Cuti Romero (Atlético) pointe vers une absence à Elche selon Comuniate, Sørloth est blessé aussi : je décale d'un demi-point vers Elche, sans plus.",
-    "outcome": null,
+    "outcome": 2,
     "p_kairos": [
       0.145,
       0.195,
@@ -3046,8 +3046,8 @@
       0.6747
     ],
     "p_model": null,
-    "rps_kairos": null,
-    "rps_market": null,
+    "rps_kairos": 0.068312,
+    "rps_market": 0.06205,
     "rps_model": null,
     "sources": [
       "comuniate"
@@ -3158,7 +3158,7 @@
     "event_id": "33d92dabbd2606dfe9d31058f7b20cc8",
     "home": "Málaga",
     "note": "L'Athletic est privé de Guruzeta, Egiluz, Hierro, Vivian et Sannadi mais Málaga a aussi Lobete et Garrido out : le marché les intègre, je reste à son niveau.",
-    "outcome": null,
+    "outcome": 2,
     "p_kairos": [
       0.2,
       0.25,
@@ -3174,9 +3174,9 @@
       0.3012,
       0.4867
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.12125,
+    "rps_market": 0.113246,
+    "rps_model": 0.154232,
     "sources": [
       "comuniate"
     ],
