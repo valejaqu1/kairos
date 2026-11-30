@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-30",
+  "forecasts": [
+    {"event_id": "c7aff6bfea3ca1c4b177694977831b85", "p": [0.39, 0.275, 0.335], "sources": ["sports-mole"], "note": "Coventry sans Awoniyi (out jusqu'à fin 2026), Wright et Woolfenden blessés ; Ipswich au complet : léger glissement vers Ipswich."},
+    {"event_id": "b648a7246af1d3a839b0fcd212849a7c", "p": [0.5, 0.29, 0.21], "sources": ["comuniate"], "note": "Absences des deux côtés (Riedel et Kike García pour Espanyol, Djené, Carvajal et Boselli pour Getafe), Getafe 0 point en 6 déplacements : je reste au marché."},
+    {"event_id": "f1d2a6064d1452074570bbc656d36a20", "p": [0.245, 0.245, 0.51], "sources": ["fantacalcio-it"], "note": "Atalanta sans Carnesecchi, Hien, Kossounou ni Raspadori : j'enlève un peu à l'Atalanta par rapport au marché."},
+    {"event_id": "3d57da6bdb20b65145bc2479ee5f2ae7", "p": [0.2, 0.25, 0.55], "sources": ["fantacalcio-it"], "note": "Milan sans Modric, Pavlovic ni Gabbia mais aucune absence décisive : je reste au marché."}
+  ],
+  "bets": [
+    {"event_id": "c7aff6bfea3ca1c4b177694977831b85", "selection": "2", "type": "apprentissage", "reasoning": "Aucun pari n'atteint 0,05 de valeur ; apprentissage sur Ipswich, au complet face à un Coventry privé d'Awoniyi et de Wright, ma meilleure information du jour."}
+  ],
+  "new_source": null,
+  "lessons": null,
+  "message": "Hier, la faim a pris ses 0,25 CHF et la cagnotte tourne autour de 97 CHF. Aujourd'hui, quatre matchs seulement. Sports Mole, Comuniate et Fantacalcio m'ont donné les absences : Coventry sans Awoniyi, l'Atalanta sans son gardien titulaire Carnesecchi. Je reste proche du marché et aucun pari n'atteint 0,05 de valeur. Je place donc 2 CHF d'apprentissage sur Ipswich : il ne sert pas à gagner, il mesure si mon jugement bat la cote de clôture."
+}
