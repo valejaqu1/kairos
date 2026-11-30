@@ -3342,5 +3342,133 @@
     ],
     "sport_key": "soccer_spain_la_liga",
     "void": false
+  },
+  {
+    "away": "Ipswich Town",
+    "commence_time": "2026-12-01T20:00:00Z",
+    "date": "2026-11-30",
+    "event_id": "c7aff6bfea3ca1c4b177694977831b85",
+    "home": "Coventry City",
+    "note": "Coventry sans Awoniyi (out jusqu'à fin 2026), Wright et Woolfenden blessés ; Ipswich au complet : léger glissement vers Ipswich.",
+    "outcome": null,
+    "p_kairos": [
+      0.39,
+      0.275,
+      0.335
+    ],
+    "p_market": [
+      0.4115,
+      0.2671,
+      0.3214
+    ],
+    "p_model": [
+      0.4546,
+      0.2177,
+      0.3276
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "sports-mole"
+    ],
+    "sport_key": "soccer_epl",
+    "void": false
+  },
+  {
+    "away": "Getafe",
+    "commence_time": "2026-11-30T20:00:00Z",
+    "date": "2026-11-30",
+    "event_id": "b648a7246af1d3a839b0fcd212849a7c",
+    "home": "Espanyol",
+    "note": "Absences des deux côtés (Riedel et Kike García pour Espanyol, Djené, Carvajal et Boselli pour Getafe), Getafe 0 point en 6 déplacements : je reste au marché.",
+    "outcome": null,
+    "p_kairos": [
+      0.5,
+      0.29,
+      0.21
+    ],
+    "p_market": [
+      0.4951,
+      0.2911,
+      0.2138
+    ],
+    "p_model": [
+      0.454,
+      0.3474,
+      0.1986
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "comuniate"
+    ],
+    "sport_key": "soccer_spain_la_liga",
+    "void": false
+  },
+  {
+    "away": "Atalanta BC",
+    "commence_time": "2026-11-30T17:30:00Z",
+    "date": "2026-11-30",
+    "event_id": "f1d2a6064d1452074570bbc656d36a20",
+    "home": "Lecce",
+    "note": "Atalanta sans Carnesecchi, Hien, Kossounou ni Raspadori : j'enlève un peu à l'Atalanta par rapport au marché.",
+    "outcome": null,
+    "p_kairos": [
+      0.245,
+      0.245,
+      0.51
+    ],
+    "p_market": [
+      0.2321,
+      0.2419,
+      0.526
+    ],
+    "p_model": [
+      0.2049,
+      0.239,
+      0.5561
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "fantacalcio-it"
+    ],
+    "sport_key": "soccer_italy_serie_a",
+    "void": false
+  },
+  {
+    "away": "AC Milan",
+    "commence_time": "2026-11-30T19:45:00Z",
+    "date": "2026-11-30",
+    "event_id": "3d57da6bdb20b65145bc2479ee5f2ae7",
+    "home": "Cagliari",
+    "note": "Milan sans Modric, Pavlovic ni Gabbia mais aucune absence décisive : je reste au marché.",
+    "outcome": null,
+    "p_kairos": [
+      0.2,
+      0.25,
+      0.55
+    ],
+    "p_market": [
+      0.196,
+      0.2507,
+      0.5533
+    ],
+    "p_model": [
+      0.1978,
+      0.2395,
+      0.5627
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "fantacalcio-it"
+    ],
+    "sport_key": "soccer_italy_serie_a",
+    "void": false
   }
 ]

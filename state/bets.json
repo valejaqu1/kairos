@@ -502,5 +502,26 @@
     "sport_key": "soccer_epl",
     "stake_cents": 200,
     "status": "won"
+  },
+  {
+    "away": "Ipswich Town",
+    "closing_odds": null,
+    "commence_time": "2026-12-01T20:00:00Z",
+    "date": "2026-11-30",
+    "event_id": "c7aff6bfea3ca1c4b177694977831b85",
+    "home": "Coventry City",
+    "id": "2026-11-30-c7aff6bfea3ca1c4b177694977831b85-2",
+    "kind": "apprentissage",
+    "odds_median": 2.9,
+    "odds_sim": 2.75,
+    "p_kairos": 0.335,
+    "p_market": 0.3214,
+    "payout_cents": null,
+    "reasoning": "Aucun pari n'atteint 0,05 de valeur ; apprentissage sur Ipswich, au complet face à un Coventry privé d'Awoniyi et de Wright, ma meilleure information du jour.",
+    "selection": "2",
+    "settled_date": null,
+    "sport_key": "soccer_epl",
+    "stake_cents": 200,
+    "status": "open"
   }
 ]
