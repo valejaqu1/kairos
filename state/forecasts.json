@@ -3414,7 +3414,7 @@
     "event_id": "f1d2a6064d1452074570bbc656d36a20",
     "home": "Lecce",
     "note": "Atalanta sans Carnesecchi, Hien, Kossounou ni Raspadori : j'enlève un peu à l'Atalanta par rapport au marché.",
-    "outcome": null,
+    "outcome": 2,
     "p_kairos": [
       0.245,
       0.245,
@@ -3430,9 +3430,9 @@
       0.239,
       0.5561
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.150062,
+    "rps_market": 0.139273,
+    "rps_model": 0.119516,
     "sources": [
       "fantacalcio-it"
     ],
