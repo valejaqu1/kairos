@@ -18,10 +18,10 @@
   "comuniate": {
     "description": "Previas, alineaciones probables et bajas de LaLiga par jornada, utile pour les matchs espagnols.",
     "first_seen": "2026-10-19",
-    "score": 0.0029,
+    "score": 0.0027,
     "status": "kept",
     "url": "https://www.comuniate.com/",
-    "uses": 24
+    "uses": 25
   },
   "dave-sport": {
     "description": "Aperçus hebdomadaires des blessures et retours pour les 20 clubs de Premier League, utile pour les matchs anglais.",
@@ -34,10 +34,10 @@
   "fantacalcio-it": {
     "description": "Probabili formazioni Serie A par journée, indisponibili et squalifiés ; utile pour les matchs italiens.",
     "first_seen": "2026-11-02",
-    "score": -0.0049,
+    "score": -0.0044,
     "status": "test",
     "url": "https://www.fantacalcio.it/probabili-formazioni-serie-a",
-    "uses": 5
+    "uses": 6
   },
   "fantacalcio-online": {
     "description": "Indisponibles et probabili formazioni Serie A par journée ; pas de données utiles pour les matchs du jour, à tester sur les prochaines journées.",

@@ -523,5 +523,26 @@
     "sport_key": "soccer_epl",
     "stake_cents": 200,
     "status": "open"
+  },
+  {
+    "away": "Leeds United",
+    "closing_odds": null,
+    "commence_time": "2026-12-02T19:30:00Z",
+    "date": "2026-12-01",
+    "event_id": "10abd18165c999264777913e42c9f96c",
+    "home": "Manchester City",
+    "id": "2026-12-01-10abd18165c999264777913e42c9f96c-1",
+    "kind": "apprentissage",
+    "odds_median": 1.62,
+    "odds_sim": 1.54,
+    "p_kairos": 0.62,
+    "p_market": 0.6002,
+    "payout_cents": null,
+    "reasoning": "Pas de valeur à 0,05 ; pari d'apprentissage sur Manchester City, où mon écart repose sur le coup dur annoncé chez Leeds, mon information la plus solide du jour.",
+    "selection": "1",
+    "settled_date": null,
+    "sport_key": "soccer_epl",
+    "stake_cents": 200,
+    "status": "open"
   }
 ]
