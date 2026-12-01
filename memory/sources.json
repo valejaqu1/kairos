@@ -34,10 +34,10 @@
   "fantacalcio-it": {
     "description": "Probabili formazioni Serie A par journée, indisponibili et squalifiés ; utile pour les matchs italiens.",
     "first_seen": "2026-11-02",
-    "score": -0.0034,
+    "score": -0.0049,
     "status": "test",
     "url": "https://www.fantacalcio.it/probabili-formazioni-serie-a",
-    "uses": 4
+    "uses": 5
   },
   "fantacalcio-online": {
     "description": "Indisponibles et probabili formazioni Serie A par journée ; pas de données utiles pour les matchs du jour, à tester sur les prochaines journées.",

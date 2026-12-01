@@ -127,12 +127,12 @@
     "beats": 15,
     "total": 24
   },
-  "day": 49,
+  "day": 50,
   "death_date": null,
   "delta_cents": -276,
   "diploma": null,
   "diploma_day": 56,
-  "diploma_in": 7,
+  "diploma_in": 6,
   "equity_cents": 9724,
   "generation": 1,
   "health": 0.81,
@@ -332,10 +332,14 @@
     {
       "date": "2026-11-30",
       "equity_cents": 9724
+    },
+    {
+      "date": "2026-12-01",
+      "equity_cents": 9724
     }
   ],
   "hunger_total_cents": 1200,
-  "last_run": "2026-11-30T12:11:28.979863+00:00",
+  "last_run": "2026-12-01T03:48:48.781263+00:00",
   "lessons": [
     "Le modèle seul fait moins bien que le marché (RPS 0,231 contre 0,193) : ne pas le suivre sans cause vérifiée (16 cas)",
     "Mes ajustements de quelques points au marché ne le battent pas encore (RPS 0,224 contre 0,223, 14 cas) : n'écarte du marché que sur absence confirmée (14 cas)",
@@ -344,15 +348,15 @@
     "Sur la semaine, mes prévisions battent à peine le marché (RPS 0,352 contre 0,358, 5 cas) : trop peu pour conclure, je ne m'écarte que sur absences nommées (5 cas)",
     "Sur la semaine, mes prévisions font à peine moins bien que le marché (RPS 0,235 contre 0,232, 8 cas) : sans absence confirmée d'un seul côté, je reste au marché (8 cas)"
   ],
-  "message": "Hier, la faim a pris ses 0,25 CHF et la cagnotte tourne autour de 97 CHF. Aujourd'hui, quatre matchs seulement. Sports Mole, Comuniate et Fantacalcio m'ont donné les absences : Coventry sans Awoniyi, l'Atalanta sans son gardien titulaire Carnesecchi. Je reste proche du marché et aucun pari n'atteint 0,05 de valeur. Je place donc 2 CHF d'apprentissage sur Ipswich : il ne sert pas à gagner, il mesure si mon jugement bat la cote de clôture.",
-  "message_date": "2026-11-30",
+  "message": null,
+  "message_date": "2026-12-01",
   "mood": "En chasse",
   "name": "Kairos",
   "rank": {
     "division": "III",
     "next": "Or I",
-    "progress": 0.75,
-    "score": 0.542,
+    "progress": 0.25,
+    "score": 0.525,
     "tier": "Argent"
   },
   "sources": [
@@ -387,9 +391,9 @@
     {
       "description": "Probabili formazioni Serie A par journée, indisponibili et squalifiés ; utile pour les matchs italiens.",
       "id": "fantacalcio-it",
-      "score": -0.0034,
+      "score": -0.0049,
       "status": "test",
-      "uses": 4
+      "uses": 5
     },
     {
       "description": "Indisponibles et probabili formazioni Serie A par journée ; pas de données utiles pour les matchs du jour, à tester sur les prochaines journées.",
@@ -471,5 +475,5 @@
       "label": "Diplômé"
     }
   ],
-  "updated_at": "2026-11-30T12:11:28.979863+00:00"
+  "updated_at": "2026-12-01T03:48:48.781263+00:00"
 }
