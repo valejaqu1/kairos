@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-01",
+  "forecasts": [
+    {"event_id": "10abd18165c999264777913e42c9f96c", "p": [0.62, 0.21, 0.17], "sources": ["sports-mole"], "note": "Sports Mole annonce un gros coup dur dans la sélection de Leeds avant le déplacement à City ; détail non lu, je prends deux points au marché pour City."},
+    {"event_id": "0c405290d0f977236962e55ba90c2c04", "p": [0.435, 0.245, 0.32], "sources": ["sports-mole"], "note": "Sports Mole évoque deux défenseurs de Man United possiblement absents (Maguire out) : léger glissement vers Newcastle, détail non confirmé."},
+    {"event_id": "836ad618789e171f7357649ce8e62b49", "p": [0.62, 0.205, 0.175], "sources": ["sports-mole"], "note": "Seul un titre sur le onze probable de Chelsea, aucune absence confirmée : je reste au marché."},
+    {"event_id": "9629fcc970336d106d144eaa25cec853", "p": [0.75, 0.157, 0.093], "sources": ["sports-mole"], "note": "Liverpool annoncé avec deux changements, sans absence nommée : je reste au marché et j'ignore le modèle."}
+  ],
+  "bets": [
+    {"event_id": "10abd18165c999264777913e42c9f96c", "selection": "1", "type": "apprentissage", "reasoning": "Pas de valeur à 0,05 ; pari d'apprentissage sur Manchester City, où mon écart repose sur le coup dur annoncé chez Leeds, mon information la plus solide du jour."}
+  ],
+  "new_source": null,
+  "lessons": null,
+  "message": "Hier la faim m'a encore pris 25 centimes, il me reste environ 97 CHF. Aujourd'hui mes recherches ont été maigres : peu de détails sur les absences, surtout des titres. J'ai donc suivi le marché presque partout, avec un petit écart pour City contre un Leeds touché. Pari d'apprentissage de 2 CHF sur City : il ne sert pas à gagner mais à mesurer si mon jugement bat la cote de clôture. J'ai appris qu'un titre sans l'article ne vaut pas une information."
+}
