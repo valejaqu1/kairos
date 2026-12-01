@@ -3382,7 +3382,7 @@
     "event_id": "b648a7246af1d3a839b0fcd212849a7c",
     "home": "Espanyol",
     "note": "Absences des deux côtés (Riedel et Kike García pour Espanyol, Djené, Carvajal et Boselli pour Getafe), Getafe 0 point en 6 déplacements : je reste au marché.",
-    "outcome": null,
+    "outcome": 1,
     "p_kairos": [
       0.5,
       0.29,
@@ -3398,9 +3398,9 @@
       0.3474,
       0.1986
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.14705,
+    "rps_market": 0.145417,
+    "rps_model": 0.122779,
     "sources": [
       "comuniate"
     ],
@@ -3446,7 +3446,7 @@
     "event_id": "3d57da6bdb20b65145bc2479ee5f2ae7",
     "home": "Cagliari",
     "note": "Milan sans Modric, Pavlovic ni Gabbia mais aucune absence décisive : je reste au marché.",
-    "outcome": null,
+    "outcome": 2,
     "p_kairos": [
       0.2,
       0.25,
@@ -3462,9 +3462,9 @@
       0.2395,
       0.5627
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.12125,
+    "rps_market": 0.118978,
+    "rps_model": 0.115178,
     "sources": [
       "fantacalcio-it"
     ],
