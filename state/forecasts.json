@@ -3350,7 +3350,7 @@
     "event_id": "c7aff6bfea3ca1c4b177694977831b85",
     "home": "Coventry City",
     "note": "Coventry sans Awoniyi (out jusqu'à fin 2026), Wright et Woolfenden blessés ; Ipswich au complet : léger glissement vers Ipswich.",
-    "outcome": null,
+    "outcome": 0,
     "p_kairos": [
       0.39,
       0.275,
@@ -3366,9 +3366,9 @@
       0.2177,
       0.3276
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.242162,
+    "rps_market": 0.224815,
+    "rps_model": 0.202424,
     "sources": [
       "sports-mole"
     ],
