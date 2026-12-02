@@ -526,7 +526,7 @@
   },
   {
     "away": "Leeds United",
-    "closing_odds": null,
+    "closing_odds": 1.57,
     "commence_time": "2026-12-02T19:30:00Z",
     "date": "2026-12-01",
     "event_id": "10abd18165c999264777913e42c9f96c",
