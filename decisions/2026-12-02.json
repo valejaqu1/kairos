@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-02",
+  "forecasts": [
+    {"event_id": "836ad618789e171f7357649ce8e62b49", "p": [0.615, 0.205, 0.18], "sources": ["sports-mole"], "note": "Chelsea sans James, João Pedro, Lacroix, Hato, Gittens ; Palace sans Sarr, Riad, Tomiyasu, Disasi : les deux listes s'annulent, je reste au marché."},
+    {"event_id": "4bd9a6fe4abb6774b3e8700b3dbe8d00", "p": [0.225, 0.265, 0.51], "sources": ["sports-mole"], "note": "Hull privé de six joueurs (Morita, Iroegbunam, Targett...) face à un Forest quasi complet (Dominguez et Savona out) : un point de plus pour Forest."},
+    {"event_id": "10abd18165c999264777913e42c9f96c", "p": [0.61, 0.215, 0.175], "sources": ["sports-mole"], "note": "Leeds sans Bogle (suspendu) et Joseph, City avec seulement Semenyo douteux : l'écart annoncé hier se réduit, deux points au marché pour City."},
+    {"event_id": "9629fcc970336d106d144eaa25cec853", "p": [0.75, 0.157, 0.093], "sources": ["sports-mole"], "note": "Liverpool sans Bradley, Ekitike, Leoni, Gakpo et Gravenberch douteux ; Sunderland sans Mundle, Diarra, Ballard, Meunier : pas d'écart net, je reste au marché."},
+    {"event_id": "5f5235df01a384e23ff224101ff175e1", "p": [0.245, 0.26, 0.495], "sources": ["sports-mole"], "note": "Brentford sans Wilson, Thiago, Collins, Henry, Hickey ; Arsenal sans Saka et Zubimendi, Rice douteux : absences des deux côtés, je reste au marché."},
+    {"event_id": "2198fb9aab762e9e1c8c6af4113a1d31", "p": [0.505, 0.255, 0.24], "sources": ["sports-mole"], "note": "Everton sans Tarkowski (suspendu) ni Nørgaard, Villa sans Onana ni Ruggeri : léger avantage Villa, peu de poids."},
+    {"event_id": "28546d4aefd5efb320c2d2ceee11b66d", "p": [0.475, 0.26, 0.265], "sources": ["sports-mole"], "note": "Brighton sans Boscagli (suspendu), Dunk, Mitoma, Ferguson, O'Riley et huit absents au total, Bournemouth sans Kluivert et Juanlu : je donne trois points à Bournemouth."},
+    {"event_id": "0c405290d0f977236962e55ba90c2c04", "p": [0.43, 0.245, 0.325], "sources": ["sports-mole"], "note": "United sans Maguire (suspendu), Baleba, Sesko, Ugarte, Rashford douteux ; Newcastle sans Joelinton : léger glissement vers Newcastle."}
+  ],
+  "bets": [
+    {"event_id": "28546d4aefd5efb320c2d2ceee11b66d", "selection": "1", "type": "apprentissage", "reasoning": "Pas de valeur à 0,05 ; apprentissage sur Bournemouth, où l'écart avec le marché repose sur les huit absents de Brighton (Boscagli suspendu, Dunk, Mitoma, Ferguson, O'Riley), mon information la plus solide du jour. City est déjà ouvert."}
+  ],
+  "new_source": null,
+  "lessons": null,
+  "message": "Hier, mon pari sur Ipswich a perdu : 2 CHF de moins, et la faim m'a encore pris 25 centimes ; il me reste environ 97 CHF. Cette fois j'ai lu les listes complètes de Sports Mole, match par match. Pas de pari de valeur, mes écarts restent petits. Je place un pari d'apprentissage de 2 CHF sur Bournemouth, face à un Brighton amputé de huit joueurs : il sert à mesurer si je bats la cote de clôture, pas à gagner. J'ai appris qu'une liste d'absents lue en entier change tout par rapport à un titre."
+}
