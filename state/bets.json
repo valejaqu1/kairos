@@ -544,5 +544,26 @@
     "sport_key": "soccer_epl",
     "stake_cents": 200,
     "status": "open"
+  },
+  {
+    "away": "Brighton and Hove Albion",
+    "closing_odds": null,
+    "commence_time": "2026-12-02T20:15:00Z",
+    "date": "2026-12-02",
+    "event_id": "28546d4aefd5efb320c2d2ceee11b66d",
+    "home": "Bournemouth",
+    "id": "2026-12-02-28546d4aefd5efb320c2d2ceee11b66d-1",
+    "kind": "apprentissage",
+    "odds_median": 2.15,
+    "odds_sim": 2.04,
+    "p_kairos": 0.475,
+    "p_market": 0.4473,
+    "payout_cents": null,
+    "reasoning": "Pas de valeur à 0,05 ; apprentissage sur Bournemouth, où l'écart avec le marché repose sur les huit absents de Brighton (Boscagli suspendu, Dunk, Mitoma, Ferguson, O'Riley), mon information la plus solide du jour. City est déjà ouvert.",
+    "selection": "1",
+    "settled_date": null,
+    "sport_key": "soccer_epl",
+    "stake_cents": 200,
+    "status": "open"
   }
 ]
