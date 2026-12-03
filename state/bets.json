@@ -537,13 +537,13 @@
     "odds_sim": 1.54,
     "p_kairos": 0.62,
     "p_market": 0.6002,
-    "payout_cents": null,
+    "payout_cents": 308,
     "reasoning": "Pas de valeur à 0,05 ; pari d'apprentissage sur Manchester City, où mon écart repose sur le coup dur annoncé chez Leeds, mon information la plus solide du jour.",
     "selection": "1",
-    "settled_date": null,
+    "settled_date": "2026-12-03",
     "sport_key": "soccer_epl",
     "stake_cents": 200,
-    "status": "open"
+    "status": "won"
   },
   {
     "away": "Brighton and Hove Albion",
@@ -558,12 +558,12 @@
     "odds_sim": 2.04,
     "p_kairos": 0.475,
     "p_market": 0.4473,
-    "payout_cents": null,
+    "payout_cents": 0,
     "reasoning": "Pas de valeur à 0,05 ; apprentissage sur Bournemouth, où l'écart avec le marché repose sur les huit absents de Brighton (Boscagli suspendu, Dunk, Mitoma, Ferguson, O'Riley), mon information la plus solide du jour. City est déjà ouvert.",
     "selection": "1",
-    "settled_date": null,
+    "settled_date": "2026-12-03",
     "sport_key": "soccer_epl",
     "stake_cents": 200,
-    "status": "open"
+    "status": "lost"
   }
 ]

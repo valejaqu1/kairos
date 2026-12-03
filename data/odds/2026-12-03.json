@@ -1,0 +1,97 @@
+{
+  "events": [
+    {
+      "away": "Fulham",
+      "commence_time": "2026-12-03T20:00:00Z",
+      "event_id": "0c1ccc010b185ada698661a21316696c",
+      "home": "Tottenham Hotspur",
+      "median": {
+        "1": 1.77,
+        "2": 4.65,
+        "X": 3.7
+      },
+      "n_books": 24,
+      "p_market": [
+        0.5486,
+        0.2527,
+        0.1987
+      ],
+      "sim": {
+        "1": 1.68,
+        "2": 4.42,
+        "X": 3.52
+      },
+      "sport_key": "soccer_epl"
+    },
+    {
+      "away": "Espanyol",
+      "commence_time": "2026-12-04T20:00:00Z",
+      "event_id": "ae879dadcd548f1a496b6751b4d85bff",
+      "home": "Alavés",
+      "median": {
+        "1": 1.95,
+        "2": 4.09,
+        "X": 3.4
+      },
+      "n_books": 21,
+      "p_market": [
+        0.4958,
+        0.2765,
+        0.2277
+      ],
+      "sim": {
+        "1": 1.85,
+        "2": 3.89,
+        "X": 3.23
+      },
+      "sport_key": "soccer_spain_la_liga"
+    },
+    {
+      "away": "AS Roma",
+      "commence_time": "2026-12-04T19:45:00Z",
+      "event_id": "7a3763ed676aa657abff78f841bb851c",
+      "home": "Bologna",
+      "median": {
+        "1": 4.75,
+        "2": 1.68,
+        "X": 4.05
+      },
+      "n_books": 25,
+      "p_market": [
+        0.1931,
+        0.2285,
+        0.5784
+      ],
+      "sim": {
+        "1": 4.51,
+        "2": 1.6,
+        "X": 3.85
+      },
+      "sport_key": "soccer_italy_serie_a"
+    },
+    {
+      "away": "SC Paderborn",
+      "commence_time": "2026-12-04T19:30:00Z",
+      "event_id": "4535d59d6670cc8342d5e6b40ce76fb4",
+      "home": "Bayern Munich",
+      "median": {
+        "1": 1.17,
+        "2": 12.0,
+        "X": 8.83
+      },
+      "n_books": 23,
+      "p_market": [
+        0.8421,
+        0.0921,
+        0.0658
+      ],
+      "sim": {
+        "1": 1.11,
+        "2": 11.4,
+        "X": 8.39
+      },
+      "sport_key": "soccer_germany_bundesliga"
+    }
+  ],
+  "fetched_at": "2026-12-03T07:16:16.447084+00:00"
+}

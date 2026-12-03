@@ -3478,7 +3478,7 @@
     "event_id": "836ad618789e171f7357649ce8e62b49",
     "home": "Chelsea",
     "note": "Chelsea sans James, João Pedro, Lacroix, Hato, Gittens ; Palace sans Sarr, Riad, Tomiyasu, Disasi : les deux listes s'annulent, je reste au marché.",
-    "outcome": null,
+    "outcome": 0,
     "p_kairos": [
       0.615,
       0.205,
@@ -3494,9 +3494,9 @@
       0.1997,
       0.1643
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.090313,
+    "rps_market": 0.089245,
+    "rps_model": 0.079745,
     "sources": [
       "sports-mole"
     ],
@@ -3510,7 +3510,7 @@
     "event_id": "4bd9a6fe4abb6774b3e8700b3dbe8d00",
     "home": "Hull City",
     "note": "Hull privé de six joueurs (Morita, Iroegbunam, Targett...) face à un Forest quasi complet (Dominguez et Savona out) : un point de plus pour Forest.",
-    "outcome": null,
+    "outcome": 1,
     "p_kairos": [
       0.225,
       0.265,
@@ -3526,9 +3526,9 @@
       0.3039,
       0.2181
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.155363,
+    "rps_market": 0.150985,
+    "rps_model": 0.138052,
     "sources": [
       "sports-mole"
     ],
@@ -3542,7 +3542,7 @@
     "event_id": "10abd18165c999264777913e42c9f96c",
     "home": "Manchester City",
     "note": "Leeds sans Bogle (suspendu) et Joseph, City avec seulement Semenyo douteux : l'écart annoncé hier se réduit, deux points au marché pour City.",
-    "outcome": null,
+    "outcome": 0,
     "p_kairos": [
       0.61,
       0.215,
@@ -3558,9 +3558,9 @@
       0.2399,
       0.1686
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.091363,
+    "rps_market": 0.101956,
+    "rps_model": 0.097649,
     "sources": [
       "sports-mole"
     ],
@@ -3574,7 +3574,7 @@
     "event_id": "9629fcc970336d106d144eaa25cec853",
     "home": "Liverpool",
     "note": "Liverpool sans Bradley, Ekitike, Leoni, Gakpo et Gravenberch douteux ; Sunderland sans Mundle, Diarra, Ballard, Meunier : pas d'écart net, je reste au marché.",
-    "outcome": null,
+    "outcome": 0,
     "p_kairos": [
       0.75,
       0.157,
@@ -3590,9 +3590,9 @@
       0.2463,
       0.1441
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.035574,
+    "rps_market": 0.032069,
+    "rps_model": 0.086588,
     "sources": [
       "sports-mole"
     ],
@@ -3606,7 +3606,7 @@
     "event_id": "5f5235df01a384e23ff224101ff175e1",
     "home": "Brentford",
     "note": "Brentford sans Wilson, Thiago, Collins, Henry, Hickey ; Arsenal sans Saka et Zubimendi, Rice douteux : absences des deux côtés, je reste au marché.",
-    "outcome": null,
+    "outcome": 1,
     "p_kairos": [
       0.245,
       0.26,
@@ -3622,9 +3622,9 @@
       0.2983,
       0.4406
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.152525,
+    "rps_market": 0.152846,
+    "rps_model": 0.131151,
     "sources": [
       "sports-mole"
     ],
@@ -3638,7 +3638,7 @@
     "event_id": "2198fb9aab762e9e1c8c6af4113a1d31",
     "home": "Aston Villa",
     "note": "Everton sans Tarkowski (suspendu) ni Nørgaard, Villa sans Onana ni Ruggeri : léger avantage Villa, peu de poids.",
-    "outcome": null,
+    "outcome": 0,
     "p_kairos": [
       0.505,
       0.255,
@@ -3654,9 +3654,9 @@
       0.2758,
       0.2447
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.151312,
+    "rps_market": 0.156761,
+    "rps_model": 0.165323,
     "sources": [
       "sports-mole"
     ],
@@ -3670,7 +3670,7 @@
     "event_id": "28546d4aefd5efb320c2d2ceee11b66d",
     "home": "Bournemouth",
     "note": "Brighton sans Boscagli (suspendu), Dunk, Mitoma, Ferguson, O'Riley et huit absents au total, Bournemouth sans Kluivert et Juanlu : je donne trois points à Bournemouth.",
-    "outcome": null,
+    "outcome": 1,
     "p_kairos": [
       0.475,
       0.26,
@@ -3686,9 +3686,9 @@
       0.28,
       0.3615
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.147925,
+    "rps_market": 0.142147,
+    "rps_model": 0.129602,
     "sources": [
       "sports-mole"
     ],
@@ -3702,7 +3702,7 @@
     "event_id": "0c405290d0f977236962e55ba90c2c04",
     "home": "Newcastle United",
     "note": "United sans Maguire (suspendu), Baleba, Sesko, Ugarte, Rashford douteux ; Newcastle sans Joelinton : léger glissement vers Newcastle.",
-    "outcome": null,
+    "outcome": 0,
     "p_kairos": [
       0.43,
       0.245,
@@ -3718,9 +3718,9 @@
       0.2419,
       0.3196
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.215263,
+    "rps_market": 0.227527,
+    "rps_model": 0.208625,
     "sources": [
       "sports-mole"
     ],
