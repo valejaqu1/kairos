@@ -3726,5 +3726,127 @@
     ],
     "sport_key": "soccer_epl",
     "void": false
+  },
+  {
+    "away": "Fulham",
+    "commence_time": "2026-12-03T20:00:00Z",
+    "date": "2026-12-03",
+    "event_id": "0c1ccc010b185ada698661a21316696c",
+    "home": "Tottenham Hotspur",
+    "note": "Recherche sans page datée de ce Tottenham-Fulham (Sports Mole ouvert = saison 2025) : je reste sur le marché, le modèle plus bas n'a pas de cause vérifiée.",
+    "outcome": null,
+    "p_kairos": [
+      0.55,
+      0.25,
+      0.2
+    ],
+    "p_market": [
+      0.5486,
+      0.2527,
+      0.1987
+    ],
+    "p_model": [
+      0.4065,
+      0.3186,
+      0.275
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [],
+    "sport_key": "soccer_epl",
+    "void": false
+  },
+  {
+    "away": "Espanyol",
+    "commence_time": "2026-12-04T20:00:00Z",
+    "date": "2026-12-03",
+    "event_id": "ae879dadcd548f1a496b6751b4d85bff",
+    "home": "Alavés",
+    "note": "Comuniate : Alavés sans deux joueurs aux croisés, Benavidez et Novoa incertains ; Espanyol sans Calatrava, Kike García absent, González de Zárate en doute : léger avantage Alavés, déjà largement connu du marché.",
+    "outcome": null,
+    "p_kairos": [
+      0.505,
+      0.275,
+      0.22
+    ],
+    "p_market": [
+      0.4958,
+      0.2765,
+      0.2277
+    ],
+    "p_model": [
+      0.4601,
+      0.2924,
+      0.2475
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "comuniate"
+    ],
+    "sport_key": "soccer_spain_la_liga",
+    "void": false
+  },
+  {
+    "away": "AS Roma",
+    "commence_time": "2026-12-04T19:45:00Z",
+    "date": "2026-12-03",
+    "event_id": "7a3763ed676aa657abff78f841bb851c",
+    "home": "Bologna",
+    "note": "Aucune liste d'absents datée trouvée pour Bologne-Roma : marché et modèle concordent, je ne bouge pas.",
+    "outcome": null,
+    "p_kairos": [
+      0.19,
+      0.23,
+      0.58
+    ],
+    "p_market": [
+      0.1931,
+      0.2285,
+      0.5784
+    ],
+    "p_model": [
+      0.1888,
+      0.2194,
+      0.5918
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [],
+    "sport_key": "soccer_italy_serie_a",
+    "void": false
+  },
+  {
+    "away": "SC Paderborn",
+    "commence_time": "2026-12-04T19:30:00Z",
+    "date": "2026-12-03",
+    "event_id": "4535d59d6670cc8342d5e6b40ce76fb4",
+    "home": "Bayern Munich",
+    "note": "Pas de news datée trouvée, la date du match semble être le 5 décembre ; je reste proche du marché et du modèle, très favori Bayern.",
+    "outcome": null,
+    "p_kairos": [
+      0.845,
+      0.09,
+      0.065
+    ],
+    "p_market": [
+      0.8421,
+      0.0921,
+      0.0658
+    ],
+    "p_model": [
+      0.8587,
+      0.0905,
+      0.0508
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [],
+    "sport_key": "soccer_germany_bundesliga",
+    "void": false
   }
 ]

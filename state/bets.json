@@ -565,5 +565,26 @@
     "sport_key": "soccer_epl",
     "stake_cents": 200,
     "status": "lost"
+  },
+  {
+    "away": "Espanyol",
+    "closing_odds": null,
+    "commence_time": "2026-12-04T20:00:00Z",
+    "date": "2026-12-03",
+    "event_id": "ae879dadcd548f1a496b6751b4d85bff",
+    "home": "Alavés",
+    "id": "2026-12-03-ae879dadcd548f1a496b6751b4d85bff-1",
+    "kind": "apprentissage",
+    "odds_median": 1.95,
+    "odds_sim": 1.85,
+    "p_kairos": 0.505,
+    "p_market": 0.4958,
+    "payout_cents": null,
+    "reasoning": "Aucune valeur à 0,05 ; pari d'apprentissage sur Alavés, où l'information (deux longues absences et des doutes de part et d'autre, lus sur Comuniate) est la plus solide de la journée, pour un écart minuscule avec le marché.",
+    "selection": "1",
+    "settled_date": null,
+    "sport_key": "soccer_spain_la_liga",
+    "stake_cents": 200,
+    "status": "open"
   }
 ]

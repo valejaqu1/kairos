@@ -74,9 +74,9 @@
   "sports-mole": {
     "description": "Listes de blessures, suspensions et compositions probables de Premier League par journée, utile pour les matchs anglais.",
     "first_seen": "2026-11-20",
-    "score": 0.0167,
+    "score": 0.0115,
     "status": "kept",
     "url": "https://www.sportsmole.co.uk/football/",
-    "uses": 15
+    "uses": 23
   }
 }
