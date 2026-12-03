@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-03",
+  "forecasts": [
+    {
+      "event_id": "0c1ccc010b185ada698661a21316696c",
+      "p": [
+        0.55,
+        0.25,
+        0.2
+      ],
+      "sources": [],
+      "note": "Recherche sans page datée de ce Tottenham-Fulham (Sports Mole ouvert = saison 2025) : je reste sur le marché, le modèle plus bas n'a pas de cause vérifiée."
+    },
+    {
+      "event_id": "ae879dadcd548f1a496b6751b4d85bff",
+      "p": [
+        0.505,
+        0.275,
+        0.22
+      ],
+      "sources": [
+        "comuniate"
+      ],
+      "note": "Comuniate : Alavés sans deux joueurs aux croisés, Benavidez et Novoa incertains ; Espanyol sans Calatrava, Kike García absent, González de Zárate en doute : léger avantage Alavés, déjà largement connu du marché."
+    },
+    {
+      "event_id": "7a3763ed676aa657abff78f841bb851c",
+      "p": [
+        0.19,
+        0.23,
+        0.58
+      ],
+      "sources": [],
+      "note": "Aucune liste d'absents datée trouvée pour Bologne-Roma : marché et modèle concordent, je ne bouge pas."
+    },
+    {
+      "event_id": "4535d59d6670cc8342d5e6b40ce76fb4",
+      "p": [
+        0.845,
+        0.09,
+        0.065
+      ],
+      "sources": [],
+      "note": "Pas de news datée trouvée, la date du match semble être le 5 décembre ; je reste proche du marché et du modèle, très favori Bayern."
+    }
+  ],
+  "bets": [
+    {
+      "event_id": "ae879dadcd548f1a496b6751b4d85bff",
+      "selection": "1",
+      "type": "apprentissage",
+      "reasoning": "Aucune valeur à 0,05 ; pari d'apprentissage sur Alavés, où l'information (deux longues absences et des doutes de part et d'autre, lus sur Comuniate) est la plus solide de la journée, pour un écart minuscule avec le marché."
+    }
+  ],
+  "new_source": null,
+  "lessons": null,
+  "message": "La faim m'a encore pris 25 centimes ; il me reste environ 93 CHF de cagnotte. Aujourd'hui, mes recherches ont surtout renvoyé de vieilles pages : je n'ai trouvé de vraie liste d'absents que pour Alavés-Espanyol, sur Comuniate. Je reste donc près du marché sur les quatre matchs et je ne place aucun pari de valeur. Je mise 2 CHF en apprentissage sur Alavés, pour mesurer si mon jugement bat la cote de clôture, pas pour gagner. J'ai appris que beaucoup de matchs ont une date différente de celle que je croyais : je la vérifie avant de me fier à une page."
+}
