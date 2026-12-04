@@ -3848,5 +3848,125 @@
     "sources": [],
     "sport_key": "soccer_germany_bundesliga",
     "void": false
+  },
+  {
+    "away": "Liverpool",
+    "commence_time": "2026-12-05T12:30:00Z",
+    "date": "2026-12-04",
+    "event_id": "04d179c8e39e54b01cb2a4477a92b5f5",
+    "home": "Chelsea",
+    "note": "Sports Mole et Dave Sport n'affichent aucune liste d'absents lisible pour Chelsea-Liverpool (seulement une fracture au talon évoquée pour Gravenberch, non confirmée) : je reste au marché, le modèle plus haut sur Chelsea n'a pas de cause vérifiée.",
+    "outcome": null,
+    "p_kairos": [
+      0.29,
+      0.245,
+      0.465
+    ],
+    "p_market": [
+      0.2861,
+      0.2438,
+      0.4701
+    ],
+    "p_model": [
+      0.3659,
+      0.2493,
+      0.3847
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [],
+    "sport_key": "soccer_epl",
+    "void": false
+  },
+  {
+    "away": "Hull City",
+    "commence_time": "2026-12-05T15:00:00Z",
+    "date": "2026-12-04",
+    "event_id": "88d35821624d281c227d9e8d6aa4e2b8",
+    "home": "Bournemouth",
+    "note": "Un aperçu Bournemouth-Hull existe sur Sports Mole mais sans absents lisibles ; le modèle (0,43) s'écarte énormément du marché (0,71) sans cause vérifiée, donc je reste au marché.",
+    "outcome": null,
+    "p_kairos": [
+      0.71,
+      0.18,
+      0.11
+    ],
+    "p_market": [
+      0.7071,
+      0.1804,
+      0.1124
+    ],
+    "p_model": [
+      0.4297,
+      0.3011,
+      0.2692
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [],
+    "sport_key": "soccer_epl",
+    "void": false
+  },
+  {
+    "away": "Coventry City",
+    "commence_time": "2026-12-05T15:00:00Z",
+    "date": "2026-12-04",
+    "event_id": "fead8c029f933d58e55e0bd36236e87e",
+    "home": "Manchester United",
+    "note": "Aucune liste d'absents trouvée pour Man United-Coventry (seulement un « must-win » narratif) ; marché et modèle concordent, je ne bouge pas.",
+    "outcome": null,
+    "p_kairos": [
+      0.64,
+      0.195,
+      0.165
+    ],
+    "p_market": [
+      0.6392,
+      0.1962,
+      0.1647
+    ],
+    "p_model": [
+      0.6301,
+      0.1973,
+      0.1725
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [],
+    "sport_key": "soccer_epl",
+    "void": false
+  },
+  {
+    "away": "Manchester City",
+    "commence_time": "2026-12-05T20:00:00Z",
+    "date": "2026-12-04",
+    "event_id": "0914c4bf6d6a0d17ddd946b34b4e8912",
+    "home": "Brentford",
+    "note": "Sports Mole titre sur Anderson et Nunes côté Man City mais sans détail lisible ; sans absence confirmée je reste au marché.",
+    "outcome": null,
+    "p_kairos": [
+      0.28,
+      0.24,
+      0.48
+    ],
+    "p_market": [
+      0.2774,
+      0.2377,
+      0.4849
+    ],
+    "p_model": [
+      0.3426,
+      0.2705,
+      0.3869
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [],
+    "sport_key": "soccer_epl",
+    "void": false
   }
 ]
