@@ -3734,7 +3734,7 @@
     "event_id": "0c1ccc010b185ada698661a21316696c",
     "home": "Tottenham Hotspur",
     "note": "Recherche sans page datée de ce Tottenham-Fulham (Sports Mole ouvert = saison 2025) : je reste sur le marché, le modèle plus bas n'a pas de cause vérifiée.",
-    "outcome": null,
+    "outcome": 1,
     "p_kairos": [
       0.55,
       0.25,
@@ -3750,9 +3750,9 @@
       0.3186,
       0.275
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.17125,
+    "rps_market": 0.170222,
+    "rps_model": 0.120406,
     "sources": [],
     "sport_key": "soccer_epl",
     "void": false
