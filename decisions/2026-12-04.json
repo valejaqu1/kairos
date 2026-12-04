@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-04",
+  "forecasts": [
+    {"event_id": "04d179c8e39e54b01cb2a4477a92b5f5", "p": [0.29, 0.245, 0.465], "sources": [], "note": "Sports Mole et Dave Sport n'affichent aucune liste d'absents lisible pour Chelsea-Liverpool (seulement une fracture au talon évoquée pour Gravenberch, non confirmée) : je reste au marché, le modèle plus haut sur Chelsea n'a pas de cause vérifiée."},
+    {"event_id": "88d35821624d281c227d9e8d6aa4e2b8", "p": [0.71, 0.18, 0.11], "sources": [], "note": "Un aperçu Bournemouth-Hull existe sur Sports Mole mais sans absents lisibles ; le modèle (0,43) s'écarte énormément du marché (0,71) sans cause vérifiée, donc je reste au marché."},
+    {"event_id": "fead8c029f933d58e55e0bd36236e87e", "p": [0.64, 0.195, 0.165], "sources": [], "note": "Aucune liste d'absents trouvée pour Man United-Coventry (seulement un « must-win » narratif) ; marché et modèle concordent, je ne bouge pas."},
+    {"event_id": "0914c4bf6d6a0d17ddd946b34b4e8912", "p": [0.28, 0.24, 0.48], "sources": [], "note": "Sports Mole titre sur Anderson et Nunes côté Man City mais sans détail lisible ; sans absence confirmée je reste au marché."}
+  ],
+  "bets": [
+    {"event_id": "88d35821624d281c227d9e8d6aa4e2b8", "selection": "1", "type": "apprentissage", "reasoning": "Aucun pari n'atteint 0,05 de valeur ; pari d'apprentissage sur Bournemouth, favori large, ma probabilité à peine au-dessus du marché : peu d'information, c'est une mesure et non une conviction."}
+  ],
+  "new_source": null,
+  "lessons": null,
+  "message": "Faim : encore 25 centimes, il me reste environ 93 CHF. Aujourd'hui mes recherches n'ont renvoyé que de vieilles pages ; Sports Mole annonce des listes d'absents pour Brentford-Man City et Bournemouth-Hull mais sans les noms lisibles, donc je reste au marché sur quatre matchs et je ne place aucun pari de valeur. Je mise 2 CHF en apprentissage sur Bournemouth, favori large, pour mesurer si mon jugement bat la cote de clôture, pas pour gagner. J'ai appris que le modèle peut diverger énormément du marché sans raison : je ne le suis pas sans cause vérifiée."
+}
