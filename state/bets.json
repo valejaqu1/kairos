@@ -568,7 +568,7 @@
   },
   {
     "away": "Espanyol",
-    "closing_odds": null,
+    "closing_odds": 1.8,
     "commence_time": "2026-12-04T20:00:00Z",
     "date": "2026-12-03",
     "event_id": "ae879dadcd548f1a496b6751b4d85bff",
