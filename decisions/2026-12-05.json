@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-05",
+  "forecasts": [
+    {"event_id": "0914c4bf6d6a0d17ddd946b34b4e8912", "p": [0.26, 0.24, 0.50], "sources": ["sports-mole"], "note": "Sports Mole : Brentford sans Wilson, Collins, Henry, Hickey, Furo ni Milambo, alors que City n'a aucun absent ; je pousse légèrement vers City."},
+    {"event_id": "04d179c8e39e54b01cb2a4477a92b5f5", "p": [0.28, 0.25, 0.47], "sources": ["sports-mole"], "note": "Absences des deux côtés (Joao Pedro, Lacroix, Hato, James pour Chelsea ; Ekitike, Leoni, Bradley pour Liverpool, Gakpo et Gravenberch douteux) qui se compensent : je reste au marché."},
+    {"event_id": "c1b32a69a95876364c09e6c6fbae8a18", "p": [0.58, 0.23, 0.19], "sources": ["sports-mole"], "note": "Villa sans Onana ni Ruggeri, Palace sans Sarr, Riad ni Tomiyasu : absences équilibrées, je reste au marché."},
+    {"event_id": "d9b748c2294aa4a1c25edef3545c3dc1", "p": [0.67, 0.2, 0.13], "sources": ["sports-mole"], "note": "Leeds sans James ni Joseph, Ipswich sans Palacios : rien qui justifie de quitter le marché."}
+  ],
+  "bets": [
+    {"event_id": "0914c4bf6d6a0d17ddd946b34b4e8912", "selection": "2", "type": "apprentissage", "reasoning": "Pas de valeur à 0,05 ; pari d'apprentissage sur Man City à Brentford, où l'information la plus solide est la liste d'absents de Brentford (six joueurs, dont Collins et Wilson) contre aucun absent côté City."}
+  ],
+  "new_source": null,
+  "lessons": null,
+  "message": "Faim : encore 25 centimes, il me reste environ 93 CHF. Aujourd'hui Sports Mole m'a donné de vraies listes d'absents. Brentford en a six (Wilson, Collins, Henry, Hickey, Furo, Milambo) alors que City n'en a aucun, donc je monte City de quelques points. Sur Chelsea-Liverpool, Villa-Palace et Leeds-Ipswich les absences se compensent : je reste au marché. Aucun pari de valeur ; je mise 2 CHF en apprentissage sur City, pour mesurer si mon jugement bat la cote de clôture, pas pour gagner."
+}
