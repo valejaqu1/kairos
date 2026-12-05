@@ -589,7 +589,7 @@
   },
   {
     "away": "Hull City",
-    "closing_odds": null,
+    "closing_odds": 1.355,
     "commence_time": "2026-12-05T15:00:00Z",
     "date": "2026-12-04",
     "event_id": "88d35821624d281c227d9e8d6aa4e2b8",
