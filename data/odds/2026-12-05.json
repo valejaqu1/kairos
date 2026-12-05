@@ -1,0 +1,764 @@
+{
+  "events": [
+    {
+      "away": "Liverpool",
+      "commence_time": "2026-12-05T12:30:00Z",
+      "event_id": "04d179c8e39e54b01cb2a4477a92b5f5",
+      "home": "Chelsea",
+      "median": {
+        "1": 3.385,
+        "2": 2.05,
+        "X": 3.805
+      },
+      "n_books": 24,
+      "p_market": [
+        0.2798,
+        0.2477,
+        0.4725
+      ],
+      "sim": {
+        "1": 3.22,
+        "2": 1.95,
+        "X": 3.61
+      },
+      "sport_key": "soccer_epl"
+    },
+    {
+      "away": "Crystal Palace",
+      "commence_time": "2026-12-05T15:00:00Z",
+      "event_id": "c1b32a69a95876364c09e6c6fbae8a18",
+      "home": "Aston Villa",
+      "median": {
+        "1": 1.68,
+        "2": 4.85,
+        "X": 4.06
+      },
+      "n_books": 24,
+      "p_market": [
+        0.5799,
+        0.2296,
+        0.1905
+      ],
+      "sim": {
+        "1": 1.6,
+        "2": 4.61,
+        "X": 3.86
+      },
+      "sport_key": "soccer_epl"
+    },
+    {
+      "away": "Hull City",
+      "commence_time": "2026-12-05T15:00:00Z",
+      "event_id": "88d35821624d281c227d9e8d6aa4e2b8",
+      "home": "Bournemouth",
+      "median": {
+        "1": 1.37,
+        "2": 8.2,
+        "X": 5.0
+      },
+      "n_books": 24,
+      "p_market": [
+        0.7146,
+        0.1795,
+        0.1059
+      ],
+      "sim": {
+        "1": 1.3,
+        "2": 7.79,
+        "X": 4.75
+      },
+      "sport_key": "soccer_epl"
+    },
+    {
+      "away": "Coventry City",
+      "commence_time": "2026-12-05T15:00:00Z",
+      "event_id": "fead8c029f933d58e55e0bd36236e87e",
+      "home": "Manchester United",
+      "median": {
+        "1": 1.55,
+        "2": 5.3,
+        "X": 4.575
+      },
+      "n_books": 24,
+      "p_market": [
+        0.6288,
+        0.2,
+        0.1712
+      ],
+      "sim": {
+        "1": 1.47,
+        "2": 5.03,
+        "X": 4.35
+      },
+      "sport_key": "soccer_epl"
+    },
+    {
+      "away": "Ipswich Town",
+      "commence_time": "2026-12-05T15:00:00Z",
+      "event_id": "d9b748c2294aa4a1c25edef3545c3dc1",
+      "home": "Leeds United",
+      "median": {
+        "1": 1.445,
+        "2": 7.05,
+        "X": 4.6
+      },
+      "n_books": 24,
+      "p_market": [
+        0.6765,
+        0.1978,
+        0.1257
+      ],
+      "sim": {
+        "1": 1.37,
+        "2": 6.7,
+        "X": 4.37
+      },
+      "sport_key": "soccer_epl"
+    },
+    {
+      "away": "Brighton and Hove Albion",
+      "commence_time": "2026-12-05T17:30:00Z",
+      "event_id": "dfaf905afe62b3d0dbfe1757da362f21",
+      "home": "Nottingham Forest",
+      "median": {
+        "1": 3.07,
+        "2": 2.33,
+        "X": 3.355
+      },
+      "n_books": 24,
+      "p_market": [
+        0.308,
+        0.2806,
+        0.4114
+      ],
+      "sim": {
+        "1": 2.92,
+        "2": 2.21,
+        "X": 3.19
+      },
+      "sport_key": "soccer_epl"
+    },
+    {
+      "away": "Manchester City",
+      "commence_time": "2026-12-05T20:00:00Z",
+      "event_id": "0914c4bf6d6a0d17ddd946b34b4e8912",
+      "home": "Brentford",
+      "median": {
+        "1": 3.32,
+        "2": 2.05,
+        "X": 3.82
+      },
+      "n_books": 24,
+      "p_market": [
+        0.284,
+        0.2451,
+        0.4709
+      ],
+      "sim": {
+        "1": 3.15,
+        "2": 1.95,
+        "X": 3.63
+      },
+      "sport_key": "soccer_epl"
+    },
+    {
+      "away": "Fulham",
+      "commence_time": "2026-12-06T14:00:00Z",
+      "event_id": "b8725d38e30dcd0b3f19e689a65387d9",
+      "home": "Everton",
+      "median": {
+        "1": 2.345,
+        "2": 3.075,
+        "X": 3.395
+      },
+      "n_books": 24,
+      "p_market": [
+        0.4109,
+        0.2793,
+        0.3097
+      ],
+      "sim": {
+        "1": 2.23,
+        "2": 2.92,
+        "X": 3.23
+      },
+      "sport_key": "soccer_epl"
+    },
+    {
+      "away": "Sunderland",
+      "commence_time": "2026-12-06T14:00:00Z",
+      "event_id": "e6ead961d2200d2a81bb31c2e3e4b09b",
+      "home": "Newcastle United",
+      "median": {
+        "1": 1.78,
+        "2": 4.46,
+        "X": 3.735
+      },
+      "n_books": 24,
+      "p_market": [
+        0.5443,
+        0.2491,
+        0.2066
+      ],
+      "sim": {
+        "1": 1.69,
+        "2": 4.24,
+        "X": 3.55
+      },
+      "sport_key": "soccer_epl"
+    },
+    {
+      "away": "Arsenal",
+      "commence_time": "2026-12-06T16:30:00Z",
+      "event_id": "cd691e8b28d5b604d02299341205b52c",
+      "home": "Tottenham Hotspur",
+      "median": {
+        "1": 3.875,
+        "2": 1.96,
+        "X": 3.5
+      },
+      "n_books": 24,
+      "p_market": [
+        0.2402,
+        0.2674,
+        0.4924
+      ],
+      "sim": {
+        "1": 3.68,
+        "2": 1.86,
+        "X": 3.32
+      },
+      "sport_key": "soccer_epl"
+    },
+    {
+      "away": "Deportivo La Coruña",
+      "commence_time": "2026-12-05T13:00:00Z",
+      "event_id": "48c892928774ec33befa04f76c52cb4a",
+      "home": "Real Racing Club de Santander",
+      "median": {
+        "1": 2.33,
+        "2": 2.87,
+        "X": 3.65
+      },
+      "n_books": 20,
+      "p_market": [
+        0.4118,
+        0.2572,
+        0.331
+      ],
+      "sim": {
+        "1": 2.21,
+        "2": 2.73,
+        "X": 3.47
+      },
+      "sport_key": "soccer_spain_la_liga"
+    },
+    {
+      "away": "Levante",
+      "commence_time": "2026-12-05T15:15:00Z",
+      "event_id": "188e30796d25595e117480df1cfb19b8",
+      "home": "Rayo Vallecano",
+      "median": {
+        "1": 1.755,
+        "2": 4.38,
+        "X": 3.875
+      },
+      "n_books": 20,
+      "p_market": [
+        0.5516,
+        0.2387,
+        0.2097
+      ],
+      "sim": {
+        "1": 1.67,
+        "2": 4.16,
+        "X": 3.68
+      },
+      "sport_key": "soccer_spain_la_liga"
+    },
+    {
+      "away": "Real Sociedad",
+      "commence_time": "2026-12-05T17:30:00Z",
+      "event_id": "378d4432ce400c83859123281c1189de",
+      "home": "Villarreal",
+      "median": {
+        "1": 1.9,
+        "2": 3.525,
+        "X": 4.125
+      },
+      "n_books": 20,
+      "p_market": [
+        0.5091,
+        0.2252,
+        0.2657
+      ],
+      "sim": {
+        "1": 1.8,
+        "2": 3.35,
+        "X": 3.92
+      },
+      "sport_key": "soccer_spain_la_liga"
+    },
+    {
+      "away": "Celta Vigo",
+      "commence_time": "2026-12-05T20:00:00Z",
+      "event_id": "a6378d2226c38068085412dcfe6ed2c9",
+      "home": "Barcelona",
+      "median": {
+        "1": 1.17,
+        "2": 13.5,
+        "X": 8.185
+      },
+      "n_books": 20,
+      "p_market": [
+        0.8421,
+        0.1001,
+        0.0579
+      ],
+      "sim": {
+        "1": 1.11,
+        "2": 12.82,
+        "X": 7.78
+      },
+      "sport_key": "soccer_spain_la_liga"
+    },
+    {
+      "away": "Elche CF",
+      "commence_time": "2026-12-06T13:00:00Z",
+      "event_id": "b3ecf4f05571a5c613459857c9b3f7b0",
+      "home": "CA Osasuna",
+      "median": {
+        "1": 2.0,
+        "2": 3.8,
+        "X": 3.45
+      },
+      "n_books": 20,
+      "p_market": [
+        0.4824,
+        0.2719,
+        0.2456
+      ],
+      "sim": {
+        "1": 1.9,
+        "2": 3.61,
+        "X": 3.28
+      },
+      "sport_key": "soccer_spain_la_liga"
+    },
+    {
+      "away": "Real Madrid",
+      "commence_time": "2026-12-06T15:15:00Z",
+      "event_id": "59e9722830fbf906910c1526eddf110c",
+      "home": "Athletic Bilbao",
+      "median": {
+        "1": 5.32,
+        "2": 1.545,
+        "X": 4.61
+      },
+      "n_books": 20,
+      "p_market": [
+        0.1705,
+        0.1984,
+        0.631
+      ],
+      "sim": {
+        "1": 5.05,
+        "2": 1.47,
+        "X": 4.38
+      },
+      "sport_key": "soccer_spain_la_liga"
+    },
+    {
+      "away": "Valencia",
+      "commence_time": "2026-12-06T17:30:00Z",
+      "event_id": "93deed2cc6f80d75270abbb13437c51c",
+      "home": "Getafe",
+      "median": {
+        "1": 2.57,
+        "2": 3.09,
+        "X": 2.905
+      },
+      "n_books": 20,
+      "p_market": [
+        0.37,
+        0.3252,
+        0.3047
+      ],
+      "sim": {
+        "1": 2.44,
+        "2": 2.94,
+        "X": 2.76
+      },
+      "sport_key": "soccer_spain_la_liga"
+    },
+    {
+      "away": "Real Betis",
+      "commence_time": "2026-12-06T20:00:00Z",
+      "event_id": "24d5861f7f820bd4e070deaaa063fac9",
+      "home": "Atlético Madrid",
+      "median": {
+        "1": 1.6,
+        "2": 5.1,
+        "X": 4.45
+      },
+      "n_books": 19,
+      "p_market": [
+        0.6106,
+        0.2086,
+        0.1808
+      ],
+      "sim": {
+        "1": 1.52,
+        "2": 4.84,
+        "X": 4.23
+      },
+      "sport_key": "soccer_spain_la_liga"
+    },
+    {
+      "away": "Como",
+      "commence_time": "2026-12-05T14:00:00Z",
+      "event_id": "a57d8cacc423d2a63545b240790dcdba",
+      "home": "Monza",
+      "median": {
+        "1": 6.775,
+        "2": 1.44,
+        "X": 4.7
+      },
+      "n_books": 24,
+      "p_market": [
+        0.1301,
+        0.1921,
+        0.6779
+      ],
+      "sim": {
+        "1": 6.44,
+        "2": 1.37,
+        "X": 4.46
+      },
+      "sport_key": "soccer_italy_serie_a"
+    },
+    {
+      "away": "Inter Milan",
+      "commence_time": "2026-12-05T17:00:00Z",
+      "event_id": "11e1b8546651036ec5c70eb8e91bb622",
+      "home": "Frosinone",
+      "median": {
+        "1": 5.4,
+        "2": 1.47,
+        "X": 5.25
+      },
+      "n_books": 23,
+      "p_market": [
+        0.1658,
+        0.1709,
+        0.6633
+      ],
+      "sim": {
+        "1": 5.13,
+        "2": 1.4,
+        "X": 4.99
+      },
+      "sport_key": "soccer_italy_serie_a"
+    },
+    {
+      "away": "Lecce",
+      "commence_time": "2026-12-05T19:45:00Z",
+      "event_id": "7d32e6e9bbd769e7d505467971c4d7ca",
+      "home": "Napoli",
+      "median": {
+        "1": 1.34,
+        "2": 8.165,
+        "X": 5.465
+      },
+      "n_books": 24,
+      "p_market": [
+        0.7313,
+        0.1627,
+        0.1059
+      ],
+      "sim": {
+        "1": 1.27,
+        "2": 7.76,
+        "X": 5.19
+      },
+      "sport_key": "soccer_italy_serie_a"
+    },
+    {
+      "away": "Torino",
+      "commence_time": "2026-12-06T11:30:00Z",
+      "event_id": "388c70bbc3bc49af4a2245b4caebd730",
+      "home": "Genoa",
+      "median": {
+        "1": 2.255,
+        "2": 3.41,
+        "X": 3.1
+      },
+      "n_books": 24,
+      "p_market": [
+        0.4236,
+        0.3027,
+        0.2737
+      ],
+      "sim": {
+        "1": 2.14,
+        "2": 3.24,
+        "X": 2.94
+      },
+      "sport_key": "soccer_italy_serie_a"
+    },
+    {
+      "away": "Atalanta BC",
+      "commence_time": "2026-12-06T14:00:00Z",
+      "event_id": "7b643abf36a551631acaae1f1a8e01f6",
+      "home": "Lazio",
+      "median": {
+        "1": 2.0,
+        "2": 3.4,
+        "X": 3.875
+      },
+      "n_books": 24,
+      "p_market": [
+        0.4827,
+        0.2409,
+        0.2764
+      ],
+      "sim": {
+        "1": 1.9,
+        "2": 3.23,
+        "X": 3.68
+      },
+      "sport_key": "soccer_italy_serie_a"
+    },
+    {
+      "away": "Udinese",
+      "commence_time": "2026-12-06T17:00:00Z",
+      "event_id": "7c5bfc26c8bcf7406d9ef8aa7dda19f1",
+      "home": "Juventus",
+      "median": {
+        "1": 1.42,
+        "2": 7.415,
+        "X": 4.6
+      },
+      "n_books": 24,
+      "p_market": [
+        0.6872,
+        0.1955,
+        0.1173
+      ],
+      "sim": {
+        "1": 1.35,
+        "2": 7.04,
+        "X": 4.37
+      },
+      "sport_key": "soccer_italy_serie_a"
+    },
+    {
+      "away": "Parma",
+      "commence_time": "2026-12-06T19:45:00Z",
+      "event_id": "c392b1fa1b32963c5daf3a415a0dfc2a",
+      "home": "AC Milan",
+      "median": {
+        "1": 1.21,
+        "2": 12.995,
+        "X": 6.725
+      },
+      "n_books": 24,
+      "p_market": [
+        0.8127,
+        0.1258,
+        0.0615
+      ],
+      "sim": {
+        "1": 1.15,
+        "2": 12.35,
+        "X": 6.39
+      },
+      "sport_key": "soccer_italy_serie_a"
+    },
+    {
+      "away": "1. FC Köln",
+      "commence_time": "2026-12-05T14:30:00Z",
+      "event_id": "5089643216359c9456d425930e6c57d9",
+      "home": "Augsburg",
+      "median": {
+        "1": 1.97,
+        "2": 3.41,
+        "X": 3.965
+      },
+      "n_books": 22,
+      "p_market": [
+        0.4901,
+        0.2348,
+        0.2752
+      ],
+      "sim": {
+        "1": 1.87,
+        "2": 3.24,
+        "X": 3.77
+      },
+      "sport_key": "soccer_germany_bundesliga"
+    },
+    {
+      "away": "Borussia Monchengladbach",
+      "commence_time": "2026-12-05T14:30:00Z",
+      "event_id": "a7ef7acc0225e0ff03816f515299f248",
+      "home": "Bayer Leverkusen",
+      "median": {
+        "1": 1.295,
+        "2": 8.5,
+        "X": 6.25
+      },
+      "n_books": 22,
+      "p_market": [
+        0.7582,
+        0.1406,
+        0.1012
+      ],
+      "sim": {
+        "1": 1.23,
+        "2": 8.07,
+        "X": 5.94
+      },
+      "sport_key": "soccer_germany_bundesliga"
+    },
+    {
+      "away": "FSV Mainz 05",
+      "commence_time": "2026-12-05T14:30:00Z",
+      "event_id": "cd71180a378c01105112f52d2764b922",
+      "home": "RB Leipzig",
+      "median": {
+        "1": 1.545,
+        "2": 5.18,
+        "X": 4.775
+      },
+      "n_books": 22,
+      "p_market": [
+        0.6318,
+        0.192,
+        0.1762
+      ],
+      "sim": {
+        "1": 1.47,
+        "2": 4.92,
+        "X": 4.54
+      },
+      "sport_key": "soccer_germany_bundesliga"
+    },
+    {
+      "away": "Hamburger SV",
+      "commence_time": "2026-12-05T14:30:00Z",
+      "event_id": "08bc048e18105e5b3e41fae5d67a0500",
+      "home": "Union Berlin",
+      "median": {
+        "1": 2.4,
+        "2": 2.9,
+        "X": 3.4
+      },
+      "n_books": 22,
+      "p_market": [
+        0.398,
+        0.2759,
+        0.3261
+      ],
+      "sim": {
+        "1": 2.28,
+        "2": 2.75,
+        "X": 3.23
+      },
+      "sport_key": "soccer_germany_bundesliga"
+    },
+    {
+      "away": "TSG Hoffenheim",
+      "commence_time": "2026-12-05T14:30:00Z",
+      "event_id": "2d1c66b6eb335336d2dd0739e090ed37",
+      "home": "SC Freiburg",
+      "median": {
+        "1": 1.83,
+        "2": 3.91,
+        "X": 4.0
+      },
+      "n_books": 22,
+      "p_market": [
+        0.5294,
+        0.2325,
+        0.2381
+      ],
+      "sim": {
+        "1": 1.74,
+        "2": 3.71,
+        "X": 3.8
+      },
+      "sport_key": "soccer_germany_bundesliga"
+    },
+    {
+      "away": "Werder Bremen",
+      "commence_time": "2026-12-05T17:30:00Z",
+      "event_id": "550c0c298df8a95f8c64eba817ec8f55",
+      "home": "Eintracht Frankfurt",
+      "median": {
+        "1": 2.05,
+        "2": 3.26,
+        "X": 3.9
+      },
+      "n_books": 22,
+      "p_market": [
+        0.4708,
+        0.2398,
+        0.2894
+      ],
+      "sim": {
+        "1": 1.95,
+        "2": 3.1,
+        "X": 3.7
+      },
+      "sport_key": "soccer_germany_bundesliga"
+    },
+    {
+      "away": "Borussia Dortmund",
+      "commence_time": "2026-12-06T14:30:00Z",
+      "event_id": "cd4d6b19f7f06ffc538fbbb6984fb4c4",
+      "home": "FC Schalke 04",
+      "median": {
+        "1": 5.055,
+        "2": 1.605,
+        "X": 4.2
+      },
+      "n_books": 22,
+      "p_market": [
+        0.1783,
+        0.2172,
+        0.6045
+      ],
+      "sim": {
+        "1": 4.8,
+        "2": 1.52,
+        "X": 3.99
+      },
+      "sport_key": "soccer_germany_bundesliga"
+    },
+    {
+      "away": "VfB Stuttgart",
+      "commence_time": "2026-12-06T16:30:00Z",
+      "event_id": "a1b1684ab8d51cc6692d6337106459ce",
+      "home": "Elversberg",
+      "median": {
+        "1": 3.585,
+        "2": 1.83,
+        "X": 4.275
+      },
+      "n_books": 22,
+      "p_market": [
+        0.2585,
+        0.2145,
+        0.5271
+      ],
+      "sim": {
+        "1": 3.41,
+        "2": 1.74,
+        "X": 4.06
+      },
+      "sport_key": "soccer_germany_bundesliga"
+    }
+  ],
+  "fetched_at": "2026-12-05T07:16:15.852347+00:00"
+}

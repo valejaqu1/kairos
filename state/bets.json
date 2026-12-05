@@ -579,13 +579,13 @@
     "odds_sim": 1.85,
     "p_kairos": 0.505,
     "p_market": 0.4958,
-    "payout_cents": null,
+    "payout_cents": 0,
     "reasoning": "Aucune valeur à 0,05 ; pari d'apprentissage sur Alavés, où l'information (deux longues absences et des doutes de part et d'autre, lus sur Comuniate) est la plus solide de la journée, pour un écart minuscule avec le marché.",
     "selection": "1",
-    "settled_date": null,
+    "settled_date": "2026-12-05",
     "sport_key": "soccer_spain_la_liga",
     "stake_cents": 200,
-    "status": "open"
+    "status": "lost"
   },
   {
     "away": "Hull City",

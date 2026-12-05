@@ -3764,7 +3764,7 @@
     "event_id": "ae879dadcd548f1a496b6751b4d85bff",
     "home": "Alavés",
     "note": "Comuniate : Alavés sans deux joueurs aux croisés, Benavidez et Novoa incertains ; Espanyol sans Calatrava, Kike García absent, González de Zárate en doute : léger avantage Alavés, déjà largement connu du marché.",
-    "outcome": null,
+    "outcome": 1,
     "p_kairos": [
       0.505,
       0.275,
@@ -3780,9 +3780,9 @@
       0.2924,
       0.2475
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.151713,
+    "rps_market": 0.148832,
+    "rps_model": 0.136474,
     "sources": [
       "comuniate"
     ],
@@ -3796,7 +3796,7 @@
     "event_id": "7a3763ed676aa657abff78f841bb851c",
     "home": "Bologna",
     "note": "Aucune liste d'absents datée trouvée pour Bologne-Roma : marché et modèle concordent, je ne bouge pas.",
-    "outcome": null,
+    "outcome": 0,
     "p_kairos": [
       0.19,
       0.23,
@@ -3812,9 +3812,9 @@
       0.2194,
       0.5918
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.49625,
+    "rps_market": 0.492817,
+    "rps_model": 0.504136,
     "sources": [],
     "sport_key": "soccer_italy_serie_a",
     "void": false
@@ -3826,7 +3826,7 @@
     "event_id": "4535d59d6670cc8342d5e6b40ce76fb4",
     "home": "Bayern Munich",
     "note": "Pas de news datée trouvée, la date du match semble être le 5 décembre ; je reste proche du marché et du modèle, très favori Bayern.",
-    "outcome": null,
+    "outcome": 0,
     "p_kairos": [
       0.845,
       0.09,
@@ -3842,9 +3842,9 @@
       0.0905,
       0.0508
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.014125,
+    "rps_market": 0.014631,
+    "rps_model": 0.011273,
     "sources": [],
     "sport_key": "soccer_germany_bundesliga",
     "void": false
