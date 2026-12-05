@@ -3850,36 +3850,6 @@
     "void": false
   },
   {
-    "away": "Liverpool",
-    "commence_time": "2026-12-05T12:30:00Z",
-    "date": "2026-12-04",
-    "event_id": "04d179c8e39e54b01cb2a4477a92b5f5",
-    "home": "Chelsea",
-    "note": "Sports Mole et Dave Sport n'affichent aucune liste d'absents lisible pour Chelsea-Liverpool (seulement une fracture au talon évoquée pour Gravenberch, non confirmée) : je reste au marché, le modèle plus haut sur Chelsea n'a pas de cause vérifiée.",
-    "outcome": null,
-    "p_kairos": [
-      0.29,
-      0.245,
-      0.465
-    ],
-    "p_market": [
-      0.2861,
-      0.2438,
-      0.4701
-    ],
-    "p_model": [
-      0.3659,
-      0.2493,
-      0.3847
-    ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
-    "sources": [],
-    "sport_key": "soccer_epl",
-    "void": false
-  },
-  {
     "away": "Hull City",
     "commence_time": "2026-12-05T15:00:00Z",
     "date": "2026-12-04",
@@ -3942,30 +3912,128 @@
   {
     "away": "Manchester City",
     "commence_time": "2026-12-05T20:00:00Z",
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "event_id": "0914c4bf6d6a0d17ddd946b34b4e8912",
     "home": "Brentford",
-    "note": "Sports Mole titre sur Anderson et Nunes côté Man City mais sans détail lisible ; sans absence confirmée je reste au marché.",
+    "note": "Sports Mole : Brentford sans Wilson, Collins, Henry, Hickey, Furo ni Milambo, alors que City n'a aucun absent ; je pousse légèrement vers City.",
     "outcome": null,
     "p_kairos": [
-      0.28,
+      0.26,
       0.24,
-      0.48
+      0.5
     ],
     "p_market": [
-      0.2774,
-      0.2377,
-      0.4849
+      0.284,
+      0.2451,
+      0.4709
     ],
     "p_model": [
-      0.3426,
-      0.2705,
-      0.3869
+      0.3397,
+      0.2714,
+      0.3888
     ],
     "rps_kairos": null,
     "rps_market": null,
     "rps_model": null,
-    "sources": [],
+    "sources": [
+      "sports-mole"
+    ],
+    "sport_key": "soccer_epl",
+    "void": false
+  },
+  {
+    "away": "Liverpool",
+    "commence_time": "2026-12-05T12:30:00Z",
+    "date": "2026-12-05",
+    "event_id": "04d179c8e39e54b01cb2a4477a92b5f5",
+    "home": "Chelsea",
+    "note": "Absences des deux côtés (Joao Pedro, Lacroix, Hato, James pour Chelsea ; Ekitike, Leoni, Bradley pour Liverpool, Gakpo et Gravenberch douteux) qui se compensent : je reste au marché.",
+    "outcome": null,
+    "p_kairos": [
+      0.28,
+      0.25,
+      0.47
+    ],
+    "p_market": [
+      0.2798,
+      0.2477,
+      0.4725
+    ],
+    "p_model": [
+      0.3653,
+      0.2502,
+      0.3845
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "sports-mole"
+    ],
+    "sport_key": "soccer_epl",
+    "void": false
+  },
+  {
+    "away": "Crystal Palace",
+    "commence_time": "2026-12-05T15:00:00Z",
+    "date": "2026-12-05",
+    "event_id": "c1b32a69a95876364c09e6c6fbae8a18",
+    "home": "Aston Villa",
+    "note": "Villa sans Onana ni Ruggeri, Palace sans Sarr, Riad ni Tomiyasu : absences équilibrées, je reste au marché.",
+    "outcome": null,
+    "p_kairos": [
+      0.58,
+      0.23,
+      0.19
+    ],
+    "p_market": [
+      0.5799,
+      0.2296,
+      0.1905
+    ],
+    "p_model": [
+      0.6266,
+      0.2181,
+      0.1553
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "sports-mole"
+    ],
+    "sport_key": "soccer_epl",
+    "void": false
+  },
+  {
+    "away": "Ipswich Town",
+    "commence_time": "2026-12-05T15:00:00Z",
+    "date": "2026-12-05",
+    "event_id": "d9b748c2294aa4a1c25edef3545c3dc1",
+    "home": "Leeds United",
+    "note": "Leeds sans James ni Joseph, Ipswich sans Palacios : rien qui justifie de quitter le marché.",
+    "outcome": null,
+    "p_kairos": [
+      0.67,
+      0.2,
+      0.13
+    ],
+    "p_market": [
+      0.6765,
+      0.1978,
+      0.1257
+    ],
+    "p_model": [
+      0.6231,
+      0.2209,
+      0.156
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "sports-mole"
+    ],
     "sport_key": "soccer_epl",
     "void": false
   }

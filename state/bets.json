@@ -607,5 +607,26 @@
     "sport_key": "soccer_epl",
     "stake_cents": 200,
     "status": "open"
+  },
+  {
+    "away": "Manchester City",
+    "closing_odds": null,
+    "commence_time": "2026-12-05T20:00:00Z",
+    "date": "2026-12-05",
+    "event_id": "0914c4bf6d6a0d17ddd946b34b4e8912",
+    "home": "Brentford",
+    "id": "2026-12-05-0914c4bf6d6a0d17ddd946b34b4e8912-2",
+    "kind": "apprentissage",
+    "odds_median": 2.05,
+    "odds_sim": 1.95,
+    "p_kairos": 0.5,
+    "p_market": 0.4709,
+    "payout_cents": null,
+    "reasoning": "Pas de valeur à 0,05 ; pari d'apprentissage sur Man City à Brentford, où l'information la plus solide est la liste d'absents de Brentford (six joueurs, dont Collins et Wilson) contre aucun absent côté City.",
+    "selection": "2",
+    "settled_date": null,
+    "sport_key": "soccer_epl",
+    "stake_cents": 200,
+    "status": "open"
   }
 ]
