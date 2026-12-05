@@ -4,7 +4,7 @@
   "bets": [
     {
       "away": "Manchester City",
-      "closing_odds": null,
+      "closing_odds": 2.02,
       "home": "Brentford",
       "kickoff": "2026-12-05T20:00:00Z",
       "league": "Premier League",
@@ -19,7 +19,7 @@
     },
     {
       "away": "Hull City",
-      "closing_odds": null,
+      "closing_odds": 1.355,
       "home": "Bournemouth",
       "kickoff": "2026-12-05T15:00:00Z",
       "league": "Premier League",
@@ -27,10 +27,10 @@
       "odds_sim": 1.32,
       "p_kairos": 0.71,
       "p_market": 0.7071,
-      "payout_cents": null,
+      "payout_cents": 0,
       "selection": "1",
       "stake_cents": 200,
-      "status": "open"
+      "status": "lost"
     },
     {
       "away": "Espanyol",
@@ -124,18 +124,18 @@
     }
   ],
   "clv": {
-    "beats": 17,
-    "total": 28
+    "beats": 19,
+    "total": 30
   },
   "day": 54,
   "death_date": null,
-  "delta_cents": -893,
+  "delta_cents": -1093,
   "diploma": null,
   "diploma_day": 56,
   "diploma_in": 2,
-  "equity_cents": 9107,
+  "equity_cents": 8907,
   "generation": 1,
-  "health": 0.759,
+  "health": 0.742,
   "history": [
     {
       "date": "2026-10-13",
@@ -351,11 +351,11 @@
     },
     {
       "date": "2026-12-05",
-      "equity_cents": 9107
+      "equity_cents": 8907
     }
   ],
   "hunger_total_cents": 1325,
-  "last_run": "2026-12-05T12:11:14.342618+00:00",
+  "last_run": "2026-12-05T21:16:52.600034+00:00",
   "lessons": [
     "Le modèle seul fait moins bien que le marché (RPS 0,231 contre 0,193) : ne pas le suivre sans cause vérifiée (16 cas)",
     "Mes ajustements de quelques points au marché ne le battent pas encore (RPS 0,224 contre 0,223, 14 cas) : n'écarte du marché que sur absence confirmée (14 cas)",
@@ -371,8 +371,8 @@
   "rank": {
     "division": "II",
     "next": "Argent III",
-    "progress": 0.25,
-    "score": 0.492,
+    "progress": 0.5,
+    "score": 0.5,
     "tier": "Argent"
   },
   "sources": [
@@ -442,15 +442,15 @@
     {
       "description": "Listes de blessures, suspensions et compositions probables de Premier League par journée, utile pour les matchs anglais.",
       "id": "sports-mole",
-      "score": 0.0115,
+      "score": 0.0101,
       "status": "kept",
-      "uses": 23
+      "uses": 26
     }
   ],
   "stats": {
-    "bets": 28,
-    "clv_avg": 0.008103571428571429,
-    "roi": 0.07714285714285714,
+    "bets": 29,
+    "clv_avg": 0.008796666666666668,
+    "roi": 0.04,
     "won": 13
   },
   "streak": 0,
@@ -491,5 +491,5 @@
       "label": "Diplômé"
     }
   ],
-  "updated_at": "2026-12-05T12:11:14.342618+00:00"
+  "updated_at": "2026-12-05T21:16:52.600034+00:00"
 }
