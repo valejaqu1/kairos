@@ -3856,7 +3856,7 @@
     "event_id": "88d35821624d281c227d9e8d6aa4e2b8",
     "home": "Bournemouth",
     "note": "Un aperçu Bournemouth-Hull existe sur Sports Mole mais sans absents lisibles ; le modèle (0,43) s'écarte énormément du marché (0,71) sans cause vérifiée, donc je reste au marché.",
-    "outcome": null,
+    "outcome": 2,
     "p_kairos": [
       0.71,
       0.18,
@@ -3872,9 +3872,9 @@
       0.3011,
       0.2692
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.6481,
+    "rps_market": 0.643823,
+    "rps_model": 0.359355,
     "sources": [],
     "sport_key": "soccer_epl",
     "void": false
@@ -3948,7 +3948,7 @@
     "event_id": "04d179c8e39e54b01cb2a4477a92b5f5",
     "home": "Chelsea",
     "note": "Absences des deux côtés (Joao Pedro, Lacroix, Hato, James pour Chelsea ; Ekitike, Leoni, Bradley pour Liverpool, Gakpo et Gravenberch douteux) qui se compensent : je reste au marché.",
-    "outcome": null,
+    "outcome": 0,
     "p_kairos": [
       0.28,
       0.25,
@@ -3964,9 +3964,9 @@
       0.2502,
       0.3845
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.36965,
+    "rps_market": 0.370972,
+    "rps_model": 0.275342,
     "sources": [
       "sports-mole"
     ],
@@ -3980,7 +3980,7 @@
     "event_id": "c1b32a69a95876364c09e6c6fbae8a18",
     "home": "Aston Villa",
     "note": "Villa sans Onana ni Ruggeri, Palace sans Sarr, Riad ni Tomiyasu : absences équilibrées, je reste au marché.",
-    "outcome": null,
+    "outcome": 1,
     "p_kairos": [
       0.58,
       0.23,
@@ -3996,9 +3996,9 @@
       0.2181,
       0.1553
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.18625,
+    "rps_market": 0.186287,
+    "rps_model": 0.208373,
     "sources": [
       "sports-mole"
     ],
@@ -4012,7 +4012,7 @@
     "event_id": "d9b748c2294aa4a1c25edef3545c3dc1",
     "home": "Leeds United",
     "note": "Leeds sans James ni Joseph, Ipswich sans Palacios : rien qui justifie de quitter le marché.",
-    "outcome": null,
+    "outcome": 0,
     "p_kairos": [
       0.67,
       0.2,
@@ -4028,9 +4028,9 @@
       0.2209,
       0.156
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.0629,
+    "rps_market": 0.060226,
+    "rps_model": 0.083195,
     "sources": [
       "sports-mole"
     ],
