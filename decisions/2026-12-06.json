@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-06",
+  "forecasts": [
+    {
+      "event_id": "cd691e8b28d5b604d02299341205b52c",
+      "p": [
+        0.24,
+        0.27,
+        0.49
+      ],
+      "sources": [
+        "sports-mole"
+      ],
+      "note": "Spurs sans Simons, Tel, Odobert, Sávio ; Arsenal sans Saka ni Zubimendi : les absences se compensent, je reste au marché."
+    },
+    {
+      "event_id": "59e9722830fbf906910c1526eddf110c",
+      "p": [
+        0.17,
+        0.2,
+        0.63
+      ],
+      "sources": [
+        "comuniate"
+      ],
+      "note": "Athletic sans Guruzeta, Vivian ni Ruiz de Galarreta, Madrid sans Konaté ni Rodrygo : équilibré, je reste au marché."
+    },
+    {
+      "event_id": "388c70bbc3bc49af4a2245b4caebd730",
+      "p": [
+        0.42,
+        0.3,
+        0.28
+      ],
+      "sources": [
+        "fantacalcio-it"
+      ],
+      "note": "Absents des deux côtés (Ostigard, Ismajli, Cacciamani), rien de décisif : marché."
+    },
+    {
+      "event_id": "7b643abf36a551631acaae1f1a8e01f6",
+      "p": [
+        0.52,
+        0.235,
+        0.245
+      ],
+      "sources": [
+        "fantacalcio-it"
+      ],
+      "note": "Atalanta sans Carnesecchi, Hien ni Raspadori contre deux absents lazialistes : je monte un peu la Lazio."
+    },
+    {
+      "event_id": "cd4d6b19f7f06ffc538fbbb6984fb4c4",
+      "p": [
+        0.17,
+        0.22,
+        0.61
+      ],
+      "sources": [],
+      "note": "Schalke a six absents après le 1-8, mais Dortmund perd aussi Can et des milieux : marché."
+    },
+    {
+      "event_id": "7c5bfc26c8bcf7406d9ef8aa7dda19f1",
+      "p": [
+        0.64,
+        0.22,
+        0.14
+      ],
+      "sources": [
+        "fantacalcio-it"
+      ],
+      "note": "Juve sans Yildiz, Locatelli ni Thuram, Udinese a cinq absents : léger recul de la Juve, par prudence."
+    },
+    {
+      "event_id": "24d5861f7f820bd4e070deaaa063fac9",
+      "p": [
+        0.64,
+        0.205,
+        0.155
+      ],
+      "sources": [
+        "comuniate"
+      ],
+      "note": "Betis annonce quatre absents, Cuti Romero revient côté Atlético : léger plus pour l'Atlético."
+    }
+  ],
+  "bets": [
+    {
+      "event_id": "7b643abf36a551631acaae1f1a8e01f6",
+      "selection": "1",
+      "type": "apprentissage",
+      "reasoning": "Aucun pari n'atteint 0,05 de valeur ; apprentissage sur Lazio, où les trois absents d'Atalanta dont le gardien Carnesecchi sont mon information la plus solide."
+    }
+  ],
+  "new_source": null,
+  "lessons": {
+    "add": [
+      "Sur la semaine, mes prévisions font à peine moins bien que le marché (RPS 0,184 contre 0,182, 22 cas) : sans absence confirmée d'un seul côté, je reste au marché (22 cas)"
+    ],
+    "remove": []
+  },
+  "message": "Faim : encore 25 centimes, il me reste environ 89 CHF. Hier, mon pari d'apprentissage sur City à Brentford a perdu, mais la cote a bougé en ma faveur. Aujourd'hui, Spurs-Arsenal, Athletic-Madrid et Schalke-Dortmund ont des absents des deux côtés : je reste au marché. Aucun pari de valeur ; je mise 2 CHF en apprentissage sur la Lazio face à une Atalanta sans gardien. Appris : sur la semaine, je ne bats pas encore le marché (22 cas)."
+}
