@@ -4108,7 +4108,7 @@
     "event_id": "388c70bbc3bc49af4a2245b4caebd730",
     "home": "Genoa",
     "note": "Absents des deux côtés (Ostigard, Ismajli, Cacciamani), rien de décisif : marché.",
-    "outcome": null,
+    "outcome": 1,
     "p_kairos": [
       0.42,
       0.3,
@@ -4124,9 +4124,9 @@
       0.2556,
       0.3176
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.1274,
+    "rps_market": 0.125087,
+    "rps_model": 0.141503,
     "sources": [
       "fantacalcio-it"
     ],
@@ -4140,7 +4140,7 @@
     "event_id": "7b643abf36a551631acaae1f1a8e01f6",
     "home": "Lazio",
     "note": "Atalanta sans Carnesecchi, Hien ni Raspadori contre deux absents lazialistes : je monte un peu la Lazio.",
-    "outcome": null,
+    "outcome": 1,
     "p_kairos": [
       0.52,
       0.235,
@@ -4156,9 +4156,9 @@
       0.2444,
       0.2692
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.165213,
+    "rps_market": 0.159944,
+    "rps_model": 0.154527,
     "sources": [
       "fantacalcio-it"
     ],
@@ -4172,7 +4172,7 @@
     "event_id": "cd4d6b19f7f06ffc538fbbb6984fb4c4",
     "home": "FC Schalke 04",
     "note": "Schalke a six absents après le 1-8, mais Dortmund perd aussi Can et des milieux : marché.",
-    "outcome": null,
+    "outcome": 2,
     "p_kairos": [
       0.17,
       0.22,
@@ -4188,9 +4188,9 @@
       0.242,
       0.68
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.0905,
+    "rps_market": 0.092534,
+    "rps_model": 0.054242,
     "sources": [],
     "sport_key": "soccer_germany_bundesliga",
     "void": false
