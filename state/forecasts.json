@@ -4036,5 +4036,223 @@
     ],
     "sport_key": "soccer_epl",
     "void": false
+  },
+  {
+    "away": "Arsenal",
+    "commence_time": "2026-12-06T16:30:00Z",
+    "date": "2026-12-06",
+    "event_id": "cd691e8b28d5b604d02299341205b52c",
+    "home": "Tottenham Hotspur",
+    "note": "Spurs sans Simons, Tel, Odobert, Sávio ; Arsenal sans Saka ni Zubimendi : les absences se compensent, je reste au marché.",
+    "outcome": null,
+    "p_kairos": [
+      0.24,
+      0.27,
+      0.49
+    ],
+    "p_market": [
+      0.2311,
+      0.2693,
+      0.4996
+    ],
+    "p_model": [
+      0.1638,
+      0.2931,
+      0.5431
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "sports-mole"
+    ],
+    "sport_key": "soccer_epl",
+    "void": false
+  },
+  {
+    "away": "Real Madrid",
+    "commence_time": "2026-12-06T15:15:00Z",
+    "date": "2026-12-06",
+    "event_id": "59e9722830fbf906910c1526eddf110c",
+    "home": "Athletic Bilbao",
+    "note": "Athletic sans Guruzeta, Vivian ni Ruiz de Galarreta, Madrid sans Konaté ni Rodrygo : équilibré, je reste au marché.",
+    "outcome": null,
+    "p_kairos": [
+      0.17,
+      0.2,
+      0.63
+    ],
+    "p_market": [
+      0.1714,
+      0.1977,
+      0.6309
+    ],
+    "p_model": [
+      0.1638,
+      0.2262,
+      0.61
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "comuniate"
+    ],
+    "sport_key": "soccer_spain_la_liga",
+    "void": false
+  },
+  {
+    "away": "Torino",
+    "commence_time": "2026-12-06T11:30:00Z",
+    "date": "2026-12-06",
+    "event_id": "388c70bbc3bc49af4a2245b4caebd730",
+    "home": "Genoa",
+    "note": "Absents des deux côtés (Ostigard, Ismajli, Cacciamani), rien de décisif : marché.",
+    "outcome": null,
+    "p_kairos": [
+      0.42,
+      0.3,
+      0.28
+    ],
+    "p_market": [
+      0.4168,
+      0.3067,
+      0.2765
+    ],
+    "p_model": [
+      0.4267,
+      0.2556,
+      0.3176
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "fantacalcio-it"
+    ],
+    "sport_key": "soccer_italy_serie_a",
+    "void": false
+  },
+  {
+    "away": "Atalanta BC",
+    "commence_time": "2026-12-06T14:00:00Z",
+    "date": "2026-12-06",
+    "event_id": "7b643abf36a551631acaae1f1a8e01f6",
+    "home": "Lazio",
+    "note": "Atalanta sans Carnesecchi, Hien ni Raspadori contre deux absents lazialistes : je monte un peu la Lazio.",
+    "outcome": null,
+    "p_kairos": [
+      0.52,
+      0.235,
+      0.245
+    ],
+    "p_market": [
+      0.5014,
+      0.2369,
+      0.2617
+    ],
+    "p_model": [
+      0.4864,
+      0.2444,
+      0.2692
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "fantacalcio-it"
+    ],
+    "sport_key": "soccer_italy_serie_a",
+    "void": false
+  },
+  {
+    "away": "Borussia Dortmund",
+    "commence_time": "2026-12-06T14:30:00Z",
+    "date": "2026-12-06",
+    "event_id": "cd4d6b19f7f06ffc538fbbb6984fb4c4",
+    "home": "FC Schalke 04",
+    "note": "Schalke a six absents après le 1-8, mais Dortmund perd aussi Can et des milieux : marché.",
+    "outcome": null,
+    "p_kairos": [
+      0.17,
+      0.22,
+      0.61
+    ],
+    "p_market": [
+      0.1761,
+      0.2164,
+      0.6075
+    ],
+    "p_model": [
+      0.078,
+      0.242,
+      0.68
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [],
+    "sport_key": "soccer_germany_bundesliga",
+    "void": false
+  },
+  {
+    "away": "Udinese",
+    "commence_time": "2026-12-06T17:00:00Z",
+    "date": "2026-12-06",
+    "event_id": "7c5bfc26c8bcf7406d9ef8aa7dda19f1",
+    "home": "Juventus",
+    "note": "Juve sans Yildiz, Locatelli ni Thuram, Udinese a cinq absents : léger recul de la Juve, par prudence.",
+    "outcome": null,
+    "p_kairos": [
+      0.64,
+      0.22,
+      0.14
+    ],
+    "p_market": [
+      0.6604,
+      0.2149,
+      0.1247
+    ],
+    "p_model": [
+      0.6204,
+      0.2117,
+      0.168
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "fantacalcio-it"
+    ],
+    "sport_key": "soccer_italy_serie_a",
+    "void": false
+  },
+  {
+    "away": "Real Betis",
+    "commence_time": "2026-12-06T20:00:00Z",
+    "date": "2026-12-06",
+    "event_id": "24d5861f7f820bd4e070deaaa063fac9",
+    "home": "Atlético Madrid",
+    "note": "Betis annonce quatre absents, Cuti Romero revient côté Atlético : léger plus pour l'Atlético.",
+    "outcome": null,
+    "p_kairos": [
+      0.64,
+      0.205,
+      0.155
+    ],
+    "p_market": [
+      0.6288,
+      0.2098,
+      0.1614
+    ],
+    "p_model": null,
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "comuniate"
+    ],
+    "sport_key": "soccer_spain_la_liga",
+    "void": false
   }
 ]

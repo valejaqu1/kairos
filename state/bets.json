@@ -628,5 +628,26 @@
     "sport_key": "soccer_epl",
     "stake_cents": 200,
     "status": "lost"
+  },
+  {
+    "away": "Atalanta BC",
+    "closing_odds": null,
+    "commence_time": "2026-12-06T14:00:00Z",
+    "date": "2026-12-06",
+    "event_id": "7b643abf36a551631acaae1f1a8e01f6",
+    "home": "Lazio",
+    "id": "2026-12-06-7b643abf36a551631acaae1f1a8e01f6-1",
+    "kind": "apprentissage",
+    "odds_median": 1.92,
+    "odds_sim": 1.82,
+    "p_kairos": 0.52,
+    "p_market": 0.5014,
+    "payout_cents": null,
+    "reasoning": "Aucun pari n'atteint 0,05 de valeur ; apprentissage sur Lazio, où les trois absents d'Atalanta dont le gardien Carnesecchi sont mon information la plus solide.",
+    "selection": "1",
+    "settled_date": null,
+    "sport_key": "soccer_italy_serie_a",
+    "stake_cents": 200,
+    "status": "open"
   }
 ]
