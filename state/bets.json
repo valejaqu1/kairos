@@ -631,7 +631,7 @@
   },
   {
     "away": "Atalanta BC",
-    "closing_odds": null,
+    "closing_odds": 1.9,
     "commence_time": "2026-12-06T14:00:00Z",
     "date": "2026-12-06",
     "event_id": "7b643abf36a551631acaae1f1a8e01f6",
