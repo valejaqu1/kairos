@@ -3886,7 +3886,7 @@
     "event_id": "fead8c029f933d58e55e0bd36236e87e",
     "home": "Manchester United",
     "note": "Aucune liste d'absents trouvée pour Man United-Coventry (seulement un « must-win » narratif) ; marché et modèle concordent, je ne bouge pas.",
-    "outcome": null,
+    "outcome": 0,
     "p_kairos": [
       0.64,
       0.195,
@@ -3902,9 +3902,9 @@
       0.1973,
       0.1725
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.078412,
+    "rps_market": 0.078635,
+    "rps_model": 0.083308,
     "sources": [],
     "sport_key": "soccer_epl",
     "void": false
@@ -3916,7 +3916,7 @@
     "event_id": "0914c4bf6d6a0d17ddd946b34b4e8912",
     "home": "Brentford",
     "note": "Sports Mole : Brentford sans Wilson, Collins, Henry, Hickey, Furo ni Milambo, alors que City n'a aucun absent ; je pousse légèrement vers City.",
-    "outcome": null,
+    "outcome": 1,
     "p_kairos": [
       0.26,
       0.24,
@@ -3932,9 +3932,9 @@
       0.2714,
       0.3888
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.1588,
+    "rps_market": 0.151201,
+    "rps_model": 0.13332,
     "sources": [
       "sports-mole"
     ],
