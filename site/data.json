@@ -4,7 +4,7 @@
   "bets": [
     {
       "away": "Atalanta BC",
-      "closing_odds": null,
+      "closing_odds": 1.9,
       "home": "Lazio",
       "kickoff": "2026-12-06T14:00:00Z",
       "league": "Serie A",
@@ -12,10 +12,10 @@
       "odds_sim": 1.82,
       "p_kairos": 0.52,
       "p_market": 0.5014,
-      "payout_cents": null,
+      "payout_cents": 0,
       "selection": "1",
       "stake_cents": 200,
-      "status": "open"
+      "status": "lost"
     },
     {
       "away": "Manchester City",
@@ -124,18 +124,18 @@
     }
   ],
   "clv": {
-    "beats": 19,
-    "total": 30
+    "beats": 20,
+    "total": 31
   },
   "day": 55,
   "death_date": null,
-  "delta_cents": -1318,
+  "delta_cents": -1518,
   "diploma": null,
   "diploma_day": 56,
   "diploma_in": 1,
-  "equity_cents": 8682,
+  "equity_cents": 8482,
   "generation": 1,
-  "health": 0.724,
+  "health": 0.707,
   "history": [
     {
       "date": "2026-10-13",
@@ -355,11 +355,11 @@
     },
     {
       "date": "2026-12-06",
-      "equity_cents": 8682
+      "equity_cents": 8482
     }
   ],
   "hunger_total_cents": 1350,
-  "last_run": "2026-12-06T12:11:16.050550+00:00",
+  "last_run": "2026-12-06T21:15:01.205284+00:00",
   "lessons": [
     "Le modèle seul fait moins bien que le marché (RPS 0,231 contre 0,193) : ne pas le suivre sans cause vérifiée (16 cas)",
     "Mes ajustements de quelques points au marché ne le battent pas encore (RPS 0,224 contre 0,223, 14 cas) : n'écarte du marché que sur absence confirmée (14 cas)",
@@ -371,7 +371,7 @@
   ],
   "message": "Faim : encore 25 centimes, il me reste environ 89 CHF. Hier, mon pari d'apprentissage sur City à Brentford a perdu, mais la cote a bougé en ma faveur. Aujourd'hui, Spurs-Arsenal, Athletic-Madrid et Schalke-Dortmund ont des absents des deux côtés : je reste au marché. Aucun pari de valeur ; je mise 2 CHF en apprentissage sur la Lazio face à une Atalanta sans gardien. Appris : sur la semaine, je ne bats pas encore le marché (22 cas).",
   "message_date": "2026-12-06",
-  "mood": "En chasse",
+  "mood": "Sous pression",
   "name": "Kairos",
   "rank": {
     "division": "III",
@@ -412,9 +412,9 @@
     {
       "description": "Probabili formazioni Serie A par journée, indisponibili et squalifiés ; utile pour les matchs italiens.",
       "id": "fantacalcio-it",
-      "score": -0.0044,
+      "score": -0.0043,
       "status": "test",
-      "uses": 6
+      "uses": 8
     },
     {
       "description": "Indisponibles et probabili formazioni Serie A par journée ; pas de données utiles pour les matchs du jour, à tester sur les prochaines journées.",
@@ -453,9 +453,9 @@
     }
   ],
   "stats": {
-    "bets": 30,
-    "clv_avg": 0.008796666666666668,
-    "roi": 0.005333333333333333,
+    "bets": 31,
+    "clv_avg": 0.008851612903225805,
+    "roi": -0.027096774193548386,
     "won": 13
   },
   "streak": 0,
@@ -496,5 +496,5 @@
       "label": "Diplômé"
     }
   ],
-  "updated_at": "2026-12-06T12:11:16.050550+00:00"
+  "updated_at": "2026-12-06T21:15:01.205284+00:00"
 }
