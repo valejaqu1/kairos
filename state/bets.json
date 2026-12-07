@@ -652,7 +652,7 @@
   },
   {
     "away": "Málaga",
-    "closing_odds": null,
+    "closing_odds": 1.43,
     "commence_time": "2026-12-07T20:00:00Z",
     "date": "2026-12-07",
     "event_id": "dce7c3c907eb304c1884dc9f87ecda2f",
