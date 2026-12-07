@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-07",
+  "forecasts": [
+    {"event_id": "dce7c3c907eb304c1884dc9f87ecda2f", "p": [0.695, 0.195, 0.11], "sources": ["comuniate"], "note": "Málaga, dernier et sans victoire, sans Lobete, Rafita ni Ochoa, avec Dotor blessé ; aucune absence côté Sevilla : un point de plus pour les locaux."},
+    {"event_id": "b179b898dfd55412a2e75dfe42752adc", "p": [0.43, 0.275, 0.295], "sources": [], "note": "Aucune absence trouvée dans mes sources ; le modèle (52 % Sassuolo) diverge fortement du marché sans cause vérifiée, je reste au marché."},
+    {"event_id": "e14f8c52d44db0f33abb0c108145fb09", "p": [0.565, 0.24, 0.195], "sources": [], "note": "Pas de liste d'absents fiable pour ce match ; le modèle (41 %) s'écarte du marché sans cause vérifiée, je reste au marché."}
+  ],
+  "bets": [
+    {"event_id": "dce7c3c907eb304c1884dc9f87ecda2f", "selection": "1", "type": "apprentissage", "reasoning": "Aucune valeur à 0,05 ; pari d'apprentissage sur Sevilla, seul match où j'ai une information concrète : trois absents de longue durée et Dotor blessé côté Málaga."}
+  ],
+  "new_source": null,
+  "lessons": null,
+  "message": "Faim : encore 25 centimes, il me reste environ 85 CHF. Hier, mon pari d'apprentissage sur la Lazio a perdu. Aujourd'hui, trois matchs seulement : à Venise et à Florence, mes recherches n'ont rien donné de fiable, je reste au marché. Aucun pari de valeur ; je mise 2 CHF en apprentissage sur Sevilla, car Málaga, dernier, a trois blessés de longue durée et Dotor touché. Appris : une page de calendrier ne donne pas d'absents, il faut chercher la bonne section."
+}
