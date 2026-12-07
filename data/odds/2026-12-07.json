@@ -1,0 +1,74 @@
+{
+  "events": [
+    {
+      "away": "Málaga",
+      "commence_time": "2026-12-07T20:00:00Z",
+      "event_id": "dce7c3c907eb304c1884dc9f87ecda2f",
+      "home": "Sevilla",
+      "median": {
+        "1": 1.435,
+        "2": 7.255,
+        "X": 4.51
+      },
+      "n_books": 20,
+      "p_market": [
+        0.6798,
+        0.1999,
+        0.1203
+      ],
+      "sim": {
+        "1": 1.36,
+        "2": 6.89,
+        "X": 4.28
+      },
+      "sport_key": "soccer_spain_la_liga"
+    },
+    {
+      "away": "Sassuolo",
+      "commence_time": "2026-12-07T17:30:00Z",
+      "event_id": "b179b898dfd55412a2e75dfe42752adc",
+      "home": "Venezia",
+      "median": {
+        "1": 2.25,
+        "2": 3.155,
+        "X": 3.4
+      },
+      "n_books": 24,
+      "p_market": [
+        0.4259,
+        0.2758,
+        0.2984
+      ],
+      "sim": {
+        "1": 2.14,
+        "2": 3.0,
+        "X": 3.23
+      },
+      "sport_key": "soccer_italy_serie_a"
+    },
+    {
+      "away": "Cagliari",
+      "commence_time": "2026-12-07T19:45:00Z",
+      "event_id": "e14f8c52d44db0f33abb0c108145fb09",
+      "home": "Fiorentina",
+      "median": {
+        "1": 1.72,
+        "2": 4.675,
+        "X": 3.875
+      },
+      "n_books": 24,
+      "p_market": [
+        0.5642,
+        0.2394,
+        0.1964
+      ],
+      "sim": {
+        "1": 1.63,
+        "2": 4.44,
+        "X": 3.68
+      },
+      "sport_key": "soccer_italy_serie_a"
+    }
+  ],
+  "fetched_at": "2026-12-07T07:16:14.495829+00:00"
+}

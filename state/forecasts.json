@@ -4044,7 +4044,7 @@
     "event_id": "cd691e8b28d5b604d02299341205b52c",
     "home": "Tottenham Hotspur",
     "note": "Spurs sans Simons, Tel, Odobert, Sávio ; Arsenal sans Saka ni Zubimendi : les absences se compensent, je reste au marché.",
-    "outcome": null,
+    "outcome": 1,
     "p_kairos": [
       0.24,
       0.27,
@@ -4060,9 +4060,9 @@
       0.2931,
       0.5431
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.14885,
+    "rps_market": 0.151504,
+    "rps_model": 0.160894,
     "sources": [
       "sports-mole"
     ],
@@ -4076,7 +4076,7 @@
     "event_id": "59e9722830fbf906910c1526eddf110c",
     "home": "Athletic Bilbao",
     "note": "Athletic sans Guruzeta, Vivian ni Ruiz de Galarreta, Madrid sans Konaté ni Rodrygo : équilibré, je reste au marché.",
-    "outcome": null,
+    "outcome": 1,
     "p_kairos": [
       0.17,
       0.2,
@@ -4092,9 +4092,9 @@
       0.2262,
       0.61
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.2129,
+    "rps_market": 0.213706,
+    "rps_model": 0.199465,
     "sources": [
       "comuniate"
     ],
@@ -4202,7 +4202,7 @@
     "event_id": "7c5bfc26c8bcf7406d9ef8aa7dda19f1",
     "home": "Juventus",
     "note": "Juve sans Yildiz, Locatelli ni Thuram, Udinese a cinq absents : léger recul de la Juve, par prudence.",
-    "outcome": null,
+    "outcome": 0,
     "p_kairos": [
       0.64,
       0.22,
@@ -4218,9 +4218,9 @@
       0.2117,
       0.168
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.0746,
+    "rps_market": 0.065439,
+    "rps_model": 0.086143,
     "sources": [
       "fantacalcio-it"
     ],
@@ -4234,7 +4234,7 @@
     "event_id": "24d5861f7f820bd4e070deaaa063fac9",
     "home": "Atlético Madrid",
     "note": "Betis annonce quatre absents, Cuti Romero revient côté Atlético : léger plus pour l'Atlético.",
-    "outcome": null,
+    "outcome": 2,
     "p_kairos": [
       0.64,
       0.205,
@@ -4246,8 +4246,8 @@
       0.1614
     ],
     "p_model": null,
-    "rps_kairos": null,
-    "rps_market": null,
+    "rps_kairos": 0.561812,
+    "rps_market": 0.54932,
     "rps_model": null,
     "sources": [
       "comuniate"
