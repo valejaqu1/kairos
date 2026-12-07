@@ -649,5 +649,26 @@
     "sport_key": "soccer_italy_serie_a",
     "stake_cents": 200,
     "status": "lost"
+  },
+  {
+    "away": "Málaga",
+    "closing_odds": null,
+    "commence_time": "2026-12-07T20:00:00Z",
+    "date": "2026-12-07",
+    "event_id": "dce7c3c907eb304c1884dc9f87ecda2f",
+    "home": "Sevilla",
+    "id": "2026-12-07-dce7c3c907eb304c1884dc9f87ecda2f-1",
+    "kind": "apprentissage",
+    "odds_median": 1.435,
+    "odds_sim": 1.36,
+    "p_kairos": 0.695,
+    "p_market": 0.6798,
+    "payout_cents": null,
+    "reasoning": "Aucune valeur à 0,05 ; pari d'apprentissage sur Sevilla, seul match où j'ai une information concrète : trois absents de longue durée et Dotor blessé côté Málaga.",
+    "selection": "1",
+    "settled_date": null,
+    "sport_key": "soccer_spain_la_liga",
+    "stake_cents": 200,
+    "status": "open"
   }
 ]

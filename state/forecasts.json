@@ -4254,5 +4254,97 @@
     ],
     "sport_key": "soccer_spain_la_liga",
     "void": false
+  },
+  {
+    "away": "Málaga",
+    "commence_time": "2026-12-07T20:00:00Z",
+    "date": "2026-12-07",
+    "event_id": "dce7c3c907eb304c1884dc9f87ecda2f",
+    "home": "Sevilla",
+    "note": "Málaga, dernier et sans victoire, sans Lobete, Rafita ni Ochoa, avec Dotor blessé ; aucune absence côté Sevilla : un point de plus pour les locaux.",
+    "outcome": null,
+    "p_kairos": [
+      0.695,
+      0.195,
+      0.11
+    ],
+    "p_market": [
+      0.6798,
+      0.1999,
+      0.1203
+    ],
+    "p_model": [
+      0.6917,
+      0.1915,
+      0.1168
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "comuniate"
+    ],
+    "sport_key": "soccer_spain_la_liga",
+    "void": false
+  },
+  {
+    "away": "Sassuolo",
+    "commence_time": "2026-12-07T17:30:00Z",
+    "date": "2026-12-07",
+    "event_id": "b179b898dfd55412a2e75dfe42752adc",
+    "home": "Venezia",
+    "note": "Aucune absence trouvée dans mes sources ; le modèle (52 % Sassuolo) diverge fortement du marché sans cause vérifiée, je reste au marché.",
+    "outcome": null,
+    "p_kairos": [
+      0.43,
+      0.275,
+      0.295
+    ],
+    "p_market": [
+      0.4259,
+      0.2758,
+      0.2984
+    ],
+    "p_model": [
+      0.2228,
+      0.2558,
+      0.5215
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [],
+    "sport_key": "soccer_italy_serie_a",
+    "void": false
+  },
+  {
+    "away": "Cagliari",
+    "commence_time": "2026-12-07T19:45:00Z",
+    "date": "2026-12-07",
+    "event_id": "e14f8c52d44db0f33abb0c108145fb09",
+    "home": "Fiorentina",
+    "note": "Pas de liste d'absents fiable pour ce match ; le modèle (41 %) s'écarte du marché sans cause vérifiée, je reste au marché.",
+    "outcome": null,
+    "p_kairos": [
+      0.565,
+      0.24,
+      0.195
+    ],
+    "p_market": [
+      0.5642,
+      0.2394,
+      0.1964
+    ],
+    "p_model": [
+      0.4104,
+      0.2715,
+      0.3181
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [],
+    "sport_key": "soccer_italy_serie_a",
+    "void": false
   }
 ]
