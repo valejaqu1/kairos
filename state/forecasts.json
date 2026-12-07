@@ -4262,7 +4262,7 @@
     "event_id": "dce7c3c907eb304c1884dc9f87ecda2f",
     "home": "Sevilla",
     "note": "Málaga, dernier et sans victoire, sans Lobete, Rafita ni Ochoa, avec Dotor blessé ; aucune absence côté Sevilla : un point de plus pour les locaux.",
-    "outcome": null,
+    "outcome": 0,
     "p_kairos": [
       0.695,
       0.195,
@@ -4278,9 +4278,9 @@
       0.1915,
       0.1168
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.052563,
+    "rps_market": 0.0585,
+    "rps_model": 0.054346,
     "sources": [
       "comuniate"
     ],
@@ -4294,7 +4294,7 @@
     "event_id": "b179b898dfd55412a2e75dfe42752adc",
     "home": "Venezia",
     "note": "Aucune absence trouvée dans mes sources ; le modèle (52 % Sassuolo) diverge fortement du marché sans cause vérifiée, je reste au marché.",
-    "outcome": null,
+    "outcome": 0,
     "p_kairos": [
       0.43,
       0.275,
@@ -4310,9 +4310,9 @@
       0.2558,
       0.5215
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.205963,
+    "rps_market": 0.209287,
+    "rps_model": 0.437949,
     "sources": [],
     "sport_key": "soccer_italy_serie_a",
     "void": false
@@ -4324,7 +4324,7 @@
     "event_id": "e14f8c52d44db0f33abb0c108145fb09",
     "home": "Fiorentina",
     "note": "Pas de liste d'absents fiable pour ce match ; le modèle (41 %) s'écarte du marché sans cause vérifiée, je reste au marché.",
-    "outcome": null,
+    "outcome": 0,
     "p_kairos": [
       0.565,
       0.24,
@@ -4340,9 +4340,9 @@
       0.2715,
       0.3181
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.113625,
+    "rps_market": 0.114247,
+    "rps_model": 0.224408,
     "sources": [],
     "sport_key": "soccer_italy_serie_a",
     "void": false
