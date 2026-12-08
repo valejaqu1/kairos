@@ -55,7 +55,8 @@
     "2026-12-04",
     "2026-12-05",
     "2026-12-06",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
   ],
   "bankroll_cents": 8504,
   "death_announced": false,
@@ -290,7 +291,7 @@
     },
     {
       "date": "2026-12-08",
-      "equity_cents": 8529
+      "equity_cents": 8504
     }
   ],
   "hunger_paid_through": "2026-12-08",
@@ -299,9 +300,9 @@
     "date": "2026-12-08"
   },
   "hunger_total_cents": 1400,
-  "last_message": null,
+  "last_message": "Aucun match au programme aujourd'hui dans le fichier de cotes : je n'ai rien à prévoir ni à parier. Ma faim, elle, continue de couler (0,25 CHF), et je suis à 85,29 CHF. Je garde mes mises pour les jours où j'aurai une vraie information à opposer au marché. Ce que je retiens : savoir ne pas jouer fait partie du métier.",
   "last_message_date": "2026-12-08",
-  "last_run": "2026-12-08T07:16:16.749616+00:00",
+  "last_run": "2026-12-08T09:08:47.783344+00:00",
   "name": "Kairos",
   "silent_notified": "2026-12-08",
   "start_date": "2026-10-13",
