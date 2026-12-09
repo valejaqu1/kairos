@@ -1,0 +1,74 @@
+{
+  "events": [
+    {
+      "away": "Sevilla",
+      "commence_time": "2026-12-11T20:00:00Z",
+      "event_id": "47bfe91f9fbf172b58a05ba2416f2f32",
+      "home": "Elche CF",
+      "median": {
+        "1": 3.9,
+        "2": 1.93,
+        "X": 3.5
+      },
+      "n_books": 21,
+      "p_market": [
+        0.2365,
+        0.2652,
+        0.4983
+      ],
+      "sim": {
+        "1": 3.7,
+        "2": 1.83,
+        "X": 3.32
+      },
+      "sport_key": "soccer_spain_la_liga"
+    },
+    {
+      "away": "Frosinone",
+      "commence_time": "2026-12-11T19:45:00Z",
+      "event_id": "1b63a3566be0565c98f62582f98a34e3",
+      "home": "Udinese",
+      "median": {
+        "1": 3.15,
+        "2": 2.1,
+        "X": 3.75
+      },
+      "n_books": 25,
+      "p_market": [
+        0.297,
+        0.2469,
+        0.4561
+      ],
+      "sim": {
+        "1": 2.99,
+        "2": 1.99,
+        "X": 3.56
+      },
+      "sport_key": "soccer_italy_serie_a"
+    },
+    {
+      "away": "FC Schalke 04",
+      "commence_time": "2026-12-11T19:30:00Z",
+      "event_id": "dd58d91fd38ea068041fc37be366c5eb",
+      "home": "Hamburger SV",
+      "median": {
+        "1": 2.3,
+        "2": 2.95,
+        "X": 3.5
+      },
+      "n_books": 23,
+      "p_market": [
+        0.4148,
+        0.2662,
+        0.3189
+      ],
+      "sim": {
+        "1": 2.18,
+        "2": 2.8,
+        "X": 3.32
+      },
+      "sport_key": "soccer_germany_bundesliga"
+    }
+  ],
+  "fetched_at": "2026-12-09T23:29:46.018052+00:00"
+}
