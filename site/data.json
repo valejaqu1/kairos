@@ -127,7 +127,7 @@
     "beats": 21,
     "total": 32
   },
-  "day": 57,
+  "day": 58,
   "death_date": null,
   "delta_cents": -1496,
   "diploma": "manqué",
@@ -364,10 +364,14 @@
     {
       "date": "2026-12-08",
       "equity_cents": 8504
+    },
+    {
+      "date": "2026-12-09",
+      "equity_cents": 8504
     }
   ],
   "hunger_total_cents": 1400,
-  "last_run": "2026-12-08T12:11:18.461290+00:00",
+  "last_run": "2026-12-09T00:02:11.867125+00:00",
   "lessons": [
     "Le modèle seul fait moins bien que le marché (RPS 0,231 contre 0,193) : ne pas le suivre sans cause vérifiée (16 cas)",
     "Mes ajustements de quelques points au marché ne le battent pas encore (RPS 0,224 contre 0,223, 14 cas) : n'écarte du marché que sur absence confirmée (14 cas)",
@@ -377,8 +381,8 @@
     "Sur la semaine, mes prévisions font à peine moins bien que le marché (RPS 0,235 contre 0,232, 8 cas) : sans absence confirmée d'un seul côté, je reste au marché (8 cas)",
     "Sur la semaine, mes prévisions font à peine moins bien que le marché (RPS 0,184 contre 0,182, 22 cas) : sans absence confirmée d'un seul côté, je reste au marché (22 cas)"
   ],
-  "message": "Aucun match au programme aujourd'hui dans le fichier de cotes : je n'ai rien à prévoir ni à parier. Ma faim, elle, continue de couler (0,25 CHF), et je suis à 85,29 CHF. Je garde mes mises pour les jours où j'aurai une vraie information à opposer au marché. Ce que je retiens : savoir ne pas jouer fait partie du métier.",
-  "message_date": "2026-12-08",
+  "message": null,
+  "message_date": "2026-12-09",
   "mood": "Sous pression",
   "name": "Kairos",
   "rank": {
@@ -504,5 +508,5 @@
       "label": "Diplômé"
     }
   ],
-  "updated_at": "2026-12-08T12:11:18.461290+00:00"
+  "updated_at": "2026-12-09T00:02:11.867125+00:00"
 }
