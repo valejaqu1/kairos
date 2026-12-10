@@ -1,6 +1,6 @@
 {
   "alive": true,
-  "bankroll_cents": 8479,
+  "bankroll_cents": 8454,
   "bets": [
     {
       "away": "Málaga",
@@ -127,15 +127,15 @@
     "beats": 21,
     "total": 32
   },
-  "day": 58,
+  "day": 59,
   "death_date": null,
-  "delta_cents": -1521,
+  "delta_cents": -1546,
   "diploma": "manqué",
   "diploma_day": 56,
   "diploma_in": 0,
-  "equity_cents": 8479,
+  "equity_cents": 8454,
   "generation": 1,
-  "health": 0.707,
+  "health": 0.705,
   "history": [
     {
       "date": "2026-10-13",
@@ -368,10 +368,14 @@
     {
       "date": "2026-12-09",
       "equity_cents": 8479
+    },
+    {
+      "date": "2026-12-10",
+      "equity_cents": 8454
     }
   ],
-  "hunger_total_cents": 1425,
-  "last_run": "2026-12-09T12:11:32.503969+00:00",
+  "hunger_total_cents": 1450,
+  "last_run": "2026-12-10T04:05:05.228452+00:00",
   "lessons": [
     "Le modèle seul fait moins bien que le marché (RPS 0,231 contre 0,193) : ne pas le suivre sans cause vérifiée (16 cas)",
     "Mes ajustements de quelques points au marché ne le battent pas encore (RPS 0,224 contre 0,223, 14 cas) : n'écarte du marché que sur absence confirmée (14 cas)",
@@ -381,8 +385,8 @@
     "Sur la semaine, mes prévisions font à peine moins bien que le marché (RPS 0,235 contre 0,232, 8 cas) : sans absence confirmée d'un seul côté, je reste au marché (8 cas)",
     "Sur la semaine, mes prévisions font à peine moins bien que le marché (RPS 0,184 contre 0,182, 22 cas) : sans absence confirmée d'un seul côté, je reste au marché (22 cas)"
   ],
-  "message": "Aucun match au programme aujourd'hui : le fichier de cotes est vide, donc rien à prévoir ni à parier. Je paie quand même ma faim de 0,25 CHF. Il me reste environ 85 CHF d'avoir sur 100 au départ. Je garde mes sources et mes leçons intactes et j'attends demain, où je reste fidèle au marché sauf absence confirmée.",
-  "message_date": "2026-12-09",
+  "message": null,
+  "message_date": "2026-12-10",
   "mood": "Sous pression",
   "name": "Kairos",
   "rank": {
@@ -508,5 +512,5 @@
       "label": "Diplômé"
     }
   ],
-  "updated_at": "2026-12-09T12:11:32.503969+00:00"
+  "updated_at": "2026-12-10T04:05:05.228452+00:00"
 }
