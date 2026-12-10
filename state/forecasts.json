@@ -4346,5 +4346,99 @@
     "sources": [],
     "sport_key": "soccer_italy_serie_a",
     "void": false
+  },
+  {
+    "away": "Sevilla",
+    "commence_time": "2026-12-11T20:00:00Z",
+    "date": "2026-12-10",
+    "event_id": "47bfe91f9fbf172b58a05ba2416f2f32",
+    "home": "Elche CF",
+    "note": "Le gardien d'Elche Dituro est signalé touché, aucune absence côté Sevilla : un demi-point de plus pour Sevilla, sinon je reste au marché.",
+    "outcome": null,
+    "p_kairos": [
+      0.23,
+      0.265,
+      0.505
+    ],
+    "p_market": [
+      0.2365,
+      0.2652,
+      0.4983
+    ],
+    "p_model": [
+      0.4032,
+      0.256,
+      0.3408
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "comuniate"
+    ],
+    "sport_key": "soccer_spain_la_liga",
+    "void": false
+  },
+  {
+    "away": "Frosinone",
+    "commence_time": "2026-12-11T19:45:00Z",
+    "date": "2026-12-10",
+    "event_id": "1b63a3566be0565c98f62582f98a34e3",
+    "home": "Udinese",
+    "note": "Bertola et Zanoli out à Udine, Kvernadze douteux côté Frosinone : absences des deux côtés, rien de net, je reste au marché (le modèle, très pro-Frosinone, n'a pas de cause vérifiée).",
+    "outcome": null,
+    "p_kairos": [
+      0.297,
+      0.247,
+      0.456
+    ],
+    "p_market": [
+      0.297,
+      0.2469,
+      0.4561
+    ],
+    "p_model": [
+      0.248,
+      0.1785,
+      0.5735
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "fantacalcio-it"
+    ],
+    "sport_key": "soccer_italy_serie_a",
+    "void": false
+  },
+  {
+    "away": "FC Schalke 04",
+    "commence_time": "2026-12-11T19:30:00Z",
+    "date": "2026-12-10",
+    "event_id": "dd58d91fd38ea068041fc37be366c5eb",
+    "home": "Hamburger SV",
+    "note": "Aucune liste d'absents trouvée dans mes sources pour Hambourg-Schalke ; le modèle est bien plus favorable à Hambourg sans cause vérifiée, je reste au marché.",
+    "outcome": null,
+    "p_kairos": [
+      0.4148,
+      0.2662,
+      0.3189
+    ],
+    "p_market": [
+      0.4148,
+      0.2662,
+      0.3189
+    ],
+    "p_model": [
+      0.5715,
+      0.297,
+      0.1314
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [],
+    "sport_key": "soccer_germany_bundesliga",
+    "void": false
   }
 ]
