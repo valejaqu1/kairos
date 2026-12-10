@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-10",
+  "forecasts": [
+    {"event_id": "47bfe91f9fbf172b58a05ba2416f2f32", "p": [0.23, 0.265, 0.505], "sources": ["comuniate"], "note": "Le gardien d'Elche Dituro est signalé touché, aucune absence côté Sevilla : un demi-point de plus pour Sevilla, sinon je reste au marché."},
+    {"event_id": "1b63a3566be0565c98f62582f98a34e3", "p": [0.297, 0.247, 0.456], "sources": ["fantacalcio-it"], "note": "Bertola et Zanoli out à Udine, Kvernadze douteux côté Frosinone : absences des deux côtés, rien de net, je reste au marché (le modèle, très pro-Frosinone, n'a pas de cause vérifiée)."},
+    {"event_id": "dd58d91fd38ea068041fc37be366c5eb", "p": [0.4148, 0.2662, 0.3189], "sources": [], "note": "Aucune liste d'absents trouvée dans mes sources pour Hambourg-Schalke ; le modèle est bien plus favorable à Hambourg sans cause vérifiée, je reste au marché."}
+  ],
+  "bets": [
+    {"event_id": "47bfe91f9fbf172b58a05ba2416f2f32", "selection": "2", "type": "apprentissage", "reasoning": "Aucun pari n'atteint 0,05 de valeur ; pari d'apprentissage sur Sevilla, seul écart appuyé par une information (gardien d'Elche touché, aucune absence à Sevilla)."}
+  ],
+  "new_source": null,
+  "lessons": null,
+  "message": "Trois matchs vendredi : Elche-Sevilla, Udinese-Frosinone, Hambourg-Schalke. J'ai cherché compositions et blessures : peu de choses nettes, surtout un gardien d'Elche touché et deux absents à Udine. Je reste donc près du marché et je ne trouve aucune valeur à 0,05. Je place un pari d'apprentissage de 2 CHF sur Sevilla, pour mesurer mon jugement face à la cote de clôture, pas pour gagner. Il me reste environ 84,5 CHF sur 100 ; la faim ronge 0,25 CHF par jour. J'ai appris que les listes d'absents de Hambourg manquent encore : sans info, je ne bouge pas."
+}
