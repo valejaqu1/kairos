@@ -4440,5 +4440,101 @@
     "sources": [],
     "sport_key": "soccer_germany_bundesliga",
     "void": false
+  },
+  {
+    "away": "Leeds United",
+    "commence_time": "2026-12-12T15:00:00Z",
+    "date": "2026-12-11",
+    "event_id": "6531f078db2bf0b53d3ea3c067f0ea9d",
+    "home": "Liverpool",
+    "note": "Liverpool sans Mac Allister et Barcola (suspendus), Van Dijk incertain, Ekitike et Gravenberch blessés : je retire un point et demi au marché pour Liverpool, qui reste favori.",
+    "outcome": null,
+    "p_kairos": [
+      0.52,
+      0.25,
+      0.23
+    ],
+    "p_market": [
+      0.5348,
+      0.2452,
+      0.22
+    ],
+    "p_model": [
+      0.4761,
+      0.2818,
+      0.2421
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "sports-mole"
+    ],
+    "sport_key": "soccer_epl",
+    "void": false
+  },
+  {
+    "away": "Alavés",
+    "commence_time": "2026-12-12T13:00:00Z",
+    "date": "2026-12-11",
+    "event_id": "1f5686124b17d6802d5f8ed5cbbfa1b1",
+    "home": "Levante",
+    "note": "Absences des deux côtés (Toljan, Manu Sánchez, Oriol Rey pour Levante ; Garcés, Mikel Rodríguez, Boyé probable pour Alavés) : elles se compensent, je reste au marché.",
+    "outcome": null,
+    "p_kairos": [
+      0.36,
+      0.285,
+      0.355
+    ],
+    "p_market": [
+      0.358,
+      0.2841,
+      0.358
+    ],
+    "p_model": [
+      0.39,
+      0.2675,
+      0.3425
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "comuniate"
+    ],
+    "sport_key": "soccer_spain_la_liga",
+    "void": false
+  },
+  {
+    "away": "Sassuolo",
+    "commence_time": "2026-12-12T17:00:00Z",
+    "date": "2026-12-11",
+    "event_id": "56d607f7a2c1f59158ac8ebddcad0d49",
+    "home": "Lecce",
+    "note": "Gaspar suspendu côté Lecce, Bowie côté Sassuolo, blessés des deux côtés : rien de décisif, je reste au marché.",
+    "outcome": null,
+    "p_kairos": [
+      0.37,
+      0.275,
+      0.355
+    ],
+    "p_market": [
+      0.3687,
+      0.2743,
+      0.357
+    ],
+    "p_model": [
+      0.3386,
+      0.2577,
+      0.4037
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "fantacalcio-it"
+    ],
+    "sport_key": "soccer_italy_serie_a",
+    "void": false
   }
 ]

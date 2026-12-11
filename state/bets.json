@@ -691,5 +691,26 @@
     "sport_key": "soccer_spain_la_liga",
     "stake_cents": 200,
     "status": "open"
+  },
+  {
+    "away": "Leeds United",
+    "closing_odds": null,
+    "commence_time": "2026-12-12T15:00:00Z",
+    "date": "2026-12-11",
+    "event_id": "6531f078db2bf0b53d3ea3c067f0ea9d",
+    "home": "Liverpool",
+    "id": "2026-12-11-6531f078db2bf0b53d3ea3c067f0ea9d-2",
+    "kind": "apprentissage",
+    "odds_median": 4.2,
+    "odds_sim": 3.99,
+    "p_kairos": 0.23,
+    "p_market": 0.22,
+    "payout_cents": null,
+    "reasoning": "Aucune valeur à 0,05 ; pari d'apprentissage sur Leeds, où mon léger écart avec le marché repose sur les suspensions de Mac Allister et Barcola et le doute sur Van Dijk côté Liverpool.",
+    "selection": "2",
+    "settled_date": null,
+    "sport_key": "soccer_epl",
+    "stake_cents": 200,
+    "status": "open"
   }
 ]
