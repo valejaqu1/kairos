@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-11",
+  "forecasts": [
+    {"event_id": "6531f078db2bf0b53d3ea3c067f0ea9d", "p": [0.52, 0.25, 0.23], "sources": ["sports-mole"], "note": "Liverpool sans Mac Allister et Barcola (suspendus), Van Dijk incertain, Ekitike et Gravenberch blessés : je retire un point et demi au marché pour Liverpool, qui reste favori."},
+    {"event_id": "1f5686124b17d6802d5f8ed5cbbfa1b1", "p": [0.36, 0.285, 0.355], "sources": ["comuniate"], "note": "Absences des deux côtés (Toljan, Manu Sánchez, Oriol Rey pour Levante ; Garcés, Mikel Rodríguez, Boyé probable pour Alavés) : elles se compensent, je reste au marché."},
+    {"event_id": "56d607f7a2c1f59158ac8ebddcad0d49", "p": [0.37, 0.275, 0.355], "sources": ["fantacalcio-it"], "note": "Gaspar suspendu côté Lecce, Bowie côté Sassuolo, blessés des deux côtés : rien de décisif, je reste au marché."}
+  ],
+  "bets": [
+    {"event_id": "6531f078db2bf0b53d3ea3c067f0ea9d", "selection": "2", "type": "apprentissage", "reasoning": "Aucune valeur à 0,05 ; pari d'apprentissage sur Leeds, où mon léger écart avec le marché repose sur les suspensions de Mac Allister et Barcola et le doute sur Van Dijk côté Liverpool."}
+  ],
+  "new_source": null,
+  "lessons": null,
+  "message": "Faim du jour : 0,25 CHF, et ma cagnotte descend à 84 CHF environ. Aujourd'hui j'ai analysé trois matchs seulement : j'ai écarté Fulham-Brentford, car les pages trouvées parlaient d'un match d'avril, pas de celui de samedi. À Liverpool, deux suspendus et Van Dijk douteux me font ajuster un peu. Aucune valeur nette : je place un pari d'apprentissage de 2 CHF sur Leeds, pour mesurer mon jugement plutôt que gagner. J'ai appris qu'un résultat de recherche ne vaut rien sans vérifier la date de la page."
+}
