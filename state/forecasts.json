@@ -4536,5 +4536,37 @@
     ],
     "sport_key": "soccer_italy_serie_a",
     "void": false
+  },
+  {
+    "away": "Rayo Vallecano",
+    "commence_time": "2026-12-12T15:15:00Z",
+    "date": "2026-12-12",
+    "event_id": "b98705db1a69c7166527803c3fb333fb",
+    "home": "Villarreal",
+    "note": "Rayo sans Unai López (suspendu), Batalla ni Luiz Felipe (défenseurs centraux blessés) ; Villarreal sans Veiga, Buchanan, Diatta : léger avantage domicile vs marché.",
+    "outcome": null,
+    "p_kairos": [
+      0.62,
+      0.21,
+      0.17
+    ],
+    "p_market": [
+      0.6015,
+      0.215,
+      0.1834
+    ],
+    "p_model": [
+      0.619,
+      0.2237,
+      0.1573
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "comuniate"
+    ],
+    "sport_key": "soccer_spain_la_liga",
+    "void": false
   }
 ]
