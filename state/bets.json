@@ -694,7 +694,7 @@
   },
   {
     "away": "Leeds United",
-    "closing_odds": null,
+    "closing_odds": 3.7,
     "commence_time": "2026-12-12T15:00:00Z",
     "date": "2026-12-11",
     "event_id": "6531f078db2bf0b53d3ea3c067f0ea9d",
@@ -715,7 +715,7 @@
   },
   {
     "away": "Rayo Vallecano",
-    "closing_odds": null,
+    "closing_odds": 1.65,
     "commence_time": "2026-12-12T15:15:00Z",
     "date": "2026-12-12",
     "event_id": "b98705db1a69c7166527803c3fb333fb",
