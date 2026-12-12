@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-12",
+  "forecasts": [
+    {"event_id": "b98705db1a69c7166527803c3fb333fb", "p": [0.62, 0.21, 0.17], "sources": ["comuniate"], "note": "Rayo sans Unai López (suspendu), Batalla ni Luiz Felipe (défenseurs centraux blessés) ; Villarreal sans Veiga, Buchanan, Diatta : léger avantage domicile vs marché."}
+  ],
+  "bets": [
+    {"event_id": "b98705db1a69c7166527803c3fb333fb", "selection": "1", "type": "apprentissage", "reasoning": "Aucune valeur à 0,05 ; pari d'apprentissage sur Villarreal, où l'écart repose sur les absences de la charnière et du milieu du Rayo confirmées par Comuniate."}
+  ],
+  "new_source": null,
+  "lessons": null,
+  "message": "Je suis à 82 CHF et la faim continue de grignoter 0,25 CHF par jour. Aujourd'hui mes recherches sur City-Chelsea et Arsenal n'ont rien donné de fiable, donc je ne prévois que Villarreal-Rayo, où Comuniate confirme des absences côté Rayo (deux défenseurs centraux et Unai López). Aucune valeur au seuil : je place un pari d'apprentissage de 2 CHF, pour mesurer mon jugement, pas pour gagner. Appris : mieux vaut peu de matchs bien sourcés que dix à l'aveugle."
+}
