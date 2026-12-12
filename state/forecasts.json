@@ -4354,7 +4354,7 @@
     "event_id": "47bfe91f9fbf172b58a05ba2416f2f32",
     "home": "Elche CF",
     "note": "Le gardien d'Elche Dituro est signalé touché, aucune absence côté Sevilla : un demi-point de plus pour Sevilla, sinon je reste au marché.",
-    "outcome": null,
+    "outcome": 1,
     "p_kairos": [
       0.23,
       0.265,
@@ -4370,9 +4370,9 @@
       0.256,
       0.3408
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.153963,
+    "rps_market": 0.152118,
+    "rps_model": 0.139357,
     "sources": [
       "comuniate"
     ],
@@ -4386,7 +4386,7 @@
     "event_id": "1b63a3566be0565c98f62582f98a34e3",
     "home": "Udinese",
     "note": "Bertola et Zanoli out à Udine, Kvernadze douteux côté Frosinone : absences des deux côtés, rien de net, je reste au marché (le modèle, très pro-Frosinone, n'a pas de cause vérifiée).",
-    "outcome": null,
+    "outcome": 2,
     "p_kairos": [
       0.297,
       0.247,
@@ -4402,9 +4402,9 @@
       0.1785,
       0.5735
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.192073,
+    "rps_market": 0.192018,
+    "rps_model": 0.121703,
     "sources": [
       "fantacalcio-it"
     ],
@@ -4418,7 +4418,7 @@
     "event_id": "dd58d91fd38ea068041fc37be366c5eb",
     "home": "Hamburger SV",
     "note": "Aucune liste d'absents trouvée dans mes sources pour Hambourg-Schalke ; le modèle est bien plus favorable à Hambourg sans cause vérifiée, je reste au marché.",
-    "outcome": null,
+    "outcome": 2,
     "p_kairos": [
       0.4148,
       0.2662,
@@ -4434,9 +4434,9 @@
       0.297,
       0.1314
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.31791,
+    "rps_market": 0.31791,
+    "rps_model": 0.540452,
     "sources": [],
     "sport_key": "soccer_germany_bundesliga",
     "void": false
