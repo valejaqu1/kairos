@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-13",
+  "forecasts": [
+    {
+      "event_id": "6bcb14fbbc5d27f1c5554eacb02fb46e",
+      "p": [
+        0.715,
+        0.18,
+        0.105
+      ],
+      "sources": [
+        "comuniate"
+      ],
+      "note": "Simeone confirme l'absence de Julián Álvarez (David titulaire) : je retire un peu à l'Atlético face au marché."
+    },
+    {
+      "event_id": "b3903b03cf419718be3c7cdb35cc803d",
+      "p": [
+        0.65,
+        0.21,
+        0.14
+      ],
+      "sources": [
+        "comuniate"
+      ],
+      "note": "Bordalás confirme deux absences importantes côté Getafe (noms non précisés) : léger plus pour la Real Sociedad."
+    },
+    {
+      "event_id": "b0e098cb07f4916a905fbc0863b15492",
+      "p": [
+        0.89,
+        0.075,
+        0.035
+      ],
+      "sources": [
+        "comuniate"
+      ],
+      "note": "Vinícius titulaire, Valverde disponible, Moi Gómez (Osasuna) blessé : léger avantage Real Madrid."
+    },
+    {
+      "event_id": "fa2083aa036ed501e5e8290041f38046",
+      "p": [
+        0.28,
+        0.28,
+        0.44
+      ],
+      "sources": [
+        "comuniate"
+      ],
+      "note": "Aucune absence concrète trouvée : je reste au marché."
+    }
+  ],
+  "bets": [
+    {
+      "event_id": "b3903b03cf419718be3c7cdb35cc803d",
+      "selection": "1",
+      "type": "apprentissage",
+      "reasoning": "Aucun pari n'atteint 0,05 de valeur ; pari d'apprentissage sur la Real Sociedad, où deux absences confirmées de Getafe sont mon information la plus solide du jour."
+    }
+  ],
+  "new_source": null,
+  "lessons": {
+    "add": [
+      "Sur la semaine, mes prévisions battent à peine le marché (RPS 0,169 contre 0,171, 10 cas) : trop peu pour conclure, je ne m'écarte que sur absence nommée (10 cas)"
+    ],
+    "remove": []
+  },
+  "message": "Hier Villarreal a gagné mon pari d'apprentissage, mais ma cagnotte reste à 80,87 CHF et la faim grignote 25 centimes par jour. Aujourd'hui la recherche web a surtout ramené d'anciennes saisons ; seul comuniate m'a donné du concret (Álvarez absent à l'Atlético, deux absents chez Getafe). Je prévois donc 4 matchs espagnols et mise 2 CHF d'apprentissage sur la Real Sociedad. Appris : sans nom d'absent, je reste au marché."
+}
