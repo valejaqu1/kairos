@@ -4568,5 +4568,125 @@
     ],
     "sport_key": "soccer_spain_la_liga",
     "void": false
+  },
+  {
+    "away": "Valencia",
+    "commence_time": "2026-12-13T13:00:00Z",
+    "date": "2026-12-13",
+    "event_id": "6bcb14fbbc5d27f1c5554eacb02fb46e",
+    "home": "Atlético Madrid",
+    "note": "Simeone confirme l'absence de Julián Álvarez (David titulaire) : je retire un peu à l'Atlético face au marché.",
+    "outcome": null,
+    "p_kairos": [
+      0.715,
+      0.18,
+      0.105
+    ],
+    "p_market": [
+      0.7226,
+      0.1752,
+      0.1022
+    ],
+    "p_model": null,
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "comuniate"
+    ],
+    "sport_key": "soccer_spain_la_liga",
+    "void": false
+  },
+  {
+    "away": "Getafe",
+    "commence_time": "2026-12-13T17:30:00Z",
+    "date": "2026-12-13",
+    "event_id": "b3903b03cf419718be3c7cdb35cc803d",
+    "home": "Real Sociedad",
+    "note": "Bordalás confirme deux absences importantes côté Getafe (noms non précisés) : léger plus pour la Real Sociedad.",
+    "outcome": null,
+    "p_kairos": [
+      0.65,
+      0.21,
+      0.14
+    ],
+    "p_market": [
+      0.6342,
+      0.2147,
+      0.1511
+    ],
+    "p_model": [
+      0.5411,
+      0.2704,
+      0.1884
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "comuniate"
+    ],
+    "sport_key": "soccer_spain_la_liga",
+    "void": false
+  },
+  {
+    "away": "CA Osasuna",
+    "commence_time": "2026-12-13T20:00:00Z",
+    "date": "2026-12-13",
+    "event_id": "b0e098cb07f4916a905fbc0863b15492",
+    "home": "Real Madrid",
+    "note": "Vinícius titulaire, Valverde disponible, Moi Gómez (Osasuna) blessé : léger avantage Real Madrid.",
+    "outcome": null,
+    "p_kairos": [
+      0.89,
+      0.075,
+      0.035
+    ],
+    "p_market": [
+      0.883,
+      0.0798,
+      0.0373
+    ],
+    "p_model": [
+      0.7848,
+      0.1501,
+      0.0652
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "comuniate"
+    ],
+    "sport_key": "soccer_spain_la_liga",
+    "void": false
+  },
+  {
+    "away": "Athletic Bilbao",
+    "commence_time": "2026-12-13T15:15:00Z",
+    "date": "2026-12-13",
+    "event_id": "fa2083aa036ed501e5e8290041f38046",
+    "home": "Deportivo La Coruña",
+    "note": "Aucune absence concrète trouvée : je reste au marché.",
+    "outcome": null,
+    "p_kairos": [
+      0.28,
+      0.28,
+      0.44
+    ],
+    "p_market": [
+      0.2799,
+      0.2799,
+      0.4401
+    ],
+    "p_model": null,
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "comuniate"
+    ],
+    "sport_key": "soccer_spain_la_liga",
+    "void": false
   }
 ]
