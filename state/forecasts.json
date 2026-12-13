@@ -4448,7 +4448,7 @@
     "event_id": "6531f078db2bf0b53d3ea3c067f0ea9d",
     "home": "Liverpool",
     "note": "Liverpool sans Mac Allister et Barcola (suspendus), Van Dijk incertain, Ekitike et Gravenberch blessés : je retire un point et demi au marché pour Liverpool, qui reste favori.",
-    "outcome": null,
+    "outcome": 1,
     "p_kairos": [
       0.52,
       0.25,
@@ -4464,9 +4464,9 @@
       0.2818,
       0.2421
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.16165,
+    "rps_market": 0.167206,
+    "rps_model": 0.142642,
     "sources": [
       "sports-mole"
     ],
@@ -4480,7 +4480,7 @@
     "event_id": "1f5686124b17d6802d5f8ed5cbbfa1b1",
     "home": "Levante",
     "note": "Absences des deux côtés (Toljan, Manu Sánchez, Oriol Rey pour Levante ; Garcés, Mikel Rodríguez, Boyé probable pour Alavés) : elles se compensent, je reste au marché.",
-    "outcome": null,
+    "outcome": 1,
     "p_kairos": [
       0.36,
       0.285,
@@ -4496,9 +4496,9 @@
       0.2675,
       0.3425
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.127812,
+    "rps_market": 0.128128,
+    "rps_model": 0.134703,
     "sources": [
       "comuniate"
     ],
@@ -4512,7 +4512,7 @@
     "event_id": "56d607f7a2c1f59158ac8ebddcad0d49",
     "home": "Lecce",
     "note": "Gaspar suspendu côté Lecce, Bowie côté Sassuolo, blessés des deux côtés : rien de décisif, je reste au marché.",
-    "outcome": null,
+    "outcome": 2,
     "p_kairos": [
       0.37,
       0.275,
@@ -4528,9 +4528,9 @@
       0.2577,
       0.4037
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.276462,
+    "rps_market": 0.274694,
+    "rps_model": 0.235112,
     "sources": [
       "fantacalcio-it"
     ],
@@ -4544,7 +4544,7 @@
     "event_id": "b98705db1a69c7166527803c3fb333fb",
     "home": "Villarreal",
     "note": "Rayo sans Unai López (suspendu), Batalla ni Luiz Felipe (défenseurs centraux blessés) ; Villarreal sans Veiga, Buchanan, Diatta : léger avantage domicile vs marché.",
-    "outcome": null,
+    "outcome": 0,
     "p_kairos": [
       0.62,
       0.21,
@@ -4560,9 +4560,9 @@
       0.2237,
       0.1573
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.08665,
+    "rps_market": 0.096237,
+    "rps_model": 0.084952,
     "sources": [
       "comuniate"
     ],

@@ -705,13 +705,13 @@
     "odds_sim": 3.99,
     "p_kairos": 0.23,
     "p_market": 0.22,
-    "payout_cents": null,
+    "payout_cents": 0,
     "reasoning": "Aucune valeur à 0,05 ; pari d'apprentissage sur Leeds, où mon léger écart avec le marché repose sur les suspensions de Mac Allister et Barcola et le doute sur Van Dijk côté Liverpool.",
     "selection": "2",
-    "settled_date": null,
+    "settled_date": "2026-12-13",
     "sport_key": "soccer_epl",
     "stake_cents": 200,
-    "status": "open"
+    "status": "lost"
   },
   {
     "away": "Rayo Vallecano",
@@ -726,12 +726,12 @@
     "odds_sim": 1.54,
     "p_kairos": 0.62,
     "p_market": 0.6015,
-    "payout_cents": null,
+    "payout_cents": 308,
     "reasoning": "Aucune valeur à 0,05 ; pari d'apprentissage sur Villarreal, où l'écart repose sur les absences de la charnière et du milieu du Rayo confirmées par Comuniate.",
     "selection": "1",
-    "settled_date": null,
+    "settled_date": "2026-12-13",
     "sport_key": "soccer_spain_la_liga",
     "stake_cents": 200,
-    "status": "open"
+    "status": "won"
   }
 ]
