@@ -736,7 +736,7 @@
   },
   {
     "away": "Getafe",
-    "closing_odds": null,
+    "closing_odds": 1.6,
     "commence_time": "2026-12-13T17:30:00Z",
     "date": "2026-12-13",
     "event_id": "b3903b03cf419718be3c7cdb35cc803d",
