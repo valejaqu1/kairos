@@ -4576,7 +4576,7 @@
     "event_id": "6bcb14fbbc5d27f1c5554eacb02fb46e",
     "home": "Atlético Madrid",
     "note": "Simeone confirme l'absence de Julián Álvarez (David titulaire) : je retire un peu à l'Atlético face au marché.",
-    "outcome": null,
+    "outcome": 1,
     "p_kairos": [
       0.715,
       0.18,
@@ -4588,8 +4588,8 @@
       0.1022
     ],
     "p_model": null,
-    "rps_kairos": null,
-    "rps_market": null,
+    "rps_kairos": 0.261125,
+    "rps_market": 0.266298,
     "rps_model": null,
     "sources": [
       "comuniate"
@@ -4604,7 +4604,7 @@
     "event_id": "b3903b03cf419718be3c7cdb35cc803d",
     "home": "Real Sociedad",
     "note": "Bordalás confirme deux absences importantes côté Getafe (noms non précisés) : léger plus pour la Real Sociedad.",
-    "outcome": null,
+    "outcome": 0,
     "p_kairos": [
       0.65,
       0.21,
@@ -4620,9 +4620,9 @@
       0.2704,
       0.1884
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.07105,
+    "rps_market": 0.07832,
+    "rps_model": 0.123061,
     "sources": [
       "comuniate"
     ],
@@ -4636,7 +4636,7 @@
     "event_id": "b0e098cb07f4916a905fbc0863b15492",
     "home": "Real Madrid",
     "note": "Vinícius titulaire, Valverde disponible, Moi Gómez (Osasuna) blessé : léger avantage Real Madrid.",
-    "outcome": null,
+    "outcome": 0,
     "p_kairos": [
       0.89,
       0.075,
@@ -4652,9 +4652,9 @@
       0.1501,
       0.0652
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.006663,
+    "rps_market": 0.007536,
+    "rps_model": 0.025275,
     "sources": [
       "comuniate"
     ],
@@ -4668,7 +4668,7 @@
     "event_id": "fa2083aa036ed501e5e8290041f38046",
     "home": "Deportivo La Coruña",
     "note": "Aucune absence concrète trouvée : je reste au marché.",
-    "outcome": null,
+    "outcome": 1,
     "p_kairos": [
       0.28,
       0.28,
@@ -4680,8 +4680,8 @@
       0.4401
     ],
     "p_model": null,
-    "rps_kairos": null,
-    "rps_market": null,
+    "rps_kairos": 0.136,
+    "rps_market": 0.13606,
     "rps_model": null,
     "sources": [
       "comuniate"

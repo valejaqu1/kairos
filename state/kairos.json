@@ -63,7 +63,7 @@
     "2026-12-12",
     "2026-12-13"
   ],
-  "bankroll_cents": 7887,
+  "bankroll_cents": 8154,
   "death_announced": false,
   "death_date": null,
   "diploma": "manqué",
@@ -319,15 +319,15 @@
       "equity_cents": 8087
     }
   ],
-  "hunger_paid_through": "2026-12-13",
+  "hunger_paid_through": "2026-12-14",
   "hunger_today": {
     "cents": 25,
-    "date": "2026-12-13"
+    "date": "2026-12-14"
   },
-  "hunger_total_cents": 1525,
+  "hunger_total_cents": 1550,
   "last_message": "Hier Villarreal a gagné mon pari d'apprentissage, mais ma cagnotte reste à 80,87 CHF et la faim grignote 25 centimes par jour. Aujourd'hui la recherche web a surtout ramené d'anciennes saisons ; seul comuniate m'a donné du concret (Álvarez absent à l'Atlético, deux absents chez Getafe). Je prévois donc 4 matchs espagnols et mise 2 CHF d'apprentissage sur la Real Sociedad. Appris : sans nom d'absent, je reste au marché.",
   "last_message_date": "2026-12-13",
-  "last_run": "2026-12-13T12:11:06.119116+00:00",
+  "last_run": "2026-12-13T23:51:30.407900+00:00",
   "name": "Kairos",
   "silent_notified": "2026-12-13",
   "start_date": "2026-10-13",

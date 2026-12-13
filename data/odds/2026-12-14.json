@@ -1,0 +1,97 @@
+{
+  "events": [
+    {
+      "away": "Tottenham Hotspur",
+      "commence_time": "2026-12-14T20:00:00Z",
+      "event_id": "3687b7421ae896a7d4f204ac3a424207",
+      "home": "Hull City",
+      "median": {
+        "1": 4.45,
+        "2": 1.815,
+        "X": 3.65
+      },
+      "n_books": 24,
+      "p_market": [
+        0.2085,
+        0.2568,
+        0.5347
+      ],
+      "sim": {
+        "1": 4.23,
+        "2": 1.72,
+        "X": 3.47
+      },
+      "sport_key": "soccer_epl"
+    },
+    {
+      "away": "Celta Vigo",
+      "commence_time": "2026-12-14T20:00:00Z",
+      "event_id": "1d1a2c119065ac2e071edcbb245bed65",
+      "home": "Espanyol",
+      "median": {
+        "1": 2.6,
+        "2": 2.9,
+        "X": 3.15
+      },
+      "n_books": 21,
+      "p_market": [
+        0.3689,
+        0.3019,
+        0.3292
+      ],
+      "sim": {
+        "1": 2.47,
+        "2": 2.75,
+        "X": 2.99
+      },
+      "sport_key": "soccer_spain_la_liga"
+    },
+    {
+      "away": "Genoa",
+      "commence_time": "2026-12-14T17:30:00Z",
+      "event_id": "782e788027c3b83404872cc28710d661",
+      "home": "Atalanta BC",
+      "median": {
+        "1": 1.815,
+        "2": 4.13,
+        "X": 3.8
+      },
+      "n_books": 24,
+      "p_market": [
+        0.5326,
+        0.244,
+        0.2234
+      ],
+      "sim": {
+        "1": 1.72,
+        "2": 3.92,
+        "X": 3.61
+      },
+      "sport_key": "soccer_italy_serie_a"
+    },
+    {
+      "away": "Monza",
+      "commence_time": "2026-12-14T19:45:00Z",
+      "event_id": "69e8360e54f526b39c6a48eb5082592d",
+      "home": "Juventus",
+      "median": {
+        "1": 1.38,
+        "2": 7.8,
+        "X": 5.0
+      },
+      "n_books": 23,
+      "p_market": [
+        0.709,
+        0.1794,
+        0.1116
+      ],
+      "sim": {
+        "1": 1.31,
+        "2": 7.41,
+        "X": 4.75
+      },
+      "sport_key": "soccer_italy_serie_a"
+    }
+  ],
+  "fetched_at": "2026-12-13T23:51:30.407900+00:00"
+}
