@@ -7,6 +7,14 @@
     "url": "https://www.athletic-club.eus/",
     "uses": 0
   },
+  "bergamonews": {
+    "description": "Avant-match détaillé d'Atalanta (indisponibles, squalifiés, probable XI de l'Atalanta et du Genoa), utile pour les matchs de l'Atalanta.",
+    "first_seen": "2026-12-14",
+    "score": null,
+    "status": "test",
+    "url": "https://www.bergamonews.it/",
+    "uses": 0
+  },
   "brentford-fc": {
     "description": "Site officiel de Brentford : aperçus de match avec blessés, suspendus et composition probable de l'adversaire, utile pour les matchs de Brentford.",
     "first_seen": "2026-11-23",

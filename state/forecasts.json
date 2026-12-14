@@ -4688,5 +4688,131 @@
     ],
     "sport_key": "soccer_spain_la_liga",
     "void": false
+  },
+  {
+    "away": "Tottenham Hotspur",
+    "commence_time": "2026-12-14T20:00:00Z",
+    "date": "2026-12-14",
+    "event_id": "3687b7421ae896a7d4f204ac3a424207",
+    "home": "Hull City",
+    "note": "Tottenham sans Mudryk, Odobert, Savio ni Xavi Simons et Hull retrouve McBurnie : j'ajuste d'un point vers Hull, le modèle (51 % Hull) est ignoré.",
+    "outcome": null,
+    "p_kairos": [
+      0.22,
+      0.26,
+      0.52
+    ],
+    "p_market": [
+      0.2085,
+      0.2568,
+      0.5347
+    ],
+    "p_model": [
+      0.5143,
+      0.3034,
+      0.1822
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "sports-mole"
+    ],
+    "sport_key": "soccer_epl",
+    "void": false
+  },
+  {
+    "away": "Celta Vigo",
+    "commence_time": "2026-12-14T20:00:00Z",
+    "date": "2026-12-14",
+    "event_id": "1d1a2c119065ac2e071edcbb245bed65",
+    "home": "Espanyol",
+    "note": "El Hilali suspendu et Moscardo blessé côté Espanyol, Aspas absent côté Celta : les absences se compensent, je reste au marché.",
+    "outcome": null,
+    "p_kairos": [
+      0.37,
+      0.3,
+      0.33
+    ],
+    "p_market": [
+      0.3689,
+      0.3019,
+      0.3292
+    ],
+    "p_model": [
+      0.363,
+      0.3238,
+      0.3131
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "sportaragon"
+    ],
+    "sport_key": "soccer_spain_la_liga",
+    "void": false
+  },
+  {
+    "away": "Genoa",
+    "commence_time": "2026-12-14T17:30:00Z",
+    "date": "2026-12-14",
+    "event_id": "782e788027c3b83404872cc28710d661",
+    "home": "Atalanta BC",
+    "note": "Carnesecchi, Hien et Raspadori manquent à l'Atalanta, Colombo et Ostigard au Genoa : rien de neuf pour le marché, je reste dessus.",
+    "outcome": null,
+    "p_kairos": [
+      0.53,
+      0.245,
+      0.225
+    ],
+    "p_market": [
+      0.5326,
+      0.244,
+      0.2234
+    ],
+    "p_model": [
+      0.5402,
+      0.2286,
+      0.2313
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "bergamonews"
+    ],
+    "sport_key": "soccer_italy_serie_a",
+    "void": false
+  },
+  {
+    "away": "Monza",
+    "commence_time": "2026-12-14T19:45:00Z",
+    "date": "2026-12-14",
+    "event_id": "69e8360e54f526b39c6a48eb5082592d",
+    "home": "Juventus",
+    "note": "Juve sans Thuram, Locatelli, Yildiz ni Kolo Muani (suspendu) mais Monza aussi diminué : léger recul de la Juve, source lue non citable.",
+    "outcome": null,
+    "p_kairos": [
+      0.7,
+      0.185,
+      0.115
+    ],
+    "p_market": [
+      0.709,
+      0.1794,
+      0.1116
+    ],
+    "p_model": [
+      0.6809,
+      0.1628,
+      0.1564
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [],
+    "sport_key": "soccer_italy_serie_a",
+    "void": false
   }
 ]
