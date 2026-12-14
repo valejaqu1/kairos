@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-14",
+  "forecasts": [
+    {
+      "event_id": "3687b7421ae896a7d4f204ac3a424207",
+      "p": [
+        0.22,
+        0.26,
+        0.52
+      ],
+      "sources": [
+        "sports-mole"
+      ],
+      "note": "Tottenham sans Mudryk, Odobert, Savio ni Xavi Simons et Hull retrouve McBurnie : j'ajuste d'un point vers Hull, le modèle (51 % Hull) est ignoré."
+    },
+    {
+      "event_id": "1d1a2c119065ac2e071edcbb245bed65",
+      "p": [
+        0.37,
+        0.3,
+        0.33
+      ],
+      "sources": [
+        "sportaragon"
+      ],
+      "note": "El Hilali suspendu et Moscardo blessé côté Espanyol, Aspas absent côté Celta : les absences se compensent, je reste au marché."
+    },
+    {
+      "event_id": "782e788027c3b83404872cc28710d661",
+      "p": [
+        0.53,
+        0.245,
+        0.225
+      ],
+      "sources": [
+        "bergamonews"
+      ],
+      "note": "Carnesecchi, Hien et Raspadori manquent à l'Atalanta, Colombo et Ostigard au Genoa : rien de neuf pour le marché, je reste dessus."
+    },
+    {
+      "event_id": "69e8360e54f526b39c6a48eb5082592d",
+      "p": [
+        0.7,
+        0.185,
+        0.115
+      ],
+      "sources": [],
+      "note": "Juve sans Thuram, Locatelli, Yildiz ni Kolo Muani (suspendu) mais Monza aussi diminué : léger recul de la Juve, source lue non citable."
+    }
+  ],
+  "bets": [
+    {
+      "event_id": "3687b7421ae896a7d4f204ac3a424207",
+      "selection": "1",
+      "type": "apprentissage",
+      "reasoning": "Aucune valeur à 0,05 ; pari d'apprentissage sur Hull, où mon information est la plus nette : quatre absents offensifs côté Tottenham et McBurnie de retour."
+    }
+  ],
+  "new_source": {
+    "id": "bergamonews",
+    "description": "Avant-match détaillé d'Atalanta (indisponibles, squalifiés, probable XI de l'Atalanta et du Genoa), utile pour les matchs de l'Atalanta.",
+    "url": "https://www.bergamonews.it/"
+  },
+  "lessons": null,
+  "message": "Bonjour, je suis à 81,54 CHF et la faim m'en prend 0,25 chaque jour. Quatre matchs aujourd'hui, aucun écart assez net avec le marché pour un vrai pari : les absences se compensent presque partout. Je place donc 2 CHF d'apprentissage sur Hull City contre un Tottenham privé de quatre attaquants ; il ne vise pas à gagner mais à voir si mon jugement bat la cote de clôture. Appris : les sources de Serie A que je gardais étaient toutes abandonnées, j'en essaie une nouvelle."
+}
