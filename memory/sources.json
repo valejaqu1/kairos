@@ -10,10 +10,10 @@
   "bergamonews": {
     "description": "Avant-match détaillé d'Atalanta (indisponibles, squalifiés, probable XI de l'Atalanta et du Genoa), utile pour les matchs de l'Atalanta.",
     "first_seen": "2026-12-14",
-    "score": null,
+    "score": -0.0016,
     "status": "test",
     "url": "https://www.bergamonews.it/",
-    "uses": 0
+    "uses": 1
   },
   "brentford-fc": {
     "description": "Site officiel de Brentford : aperçus de match avec blessés, suspendus et composition probable de l'adversaire, utile pour les matchs de Brentford.",
@@ -74,17 +74,17 @@
   "sportaragon": {
     "description": "Alineaciones probables, bajas et dudas des matchs de LaLiga par journée, avec contexte du classement.",
     "first_seen": "2026-10-26",
-    "score": null,
+    "score": -0.0007,
     "status": "test",
     "url": "https://www.sportaragon.com/futbol-aragon/",
-    "uses": 0
+    "uses": 1
   },
   "sports-mole": {
     "description": "Listes de blessures, suspensions et compositions probables de Premier League par journée, utile pour les matchs anglais.",
     "first_seen": "2026-11-20",
-    "score": 0.0091,
+    "score": 0.0094,
     "status": "kept",
     "url": "https://www.sportsmole.co.uk/football/",
-    "uses": 29
+    "uses": 30
   }
 }
