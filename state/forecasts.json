@@ -4696,7 +4696,7 @@
     "event_id": "3687b7421ae896a7d4f204ac3a424207",
     "home": "Hull City",
     "note": "Tottenham sans Mudryk, Odobert, Savio ni Xavi Simons et Hull retrouve McBurnie : j'ajuste d'un point vers Hull, le modèle (51 % Hull) est ignoré.",
-    "outcome": null,
+    "outcome": 0,
     "p_kairos": [
       0.22,
       0.26,
@@ -4712,9 +4712,9 @@
       0.3034,
       0.1822
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.4394,
+    "rps_market": 0.456188,
+    "rps_model": 0.134569,
     "sources": [
       "sports-mole"
     ],
@@ -4728,7 +4728,7 @@
     "event_id": "1d1a2c119065ac2e071edcbb245bed65",
     "home": "Espanyol",
     "note": "El Hilali suspendu et Moscardo blessé côté Espanyol, Aspas absent côté Celta : les absences se compensent, je reste au marché.",
-    "outcome": null,
+    "outcome": 1,
     "p_kairos": [
       0.37,
       0.3,
@@ -4744,9 +4744,9 @@
       0.3238,
       0.3131
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.1229,
+    "rps_market": 0.12223,
+    "rps_model": 0.114932,
     "sources": [
       "sportaragon"
     ],
@@ -4760,7 +4760,7 @@
     "event_id": "782e788027c3b83404872cc28710d661",
     "home": "Atalanta BC",
     "note": "Carnesecchi, Hien et Raspadori manquent à l'Atalanta, Colombo et Ostigard au Genoa : rien de neuf pour le marché, je reste dessus.",
-    "outcome": null,
+    "outcome": 0,
     "p_kairos": [
       0.53,
       0.245,
@@ -4776,9 +4776,9 @@
       0.2286,
       0.2313
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.135762,
+    "rps_market": 0.134185,
+    "rps_model": 0.132435,
     "sources": [
       "bergamonews"
     ],
@@ -4792,7 +4792,7 @@
     "event_id": "69e8360e54f526b39c6a48eb5082592d",
     "home": "Juventus",
     "note": "Juve sans Thuram, Locatelli, Yildiz ni Kolo Muani (suspendu) mais Monza aussi diminué : léger recul de la Juve, source lue non citable.",
-    "outcome": null,
+    "outcome": 2,
     "p_kairos": [
       0.7,
       0.185,
@@ -4808,9 +4808,9 @@
       0.1628,
       0.1564
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.636613,
+    "rps_market": 0.645968,
+    "rps_model": 0.587727,
     "sources": [],
     "sport_key": "soccer_italy_serie_a",
     "void": false
