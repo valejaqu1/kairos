@@ -1,0 +1,74 @@
+{
+  "events": [
+    {
+      "away": "Lazio",
+      "commence_time": "2026-12-18T17:30:00Z",
+      "event_id": "a59c135ff20f24b122d68dc19653f8b5",
+      "home": "Frosinone",
+      "median": {
+        "1": 2.9,
+        "2": 2.2,
+        "X": 3.85
+      },
+      "n_books": 25,
+      "p_market": [
+        0.3247,
+        0.2407,
+        0.4347
+      ],
+      "sim": {
+        "1": 2.75,
+        "2": 2.09,
+        "X": 3.66
+      },
+      "sport_key": "soccer_italy_serie_a"
+    },
+    {
+      "away": "Inter Milan",
+      "commence_time": "2026-12-18T19:45:00Z",
+      "event_id": "2d1953b6e59e78fc4fa48b33501f0ed4",
+      "home": "Lecce",
+      "median": {
+        "1": 9.045,
+        "2": 1.27,
+        "X": 6.0
+      },
+      "n_books": 24,
+      "p_market": [
+        0.0897,
+        0.1406,
+        0.7697
+      ],
+      "sim": {
+        "1": 8.59,
+        "2": 1.21,
+        "X": 5.7
+      },
+      "sport_key": "soccer_italy_serie_a"
+    },
+    {
+      "away": "Werder Bremen",
+      "commence_time": "2026-12-18T19:30:00Z",
+      "event_id": "026080c40e97796947786400a5843ec9",
+      "home": "Bayern Munich",
+      "median": {
+        "1": 1.32,
+        "2": 7.5,
+        "X": 5.9
+      },
+      "n_books": 23,
+      "p_market": [
+        0.7405,
+        0.1465,
+        0.113
+      ],
+      "sim": {
+        "1": 1.25,
+        "2": 7.12,
+        "X": 5.61
+      },
+      "sport_key": "soccer_germany_bundesliga"
+    }
+  ],
+  "fetched_at": "2026-12-17T07:16:22.873076+00:00"
+}
