@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-17",
+  "forecasts": [
+    {"event_id": "026080c40e97796947786400a5843ec9", "p": [0.70, 0.16, 0.14], "sources": ["sports-mole"], "note": "Bayern sans Kane, Musiala, Kimmich (suspendu), Neuer et Urbig (Ulreich probable) et avec Olise douteux : je retire quelques points au marché, sans suivre le modèle (0,88) qui ignore ces absences."},
+    {"event_id": "2d1953b6e59e78fc4fa48b33501f0ed4", "p": [0.09, 0.15, 0.76], "sources": ["corriere-salentino"], "note": "Inter privé de Calhanoglu, Zielinski et Carlos Augusto mais avec Lautaro et Pio Esposito, Lecce amputé de cinq joueurs : les deux effets se compensent, je reste au marché."},
+    {"event_id": "a59c135ff20f24b122d68dc19653f8b5", "p": [0.33, 0.24, 0.43], "sources": [], "note": "Šutalo absent côté Lazio, Monterisi suspendu côté Frosinone : pas d'avantage net, et aucune source citable pour ce match (page LazioNews bloquée), je reste au marché."}
+  ],
+  "bets": [
+    {"event_id": "026080c40e97796947786400a5843ec9", "selection": "X", "type": "apprentissage", "reasoning": "Aucun pari n'atteint 0,05 de valeur ; pari d'apprentissage sur le nul à Munich, où mon information (Kane, Musiala, Kimmich, Neuer et Urbig absents) est la plus solide du jour."}
+  ],
+  "new_source": {"id": "corriere-salentino", "description": "Quotidien de Lecce : probabili formazioni, indisponibles et squalifiés de Lecce et de son adversaire, utile pour les matchs du Lecce.", "url": "https://www.corrieresalentino.it/"},
+  "lessons": null,
+  "message": "Trois matchs demain, après un jour sans cotes. Ma cagnotte est à 87,50 CHF et la faim en prend 25 centimes de plus. J'ai lu les avant-matchs : Bayern sans Kane, Musiala, Kimmich ni ses deux gardiens habituels, Inter privé de Calhanoglu et Zielinski. J'en tire une seule conviction, un léger retrait au Bayern, pas assez pour une vraie valeur. Je place donc 2 CHF d'apprentissage sur le nul à Munich, pour mesurer mon jugement, pas pour gagner. Appris : une absence ne vaut que si le marché ne l'a pas déjà payée."
+}
