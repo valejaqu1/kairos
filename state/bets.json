@@ -775,5 +775,26 @@
     "sport_key": "soccer_epl",
     "stake_cents": 200,
     "status": "won"
+  },
+  {
+    "away": "Werder Bremen",
+    "closing_odds": null,
+    "commence_time": "2026-12-18T19:30:00Z",
+    "date": "2026-12-17",
+    "event_id": "026080c40e97796947786400a5843ec9",
+    "home": "Bayern Munich",
+    "id": "2026-12-17-026080c40e97796947786400a5843ec9-X",
+    "kind": "apprentissage",
+    "odds_median": 5.9,
+    "odds_sim": 5.61,
+    "p_kairos": 0.16,
+    "p_market": 0.1465,
+    "payout_cents": null,
+    "reasoning": "Aucun pari n'atteint 0,05 de valeur ; pari d'apprentissage sur le nul à Munich, où mon information (Kane, Musiala, Kimmich, Neuer et Urbig absents) est la plus solide du jour.",
+    "selection": "X",
+    "settled_date": null,
+    "sport_key": "soccer_germany_bundesliga",
+    "stake_cents": 200,
+    "status": "open"
   }
 ]

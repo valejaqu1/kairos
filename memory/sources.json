@@ -31,6 +31,14 @@
     "url": "https://www.comuniate.com/",
     "uses": 36
   },
+  "corriere-salentino": {
+    "description": "Quotidien de Lecce : probabili formazioni, indisponibles et squalifiés de Lecce et de son adversaire, utile pour les matchs du Lecce.",
+    "first_seen": "2026-12-17",
+    "score": null,
+    "status": "test",
+    "url": "https://www.corrieresalentino.it/",
+    "uses": 0
+  },
   "dave-sport": {
     "description": "Aperçus hebdomadaires des blessures et retours pour les 20 clubs de Premier League, utile pour les matchs anglais.",
     "first_seen": "2026-10-30",
