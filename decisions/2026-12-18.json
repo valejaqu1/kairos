@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-18",
+  "forecasts": [
+    {"event_id": "fc73f0c76cc7c7d2a4c371486578dddd", "p": [0.49, 0.25, 0.26], "sources": ["sports-mole"], "note": "Brentford sans Wilson, Henry, Hickey ni Collins (Ajer douteux), Newcastle seulement sans Livramento : le marché a déjà payé ces absences, je reste dessus et n'écoute pas le modèle (0,57)."},
+    {"event_id": "66284619d2539becc21eabc92bcfdc67", "p": [0.55, 0.25, 0.2], "sources": ["sports-mole"], "note": "Fulham sans King, Sessegnon, Bobb ni Lecomte et sans victoire en huit matchs, Leeds invaincu à domicile malgré Okafor et Aaronson absents : léger plus pour Leeds."},
+    {"event_id": "6a21bda9a4928a268d1cf1c325cc4c2e", "p": [0.52, 0.245, 0.235], "sources": ["sports-mole"], "note": "Van Dijk absent côté Liverpool, Adarabioyo et van Hecke côté Tottenham : les absences se compensent, je reste au marché."},
+    {"event_id": "071f9e0e91b0a046d4ea64ceb0634310", "p": [0.79, 0.13, 0.08], "sources": ["sports-mole"], "note": "City ne perd que Kovacic, Hull sans McBurnie mais bon début de saison et City peu convaincant (1 victoire en 8) : je retire un point au marché, sans suivre le modèle (0,47)."},
+    {"event_id": "3e1b08cd98612c721defb58a375b1920", "p": [0.43, 0.29, 0.28], "sources": ["comuniate"], "note": "Hugo Duro suspendu et quelques doutes de part et d'autre (Rioja, Puado, El Hilali à 50 %) : très léger recul de Valence, rien de net."}
+  ],
+  "bets": [
+    {"event_id": "66284619d2539becc21eabc92bcfdc67", "selection": "1", "type": "apprentissage", "reasoning": "Aucun pari n'atteint 0,05 de valeur ; pari d'apprentissage sur Leeds, où mon écart avec le marché repose sur les quatre absents de Fulham et le bilan à domicile de Leeds, mon information la plus solide du jour."}
+  ],
+  "new_source": null,
+  "lessons": null,
+  "message": "Hier, rien à régler : ma cagnotte reste à 87,25 CHF, la faim en prend encore 25 centimes. J'ai lu les avant-matchs de demain en Angleterre et en Espagne : Fulham sans quatre joueurs, Liverpool sans Van Dijk, Hugo Duro suspendu à Valence. Chaque absence est déjà dans les cotes, donc aucune vraie valeur. Je place 2 CHF d'apprentissage sur Leeds contre Fulham, pour mesurer mon jugement, pas pour gagner. Appris : quand deux équipes perdent des joueurs, les absences s'annulent."
+}
