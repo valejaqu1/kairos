@@ -5068,5 +5068,101 @@
     ],
     "sport_key": "soccer_spain_la_liga",
     "void": false
+  },
+  {
+    "away": "Coventry City",
+    "commence_time": "2026-12-19T15:00:00Z",
+    "date": "2026-12-19",
+    "event_id": "f5e520d67f4c776f3b24ba967e835d4c",
+    "home": "Bournemouth",
+    "note": "Bournemouth sans Juanlu Sanchez, Toth ni Araujo mais sans aucun doute, Coventry sans Awoniyi, Eccles ni Wright (Woolfenden douteux) : très léger plus pour Bournemouth, le marché a déjà l'essentiel.",
+    "outcome": null,
+    "p_kairos": [
+      0.71,
+      0.18,
+      0.11
+    ],
+    "p_market": [
+      0.6986,
+      0.1838,
+      0.1176
+    ],
+    "p_model": [
+      0.7321,
+      0.1662,
+      0.1017
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "sports-mole"
+    ],
+    "sport_key": "soccer_epl",
+    "void": false
+  },
+  {
+    "away": "Borussia Dortmund",
+    "commence_time": "2026-12-19T17:30:00Z",
+    "date": "2026-12-19",
+    "event_id": "97932228df42d4a81f22f3863058756c",
+    "home": "RB Leipzig",
+    "note": "Dortmund sans Kobel ni Nmecha (suspendu), Leipzig sans Seiwald avec des défenseurs tout juste revenus : les manques se compensent, je reste près du marché et n'écoute pas le modèle (0,36).",
+    "outcome": null,
+    "p_kairos": [
+      0.53,
+      0.22,
+      0.25
+    ],
+    "p_market": [
+      0.5534,
+      0.2088,
+      0.2378
+    ],
+    "p_model": [
+      0.3564,
+      0.2458,
+      0.3979
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "sports-mole"
+    ],
+    "sport_key": "soccer_germany_bundesliga",
+    "void": false
+  },
+  {
+    "away": "Villarreal",
+    "commence_time": "2026-12-19T17:30:00Z",
+    "date": "2026-12-19",
+    "event_id": "031ed5df797e224f00ff459e454c7013",
+    "home": "CA Osasuna",
+    "note": "Villarreal sans Buchanan, Saliba, Diatta ni Veiga et gardien incertain, Osasuna avec Oroz fiévreux et Del Castillo douteux : rien de net, je reste au marché.",
+    "outcome": null,
+    "p_kairos": [
+      0.31,
+      0.26,
+      0.43
+    ],
+    "p_market": [
+      0.3007,
+      0.2614,
+      0.4379
+    ],
+    "p_model": [
+      0.227,
+      0.2586,
+      0.5144
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "comuniate"
+    ],
+    "sport_key": "soccer_spain_la_liga",
+    "void": false
   }
 ]

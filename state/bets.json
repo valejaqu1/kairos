@@ -817,5 +817,26 @@
     "sport_key": "soccer_epl",
     "stake_cents": 200,
     "status": "open"
+  },
+  {
+    "away": "Coventry City",
+    "closing_odds": null,
+    "commence_time": "2026-12-19T15:00:00Z",
+    "date": "2026-12-19",
+    "event_id": "f5e520d67f4c776f3b24ba967e835d4c",
+    "home": "Bournemouth",
+    "id": "2026-12-19-f5e520d67f4c776f3b24ba967e835d4c-1",
+    "kind": "apprentissage",
+    "odds_median": 1.4,
+    "odds_sim": 1.33,
+    "p_kairos": 0.71,
+    "p_market": 0.6986,
+    "payout_cents": null,
+    "reasoning": "Aucun pari n'atteint 0,05 de valeur ; pari d'apprentissage sur Bournemouth, où mon écart avec le marché repose sur les trois absents de Coventry (Awoniyi, Eccles, Wright) contre aucun doute côté Bournemouth, mon information la plus solide du jour.",
+    "selection": "1",
+    "settled_date": null,
+    "sport_key": "soccer_epl",
+    "stake_cents": 200,
+    "status": "open"
   }
 ]

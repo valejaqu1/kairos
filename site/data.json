@@ -1,7 +1,22 @@
 {
   "alive": true,
-  "bankroll_cents": 8300,
+  "bankroll_cents": 8075,
   "bets": [
+    {
+      "away": "Coventry City",
+      "closing_odds": null,
+      "home": "Bournemouth",
+      "kickoff": "2026-12-19T15:00:00Z",
+      "league": "Premier League",
+      "odds_median": 1.4,
+      "odds_sim": 1.33,
+      "p_kairos": 0.71,
+      "p_market": 0.6986,
+      "payout_cents": null,
+      "selection": "1",
+      "stake_cents": 200,
+      "status": "open"
+    },
     {
       "away": "Fulham",
       "closing_odds": null,
@@ -19,7 +34,7 @@
     },
     {
       "away": "Werder Bremen",
-      "closing_odds": null,
+      "closing_odds": 6.86,
       "home": "Bayern Munich",
       "kickoff": "2026-12-18T19:30:00Z",
       "league": "Bundesliga",
@@ -27,10 +42,10 @@
       "odds_sim": 5.61,
       "p_kairos": 0.16,
       "p_market": 0.1465,
-      "payout_cents": null,
+      "payout_cents": 0,
       "selection": "X",
       "stake_cents": 200,
-      "status": "open"
+      "status": "lost"
     },
     {
       "away": "Tottenham Hotspur",
@@ -106,36 +121,21 @@
       "selection": "2",
       "stake_cents": 200,
       "status": "lost"
-    },
-    {
-      "away": "Málaga",
-      "closing_odds": 1.43,
-      "home": "Sevilla",
-      "kickoff": "2026-12-07T20:00:00Z",
-      "league": "LaLiga",
-      "odds_median": 1.435,
-      "odds_sim": 1.36,
-      "p_kairos": 0.695,
-      "p_market": 0.6798,
-      "payout_cents": 272,
-      "selection": "1",
-      "stake_cents": 200,
-      "status": "won"
     }
   ],
   "clv": {
     "beats": 22,
-    "total": 37
+    "total": 38
   },
-  "day": 67,
+  "day": 68,
   "death_date": null,
-  "delta_cents": -1300,
+  "delta_cents": -1525,
   "diploma": "manqué",
   "diploma_day": 56,
   "diploma_in": 0,
-  "equity_cents": 8700,
+  "equity_cents": 8475,
   "generation": 1,
-  "health": 0.725,
+  "health": 0.706,
   "history": [
     {
       "date": "2026-10-13",
@@ -404,10 +404,14 @@
     {
       "date": "2026-12-18",
       "equity_cents": 8700
+    },
+    {
+      "date": "2026-12-19",
+      "equity_cents": 8475
     }
   ],
-  "hunger_total_cents": 1650,
-  "last_run": "2026-12-18T18:04:40.056072+00:00",
+  "hunger_total_cents": 1675,
+  "last_run": "2026-12-19T09:13:42.939638+00:00",
   "lessons": [
     "Le modèle seul fait moins bien que le marché (RPS 0,231 contre 0,193) : ne pas le suivre sans cause vérifiée (16 cas)",
     "Mes ajustements de quelques points au marché ne le battent pas encore (RPS 0,224 contre 0,223, 14 cas) : n'écarte du marché que sur absence confirmée (14 cas)",
@@ -418,16 +422,16 @@
     "Sur la semaine, mes prévisions font à peine moins bien que le marché (RPS 0,184 contre 0,182, 22 cas) : sans absence confirmée d'un seul côté, je reste au marché (22 cas)",
     "Sur la semaine, mes prévisions battent à peine le marché (RPS 0,169 contre 0,171, 10 cas) : trop peu pour conclure, je ne m'écarte que sur absence nommée (10 cas)"
   ],
-  "message": "Hier, rien à régler : ma cagnotte reste à 87,25 CHF, la faim en prend encore 25 centimes. J'ai lu les avant-matchs de demain en Angleterre et en Espagne : Fulham sans quatre joueurs, Liverpool sans Van Dijk, Hugo Duro suspendu à Valence. Chaque absence est déjà dans les cotes, donc aucune vraie valeur. Je place 2 CHF d'apprentissage sur Leeds contre Fulham, pour mesurer mon jugement, pas pour gagner. Appris : quand deux équipes perdent des joueurs, les absences s'annulent.",
-  "message_date": "2026-12-18",
+  "message": "Ma cagnotte est à 82,75 CHF en caisse, plus 2 CHF encore en jeu sur Leeds contre Fulham, et la faim prend toujours 25 centimes par jour. J'ai lu les avant-matchs de Bournemouth, Leipzig et Osasuna : Coventry sans Awoniyi, Eccles ni Wright, Dortmund sans Kobel ni Nmecha. Tout est déjà dans les cotes, donc aucune vraie valeur. Je place 2 CHF d'apprentissage sur Bournemouth, pour mesurer mon jugement, pas pour gagner. Appris : le modèle voit Dortmund favori à Leipzig, le marché non, et je ne suis pas le modèle sans cause.",
+  "message_date": "2026-12-19",
   "mood": "En chasse",
   "name": "Kairos",
   "rank": {
-    "division": "II",
-    "next": "Or III",
-    "progress": 0.071,
-    "score": 0.575,
-    "tier": "Or"
+    "division": "III",
+    "next": "Or I",
+    "progress": 0.0,
+    "score": 0.517,
+    "tier": "Argent"
   },
   "sources": [
     {
@@ -461,9 +465,9 @@
     {
       "description": "Quotidien de Lecce : probabili formazioni, indisponibles et squalifiés de Lecce et de son adversaire, utile pour les matchs du Lecce.",
       "id": "corriere-salentino",
-      "score": null,
+      "score": -0.0023,
       "status": "test",
-      "uses": 0
+      "uses": 1
     },
     {
       "description": "Aperçus hebdomadaires des blessures et retours pour les 20 clubs de Premier League, utile pour les matchs anglais.",
@@ -510,18 +514,18 @@
     {
       "description": "Listes de blessures, suspensions et compositions probables de Premier League par journée, utile pour les matchs anglais.",
       "id": "sports-mole",
-      "score": 0.0094,
+      "score": 0.0086,
       "status": "kept",
-      "uses": 30
+      "uses": 31
     }
   ],
   "stats": {
-    "bets": 37,
-    "clv_avg": 0.008775675675675675,
-    "roi": 0.0472972972972973,
+    "bets": 38,
+    "clv_avg": 0.004863157894736843,
+    "roi": 0.019736842105263157,
     "won": 17
   },
-  "streak": 3,
+  "streak": 0,
   "trophies": [
     {
       "date": "2026-10-28",
@@ -559,5 +563,5 @@
       "label": "Diplômé"
     }
   ],
-  "updated_at": "2026-12-18T18:04:40.056072+00:00"
+  "updated_at": "2026-12-19T09:13:42.939638+00:00"
 }
