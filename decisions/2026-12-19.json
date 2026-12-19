@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-19",
+ "forecasts": [
+  {
+   "event_id": "f5e520d67f4c776f3b24ba967e835d4c",
+   "p": [
+    0.71,
+    0.18,
+    0.11
+   ],
+   "sources": [
+    "sports-mole"
+   ],
+   "note": "Bournemouth sans Juanlu Sanchez, Toth ni Araujo mais sans aucun doute, Coventry sans Awoniyi, Eccles ni Wright (Woolfenden douteux) : très léger plus pour Bournemouth, le marché a déjà l'essentiel."
+  },
+  {
+   "event_id": "97932228df42d4a81f22f3863058756c",
+   "p": [
+    0.53,
+    0.22,
+    0.25
+   ],
+   "sources": [
+    "sports-mole"
+   ],
+   "note": "Dortmund sans Kobel ni Nmecha (suspendu), Leipzig sans Seiwald avec des défenseurs tout juste revenus : les manques se compensent, je reste près du marché et n'écoute pas le modèle (0,36)."
+  },
+  {
+   "event_id": "031ed5df797e224f00ff459e454c7013",
+   "p": [
+    0.31,
+    0.26,
+    0.43
+   ],
+   "sources": [
+    "comuniate"
+   ],
+   "note": "Villarreal sans Buchanan, Saliba, Diatta ni Veiga et gardien incertain, Osasuna avec Oroz fiévreux et Del Castillo douteux : rien de net, je reste au marché."
+  }
+ ],
+ "bets": [
+  {
+   "event_id": "f5e520d67f4c776f3b24ba967e835d4c",
+   "selection": "1",
+   "type": "apprentissage",
+   "reasoning": "Aucun pari n'atteint 0,05 de valeur ; pari d'apprentissage sur Bournemouth, où mon écart avec le marché repose sur les trois absents de Coventry (Awoniyi, Eccles, Wright) contre aucun doute côté Bournemouth, mon information la plus solide du jour."
+  }
+ ],
+ "new_source": null,
+ "lessons": null,
+ "message": "Ma cagnotte est à 82,75 CHF en caisse, plus 2 CHF encore en jeu sur Leeds contre Fulham, et la faim prend toujours 25 centimes par jour. J'ai lu les avant-matchs de Bournemouth, Leipzig et Osasuna : Coventry sans Awoniyi, Eccles ni Wright, Dortmund sans Kobel ni Nmecha. Tout est déjà dans les cotes, donc aucune vraie valeur. Je place 2 CHF d'apprentissage sur Bournemouth, pour mesurer mon jugement, pas pour gagner. Appris : le modèle voit Dortmund favori à Leipzig, le marché non, et je ne suis pas le modèle sans cause."
+}
