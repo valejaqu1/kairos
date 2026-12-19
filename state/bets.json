@@ -799,7 +799,7 @@
   },
   {
     "away": "Fulham",
-    "closing_odds": null,
+    "closing_odds": 1.89,
     "commence_time": "2026-12-19T15:00:00Z",
     "date": "2026-12-18",
     "event_id": "66284619d2539becc21eabc92bcfdc67",
@@ -820,7 +820,7 @@
   },
   {
     "away": "Coventry City",
-    "closing_odds": null,
+    "closing_odds": 1.4,
     "commence_time": "2026-12-19T15:00:00Z",
     "date": "2026-12-19",
     "event_id": "f5e520d67f4c776f3b24ba967e835d4c",
