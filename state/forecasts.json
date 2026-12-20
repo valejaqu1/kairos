@@ -5164,5 +5164,191 @@
     ],
     "sport_key": "soccer_spain_la_liga",
     "void": false
+  },
+  {
+    "away": "Crystal Palace",
+    "commence_time": "2026-12-20T14:00:00Z",
+    "date": "2026-12-20",
+    "event_id": "d77966ec6ba0c8de6c15541c939b1485",
+    "home": "Sunderland",
+    "note": "Sunderland sans Xhaka, Le Fee, Alderete, Sadiki, Isidor ni Browne, Palace sans Sarr, Timber ni Mitchell : un peu plus d'absences à domicile, je pousse Palace de 2 points.",
+    "outcome": null,
+    "p_kairos": [
+      0.38,
+      0.29,
+      0.33
+    ],
+    "p_market": [
+      0.3946,
+      0.2911,
+      0.3143
+    ],
+    "p_model": [
+      0.4513,
+      0.295,
+      0.2537
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "sports-mole"
+    ],
+    "sport_key": "soccer_epl",
+    "void": false
+  },
+  {
+    "away": "Real Betis",
+    "commence_time": "2026-12-21T20:00:00Z",
+    "date": "2026-12-20",
+    "event_id": "757d17128db67ba3b3eb351149229ff8",
+    "home": "Athletic Bilbao",
+    "note": "Betis sans Antony, Ceballos, Lo Celso ni Valentín Gómez, Athletic avec Yeray touché : le marché tient compte des absences, je ne suis pas le modèle.",
+    "outcome": null,
+    "p_kairos": [
+      0.5,
+      0.25,
+      0.25
+    ],
+    "p_market": [
+      0.5037,
+      0.2499,
+      0.2464
+    ],
+    "p_model": [
+      0.3806,
+      0.2717,
+      0.3477
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "comuniate"
+    ],
+    "sport_key": "soccer_spain_la_liga",
+    "void": false
+  },
+  {
+    "away": "Elche CF",
+    "commence_time": "2026-12-20T17:30:00Z",
+    "date": "2026-12-20",
+    "event_id": "b6df888a4e89e3e431437e7d5bc8c56b",
+    "home": "Alavés",
+    "note": "Alavés sans Sivera (suspendu) mais Elche sans Redondo, Buonanotte ni Lemar au milieu : quasi équilibré, je reste au marché.",
+    "outcome": null,
+    "p_kairos": [
+      0.55,
+      0.25,
+      0.2
+    ],
+    "p_market": [
+      0.5379,
+      0.2551,
+      0.207
+    ],
+    "p_model": [
+      0.4841,
+      0.2649,
+      0.251
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "comuniate"
+    ],
+    "sport_key": "soccer_spain_la_liga",
+    "void": false
+  },
+  {
+    "away": "Atlético Madrid",
+    "commence_time": "2026-12-20T15:15:00Z",
+    "date": "2026-12-20",
+    "event_id": "26db0f34cd9185b4ee432fa46b96cbcb",
+    "home": "Celta Vigo",
+    "note": "Julián Álvarez devient incertain côté Atlético, mais le marché l'a déjà pris en compte : je reste au marché.",
+    "outcome": null,
+    "p_kairos": [
+      0.25,
+      0.285,
+      0.465
+    ],
+    "p_market": [
+      0.2461,
+      0.2845,
+      0.4694
+    ],
+    "p_model": null,
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "comuniate"
+    ],
+    "sport_key": "soccer_spain_la_liga",
+    "void": false
+  },
+  {
+    "away": "Levante",
+    "commence_time": "2026-12-20T17:30:00Z",
+    "date": "2026-12-20",
+    "event_id": "e37452b3e3fadd50727efd890672c99b",
+    "home": "Getafe",
+    "note": "Seul doute : Iván Romero, touché mais convoqué côté Levante ; rien de net, je reste au marché.",
+    "outcome": null,
+    "p_kairos": [
+      0.39,
+      0.3,
+      0.31
+    ],
+    "p_market": [
+      0.3885,
+      0.3031,
+      0.3084
+    ],
+    "p_model": [
+      0.3168,
+      0.3429,
+      0.3403
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "comuniate"
+    ],
+    "sport_key": "soccer_spain_la_liga",
+    "void": false
+  },
+  {
+    "away": "Everton",
+    "commence_time": "2026-12-20T14:00:00Z",
+    "date": "2026-12-20",
+    "event_id": "4f187b95a94aa710c1110225c05a7313",
+    "home": "Nottingham Forest",
+    "note": "Wood, McAtee et Dominguez absents chez Forest, Norgaard chez Everton, d'après une seule recherche non citable ; je reste au marché.",
+    "outcome": null,
+    "p_kairos": [
+      0.435,
+      0.287,
+      0.278
+    ],
+    "p_market": [
+      0.4381,
+      0.2866,
+      0.2753
+    ],
+    "p_model": [
+      0.4227,
+      0.3106,
+      0.2667
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [],
+    "sport_key": "soccer_epl",
+    "void": false
   }
 ]

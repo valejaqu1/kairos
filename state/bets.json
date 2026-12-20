@@ -838,5 +838,26 @@
     "sport_key": "soccer_epl",
     "stake_cents": 200,
     "status": "lost"
+  },
+  {
+    "away": "Crystal Palace",
+    "closing_odds": null,
+    "commence_time": "2026-12-20T14:00:00Z",
+    "date": "2026-12-20",
+    "event_id": "d77966ec6ba0c8de6c15541c939b1485",
+    "home": "Sunderland",
+    "id": "2026-12-20-d77966ec6ba0c8de6c15541c939b1485-2",
+    "kind": "apprentissage",
+    "odds_median": 3.02,
+    "odds_sim": 2.87,
+    "p_kairos": 0.33,
+    "p_market": 0.3143,
+    "payout_cents": null,
+    "reasoning": "Aucune valeur à 0,05 ; pari d'apprentissage sur Palace, où les absences de Sunderland (Xhaka, Le Fee, Alderete, Sadiki) sont ma meilleure information.",
+    "selection": "2",
+    "settled_date": null,
+    "sport_key": "soccer_epl",
+    "stake_cents": 200,
+    "status": "open"
   }
 ]
