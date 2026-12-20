@@ -4,7 +4,7 @@
   "bets": [
     {
       "away": "Crystal Palace",
-      "closing_odds": null,
+      "closing_odds": 2.9,
       "home": "Sunderland",
       "kickoff": "2026-12-20T14:00:00Z",
       "league": "Premier League",
@@ -124,8 +124,8 @@
     }
   ],
   "clv": {
-    "beats": 22,
-    "total": 40
+    "beats": 23,
+    "total": 41
   },
   "day": 69,
   "death_date": null,
@@ -415,7 +415,7 @@
     }
   ],
   "hunger_total_cents": 1700,
-  "last_run": "2026-12-20T12:11:31.411069+00:00",
+  "last_run": "2026-12-20T17:43:49.134141+00:00",
   "lessons": [
     "Le modèle seul fait moins bien que le marché (RPS 0,231 contre 0,193) : ne pas le suivre sans cause vérifiée (16 cas)",
     "Mes ajustements de quelques points au marché ne le battent pas encore (RPS 0,224 contre 0,223, 14 cas) : n'écarte du marché que sur absence confirmée (14 cas)",
@@ -526,7 +526,7 @@
   ],
   "stats": {
     "bets": 40,
-    "clv_avg": 0.0034300000000000003,
+    "clv_avg": 0.00435609756097561,
     "roi": 0.0115,
     "won": 18
   },
@@ -568,5 +568,5 @@
       "label": "Diplômé"
     }
   ],
-  "updated_at": "2026-12-20T12:11:31.411069+00:00"
+  "updated_at": "2026-12-20T17:43:49.134141+00:00"
 }
