@@ -4916,7 +4916,7 @@
     "event_id": "fc73f0c76cc7c7d2a4c371486578dddd",
     "home": "Brentford",
     "note": "Brentford sans Wilson, Henry, Hickey ni Collins (Ajer douteux), Newcastle seulement sans Livramento : le marché a déjà payé ces absences, je reste dessus et n'écoute pas le modèle (0,57).",
-    "outcome": null,
+    "outcome": 2,
     "p_kairos": [
       0.49,
       0.25,
@@ -4932,9 +4932,9 @@
       0.2465,
       0.1863
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.39385,
+    "rps_market": 0.399033,
+    "rps_model": 0.491912,
     "sources": [
       "sports-mole"
     ],
@@ -4948,7 +4948,7 @@
     "event_id": "66284619d2539becc21eabc92bcfdc67",
     "home": "Leeds United",
     "note": "Fulham sans King, Sessegnon, Bobb ni Lecomte et sans victoire en huit matchs, Leeds invaincu à domicile malgré Okafor et Aaronson absents : léger plus pour Leeds.",
-    "outcome": null,
+    "outcome": 0,
     "p_kairos": [
       0.55,
       0.25,
@@ -4964,9 +4964,9 @@
       0.3162,
       0.2173
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.12125,
+    "rps_market": 0.128084,
+    "rps_model": 0.165921,
     "sources": [
       "sports-mole"
     ],
@@ -4980,7 +4980,7 @@
     "event_id": "6a21bda9a4928a268d1cf1c325cc4c2e",
     "home": "Liverpool",
     "note": "Van Dijk absent côté Liverpool, Adarabioyo et van Hecke côté Tottenham : les absences se compensent, je reste au marché.",
-    "outcome": null,
+    "outcome": 0,
     "p_kairos": [
       0.52,
       0.245,
@@ -4996,9 +4996,9 @@
       0.2734,
       0.1933
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.142813,
+    "rps_market": 0.140457,
+    "rps_model": 0.127587,
     "sources": [
       "sports-mole"
     ],
@@ -5012,7 +5012,7 @@
     "event_id": "071f9e0e91b0a046d4ea64ceb0634310",
     "home": "Manchester City",
     "note": "City ne perd que Kovacic, Hull sans McBurnie mais bon début de saison et City peu convaincant (1 victoire en 8) : je retire un point au marché, sans suivre le modèle (0,47).",
-    "outcome": null,
+    "outcome": 0,
     "p_kairos": [
       0.79,
       0.13,
@@ -5028,9 +5028,9 @@
       0.2951,
       0.2303
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.02525,
+    "rps_market": 0.02335,
+    "rps_model": 0.164542,
     "sources": [
       "sports-mole"
     ],
@@ -5044,7 +5044,7 @@
     "event_id": "3e1b08cd98612c721defb58a375b1920",
     "home": "Valencia",
     "note": "Hugo Duro suspendu et quelques doutes de part et d'autre (Rioja, Puado, El Hilali à 50 %) : très léger recul de Valence, rien de net.",
-    "outcome": null,
+    "outcome": 2,
     "p_kairos": [
       0.43,
       0.29,
@@ -5060,9 +5060,9 @@
       0.3158,
       0.2687
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.35165,
+    "rps_market": 0.362719,
+    "rps_model": 0.35372,
     "sources": [
       "comuniate"
     ],
@@ -5076,7 +5076,7 @@
     "event_id": "f5e520d67f4c776f3b24ba967e835d4c",
     "home": "Bournemouth",
     "note": "Bournemouth sans Juanlu Sanchez, Toth ni Araujo mais sans aucun doute, Coventry sans Awoniyi, Eccles ni Wright (Woolfenden douteux) : très léger plus pour Bournemouth, le marché a déjà l'essentiel.",
-    "outcome": null,
+    "outcome": 1,
     "p_kairos": [
       0.71,
       0.18,
@@ -5092,9 +5092,9 @@
       0.1662,
       0.1017
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.2581,
+    "rps_market": 0.250936,
+    "rps_model": 0.273157,
     "sources": [
       "sports-mole"
     ],
@@ -5108,7 +5108,7 @@
     "event_id": "97932228df42d4a81f22f3863058756c",
     "home": "RB Leipzig",
     "note": "Dortmund sans Kobel ni Nmecha (suspendu), Leipzig sans Seiwald avec des défenseurs tout juste revenus : les manques se compensent, je reste près du marché et n'écoute pas le modèle (0,36).",
-    "outcome": null,
+    "outcome": 0,
     "p_kairos": [
       0.53,
       0.22,
@@ -5124,9 +5124,9 @@
       0.2458,
       0.3979
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.1417,
+    "rps_market": 0.128,
+    "rps_model": 0.286233,
     "sources": [
       "sports-mole"
     ],
@@ -5140,7 +5140,7 @@
     "event_id": "031ed5df797e224f00ff459e454c7013",
     "home": "CA Osasuna",
     "note": "Villarreal sans Buchanan, Saliba, Diatta ni Veiga et gardien incertain, Osasuna avec Oroz fiévreux et Del Castillo douteux : rien de net, je reste au marché.",
-    "outcome": null,
+    "outcome": 2,
     "p_kairos": [
       0.31,
       0.26,
@@ -5156,9 +5156,9 @@
       0.2586,
       0.5144
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.2105,
+    "rps_market": 0.203188,
+    "rps_model": 0.143668,
     "sources": [
       "comuniate"
     ],
