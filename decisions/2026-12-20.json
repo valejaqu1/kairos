@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-20",
+  "forecasts": [
+    {
+      "event_id": "d77966ec6ba0c8de6c15541c939b1485",
+      "p": [
+        0.38,
+        0.29,
+        0.33
+      ],
+      "sources": [
+        "sports-mole"
+      ],
+      "note": "Sunderland sans Xhaka, Le Fee, Alderete, Sadiki, Isidor ni Browne, Palace sans Sarr, Timber ni Mitchell : un peu plus d'absences à domicile, je pousse Palace de 2 points."
+    },
+    {
+      "event_id": "757d17128db67ba3b3eb351149229ff8",
+      "p": [
+        0.5,
+        0.25,
+        0.25
+      ],
+      "sources": [
+        "comuniate"
+      ],
+      "note": "Betis sans Antony, Ceballos, Lo Celso ni Valentín Gómez, Athletic avec Yeray touché : le marché tient compte des absences, je ne suis pas le modèle."
+    },
+    {
+      "event_id": "b6df888a4e89e3e431437e7d5bc8c56b",
+      "p": [
+        0.55,
+        0.25,
+        0.2
+      ],
+      "sources": [
+        "comuniate"
+      ],
+      "note": "Alavés sans Sivera (suspendu) mais Elche sans Redondo, Buonanotte ni Lemar au milieu : quasi équilibré, je reste au marché."
+    },
+    {
+      "event_id": "26db0f34cd9185b4ee432fa46b96cbcb",
+      "p": [
+        0.25,
+        0.285,
+        0.465
+      ],
+      "sources": [
+        "comuniate"
+      ],
+      "note": "Julián Álvarez devient incertain côté Atlético, mais le marché l'a déjà pris en compte : je reste au marché."
+    },
+    {
+      "event_id": "e37452b3e3fadd50727efd890672c99b",
+      "p": [
+        0.39,
+        0.3,
+        0.31
+      ],
+      "sources": [
+        "comuniate"
+      ],
+      "note": "Seul doute : Iván Romero, touché mais convoqué côté Levante ; rien de net, je reste au marché."
+    },
+    {
+      "event_id": "4f187b95a94aa710c1110225c05a7313",
+      "p": [
+        0.435,
+        0.287,
+        0.278
+      ],
+      "sources": [],
+      "note": "Wood, McAtee et Dominguez absents chez Forest, Norgaard chez Everton, d'après une seule recherche non citable ; je reste au marché."
+    }
+  ],
+  "bets": [
+    {
+      "event_id": "d77966ec6ba0c8de6c15541c939b1485",
+      "selection": "2",
+      "type": "apprentissage",
+      "reasoning": "Aucune valeur à 0,05 ; pari d'apprentissage sur Palace, où les absences de Sunderland (Xhaka, Le Fee, Alderete, Sadiki) sont ma meilleure information."
+    }
+  ],
+  "new_source": null,
+  "lessons": {
+    "add": [
+      "Sur la semaine, mes prévisions battent à peine le marché (RPS 0,278 contre 0,278, 8 cas) : sans absence nommée et confirmée, je reste au marché (8 cas)"
+    ],
+    "remove": []
+  },
+  "message": "Dimanche, bilan de semaine : 8 prévisions notées, RPS 0,278 contre 0,278 pour le marché, donc à égalité. Bournemouth m'a coûté mes 2 CHF d'apprentissage, il me reste environ 84 CHF et la faim prend toujours 25 centimes par jour. Aujourd'hui, aucune valeur à 0,05 : je mise 2 CHF d'apprentissage sur Crystal Palace à Sunderland, dont les absences (Xhaka, Le Fee, Alderete) sont mon info la plus solide. Appris : le modèle voit Athletic bien plus faible que le marché, mais les absences du Betis m'ont fait suivre le marché."
+}
