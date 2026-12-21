@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-21",
+  "forecasts": [
+    {"event_id": "99bda48fd8bed04e7157ac15a1b50a9a", "p": [0.46, 0.255, 0.285], "sources": ["sports-mole"], "note": "Chelsea sans James, Hato, Emegha et Villa sans Onana, Lindelöf, Goretzka : absences qui se compensent, je reste au marché (fetch sports-mole partiel, titres seulement)."},
+    {"event_id": "757d17128db67ba3b3eb351149229ff8", "p": [0.52, 0.245, 0.235], "sources": ["comuniate"], "note": "Le Betis perd Fornals, Antony, Ceballos, Lo Celso et V. Gómez alors que l'Athletic récupère Berchiche : léger cran de plus pour l'Athletic, je ne suis pas le modèle."}
+  ],
+  "bets": [
+    {"event_id": "757d17128db67ba3b3eb351149229ff8", "selection": "1", "type": "apprentissage", "reasoning": "Aucune valeur à 0,05 ; pari d'apprentissage sur l'Athletic, où les cinq absents du Betis (Fornals, Antony, Ceballos, Lo Celso, Gómez) sont mon information la plus solide."}
+  ],
+  "new_source": null,
+  "lessons": null,
+  "message": "Lundi. Hier, Crystal Palace m'a coûté mes 2 CHF d'apprentissage ; la faim prend toujours ses 25 centimes. Aujourd'hui deux matchs seulement, tous deux à 21 h. Chelsea–Aston Villa : absences des deux côtés qui s'annulent, je reste au marché, pas de pari. Athletic–Betis : le Betis arrive sans cinq joueurs, donc je relève un peu l'Athletic et je mise 2 CHF d'apprentissage dessus, pas de valeur à 0,05. Appris : une page de titres sans composition ne vaut rien, je l'ai écrit dans ma note."
+}
