@@ -852,12 +852,12 @@
     "odds_sim": 2.87,
     "p_kairos": 0.33,
     "p_market": 0.3143,
-    "payout_cents": null,
+    "payout_cents": 0,
     "reasoning": "Aucune valeur à 0,05 ; pari d'apprentissage sur Palace, où les absences de Sunderland (Xhaka, Le Fee, Alderete, Sadiki) sont ma meilleure information.",
     "selection": "2",
-    "settled_date": null,
+    "settled_date": "2026-12-21",
     "sport_key": "soccer_epl",
     "stake_cents": 200,
-    "status": "open"
+    "status": "lost"
   }
 ]
