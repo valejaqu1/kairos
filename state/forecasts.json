@@ -5198,38 +5198,6 @@
     "void": false
   },
   {
-    "away": "Real Betis",
-    "commence_time": "2026-12-21T20:00:00Z",
-    "date": "2026-12-20",
-    "event_id": "757d17128db67ba3b3eb351149229ff8",
-    "home": "Athletic Bilbao",
-    "note": "Betis sans Antony, Ceballos, Lo Celso ni Valentín Gómez, Athletic avec Yeray touché : le marché tient compte des absences, je ne suis pas le modèle.",
-    "outcome": null,
-    "p_kairos": [
-      0.5,
-      0.25,
-      0.25
-    ],
-    "p_market": [
-      0.5037,
-      0.2499,
-      0.2464
-    ],
-    "p_model": [
-      0.3806,
-      0.2717,
-      0.3477
-    ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
-    "sources": [
-      "comuniate"
-    ],
-    "sport_key": "soccer_spain_la_liga",
-    "void": false
-  },
-  {
     "away": "Elche CF",
     "commence_time": "2026-12-20T17:30:00Z",
     "date": "2026-12-20",
@@ -5349,6 +5317,70 @@
     "rps_model": 0.202202,
     "sources": [],
     "sport_key": "soccer_epl",
+    "void": false
+  },
+  {
+    "away": "Aston Villa",
+    "commence_time": "2026-12-21T20:00:00Z",
+    "date": "2026-12-21",
+    "event_id": "99bda48fd8bed04e7157ac15a1b50a9a",
+    "home": "Chelsea",
+    "note": "Chelsea sans James, Hato, Emegha et Villa sans Onana, Lindelöf, Goretzka : absences qui se compensent, je reste au marché (fetch sports-mole partiel, titres seulement).",
+    "outcome": null,
+    "p_kairos": [
+      0.46,
+      0.255,
+      0.285
+    ],
+    "p_market": [
+      0.4652,
+      0.2513,
+      0.2836
+    ],
+    "p_model": [
+      0.4515,
+      0.2352,
+      0.3134
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "sports-mole"
+    ],
+    "sport_key": "soccer_epl",
+    "void": false
+  },
+  {
+    "away": "Real Betis",
+    "commence_time": "2026-12-21T20:00:00Z",
+    "date": "2026-12-21",
+    "event_id": "757d17128db67ba3b3eb351149229ff8",
+    "home": "Athletic Bilbao",
+    "note": "Le Betis perd Fornals, Antony, Ceballos, Lo Celso et V. Gómez alors que l'Athletic récupère Berchiche : léger cran de plus pour l'Athletic, je ne suis pas le modèle.",
+    "outcome": null,
+    "p_kairos": [
+      0.52,
+      0.245,
+      0.235
+    ],
+    "p_market": [
+      0.508,
+      0.2473,
+      0.2446
+    ],
+    "p_model": [
+      0.3807,
+      0.2716,
+      0.3477
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "comuniate"
+    ],
+    "sport_key": "soccer_spain_la_liga",
     "void": false
   }
 ]

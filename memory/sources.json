@@ -26,10 +26,10 @@
   "comuniate": {
     "description": "Previas, alineaciones probables et bajas de LaLiga par jornada, utile pour les matchs espagnols.",
     "first_seen": "2026-10-19",
-    "score": 0.0022,
+    "score": 0.0021,
     "status": "kept",
     "url": "https://www.comuniate.com/",
-    "uses": 38
+    "uses": 41
   },
   "corriere-salentino": {
     "description": "Quotidien de Lecce : probabili formazioni, indisponibles et squalifiés de Lecce et de son adversaire, utile pour les matchs du Lecce.",
@@ -90,9 +90,9 @@
   "sports-mole": {
     "description": "Listes de blessures, suspensions et compositions probables de Premier League par journée, utile pour les matchs anglais.",
     "first_seen": "2026-11-20",
-    "score": 0.0068,
+    "score": 0.0067,
     "status": "kept",
     "url": "https://www.sportsmole.co.uk/football/",
-    "uses": 37
+    "uses": 38
   }
 }
