@@ -873,12 +873,12 @@
     "odds_sim": 1.81,
     "p_kairos": 0.52,
     "p_market": 0.508,
-    "payout_cents": null,
+    "payout_cents": 362,
     "reasoning": "Aucune valeur à 0,05 ; pari d'apprentissage sur l'Athletic, où les cinq absents du Betis (Fornals, Antony, Ceballos, Lo Celso, Gómez) sont mon information la plus solide.",
     "selection": "1",
-    "settled_date": null,
+    "settled_date": "2026-12-22",
     "sport_key": "soccer_spain_la_liga",
     "stake_cents": 200,
-    "status": "open"
+    "status": "won"
   }
 ]
