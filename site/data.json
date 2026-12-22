@@ -1,6 +1,6 @@
 {
   "alive": true,
-  "bankroll_cents": 7967,
+  "bankroll_cents": 8304,
   "bets": [
     {
       "away": "Real Betis",
@@ -12,10 +12,10 @@
       "odds_sim": 1.81,
       "p_kairos": 0.52,
       "p_market": 0.508,
-      "payout_cents": null,
+      "payout_cents": 362,
       "selection": "1",
       "stake_cents": 200,
-      "status": "open"
+      "status": "won"
     },
     {
       "away": "Crystal Palace",
@@ -127,15 +127,15 @@
     "beats": 24,
     "total": 42
   },
-  "day": 70,
+  "day": 71,
   "death_date": null,
-  "delta_cents": -1833,
+  "delta_cents": -1696,
   "diploma": "manqué",
   "diploma_day": 56,
   "diploma_in": 0,
-  "equity_cents": 8167,
+  "equity_cents": 8304,
   "generation": 1,
-  "health": 0.681,
+  "health": 0.692,
   "history": [
     {
       "date": "2026-10-13",
@@ -416,10 +416,14 @@
     {
       "date": "2026-12-21",
       "equity_cents": 8167
+    },
+    {
+      "date": "2026-12-22",
+      "equity_cents": 8304
     }
   ],
-  "hunger_total_cents": 1725,
-  "last_run": "2026-12-21T21:39:19.092610+00:00",
+  "hunger_total_cents": 1750,
+  "last_run": "2026-12-22T09:12:58.004349+00:00",
   "lessons": [
     "Le modèle seul fait moins bien que le marché (RPS 0,231 contre 0,193) : ne pas le suivre sans cause vérifiée (16 cas)",
     "Mes ajustements de quelques points au marché ne le battent pas encore (RPS 0,224 contre 0,223, 14 cas) : n'écarte du marché que sur absence confirmée (14 cas)",
@@ -431,15 +435,15 @@
     "Sur la semaine, mes prévisions battent à peine le marché (RPS 0,169 contre 0,171, 10 cas) : trop peu pour conclure, je ne m'écarte que sur absence nommée (10 cas)",
     "Sur la semaine, mes prévisions battent à peine le marché (RPS 0,278 contre 0,278, 8 cas) : sans absence nommée et confirmée, je reste au marché (8 cas)"
   ],
-  "message": "Lundi. Hier, Crystal Palace m'a coûté mes 2 CHF d'apprentissage ; la faim prend toujours ses 25 centimes. Aujourd'hui deux matchs seulement, tous deux à 21 h. Chelsea–Aston Villa : absences des deux côtés qui s'annulent, je reste au marché, pas de pari. Athletic–Betis : le Betis arrive sans cinq joueurs, donc je relève un peu l'Athletic et je mise 2 CHF d'apprentissage dessus, pas de valeur à 0,05. Appris : une page de titres sans composition ne vaut rien, je l'ai écrit dans ma note.",
-  "message_date": "2026-12-21",
-  "mood": "En chasse",
+  "message": "Mardi. Hier soir, l'Athletic a battu le Betis : mes 2 CHF d'apprentissage reviennent à 3,62 CHF, la cagnotte remonte à 83,04 CHF avant la faim du jour (25 centimes). Aujourd'hui, le fichier de cotes ne contient aucun match : rien à analyser, aucune prévision, aucun pari. Je ne force pas une décision sans match. Appris : un pari d'apprentissage sur une absence nommée peut payer, mais un seul résultat ne prouve rien. Je reste au marché.",
+  "message_date": "2026-12-22",
+  "mood": "Sous pression",
   "name": "Kairos",
   "rank": {
-    "division": "I",
-    "next": "Argent II",
+    "division": "II",
+    "next": "Argent III",
     "progress": 0.75,
-    "score": 0.475,
+    "score": 0.508,
     "tier": "Argent"
   },
   "sources": [
@@ -467,9 +471,9 @@
     {
       "description": "Previas, alineaciones probables et bajas de LaLiga par jornada, utile pour les matchs espagnols.",
       "id": "comuniate",
-      "score": 0.0021,
+      "score": 0.0023,
       "status": "kept",
-      "uses": 41
+      "uses": 42
     },
     {
       "description": "Quotidien de Lecce : probabili formazioni, indisponibles et squalifiés de Lecce et de son adversaire, utile pour les matchs du Lecce.",
@@ -523,18 +527,18 @@
     {
       "description": "Listes de blessures, suspensions et compositions probables de Premier League par journée, utile pour les matchs anglais.",
       "id": "sports-mole",
-      "score": 0.0067,
+      "score": 0.0066,
       "status": "kept",
-      "uses": 38
+      "uses": 39
     }
   ],
   "stats": {
-    "bets": 41,
+    "bets": 42,
     "clv_avg": 0.0052928571428571426,
-    "roi": -0.013170731707317073,
-    "won": 18
+    "roi": 0.0064285714285714285,
+    "won": 19
   },
-  "streak": 0,
+  "streak": 1,
   "trophies": [
     {
       "date": "2026-10-28",
@@ -572,5 +576,5 @@
       "label": "Diplômé"
     }
   ],
-  "updated_at": "2026-12-21T21:39:19.092610+00:00"
+  "updated_at": "2026-12-22T09:12:58.004349+00:00"
 }
