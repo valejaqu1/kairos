@@ -71,6 +71,14 @@
     "url": "https://www.laliga.com/",
     "uses": 0
   },
+  "rotowire-soccer": {
+    "description": "Aperçus RotoWire de Premier League : blessés, suspendus et compositions probables des deux équipes, avec date de mise à jour.",
+    "first_seen": "2026-12-25",
+    "score": null,
+    "status": "test",
+    "url": "https://www.rotowire.com/soccer/",
+    "uses": 0
+  },
   "sosfanta": {
     "description": "Probabili formazioni Serie A par journée, ballottaggi en pourcentage, indisponibili et squalifiés ; utile pour les matchs italiens.",
     "first_seen": "2026-10-22",

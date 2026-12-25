@@ -5382,5 +5382,69 @@
     ],
     "sport_key": "soccer_spain_la_liga",
     "void": false
+  },
+  {
+    "away": "Manchester City",
+    "commence_time": "2026-12-26T20:00:00Z",
+    "date": "2026-12-25",
+    "event_id": "ea74062cacb8d0c5b9267b578f2c63db",
+    "home": "Newcastle United",
+    "note": "Newcastle sans Wissa (suspendu) ni Livramento, Burn et Botman incertains, alors que City n'a qu'un doute (Kovacic) : léger pas vers City.",
+    "outcome": null,
+    "p_kairos": [
+      0.245,
+      0.225,
+      0.53
+    ],
+    "p_market": [
+      0.246,
+      0.233,
+      0.521
+    ],
+    "p_model": [
+      0.2646,
+      0.2597,
+      0.4757
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "rotowire-soccer"
+    ],
+    "sport_key": "soccer_epl",
+    "void": false
+  },
+  {
+    "away": "Leeds United",
+    "commence_time": "2026-12-26T12:30:00Z",
+    "date": "2026-12-25",
+    "event_id": "9b2b8f1670af8c1e03edf1e9f5e2e2f7",
+    "home": "Aston Villa",
+    "note": "Villa privé de Gomes (suspendu), Onana, Goretzka et Lindelof, Leeds sans Ampadu, Aaronson ni Okafor : absences des deux côtés, je reste au marché.",
+    "outcome": null,
+    "p_kairos": [
+      0.44,
+      0.27,
+      0.29
+    ],
+    "p_market": [
+      0.4457,
+      0.2686,
+      0.2857
+    ],
+    "p_model": [
+      0.4332,
+      0.2887,
+      0.278
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "rotowire-soccer"
+    ],
+    "sport_key": "soccer_epl",
+    "void": false
   }
 ]

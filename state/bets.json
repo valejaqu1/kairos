@@ -880,5 +880,26 @@
     "sport_key": "soccer_spain_la_liga",
     "stake_cents": 200,
     "status": "won"
+  },
+  {
+    "away": "Manchester City",
+    "closing_odds": null,
+    "commence_time": "2026-12-26T20:00:00Z",
+    "date": "2026-12-25",
+    "event_id": "ea74062cacb8d0c5b9267b578f2c63db",
+    "home": "Newcastle United",
+    "id": "2026-12-25-ea74062cacb8d0c5b9267b578f2c63db-2",
+    "kind": "apprentissage",
+    "odds_median": 1.86,
+    "odds_sim": 1.77,
+    "p_kairos": 0.53,
+    "p_market": 0.521,
+    "payout_cents": null,
+    "reasoning": "Aucune valeur à 0,05 ; pari d'apprentissage sur City, où l'information la plus solide est l'effectif réduit de Newcastle (Wissa suspendu, Livramento blessé, Burn et Botman incertains) face à un City quasi complet.",
+    "selection": "2",
+    "settled_date": null,
+    "sport_key": "soccer_epl",
+    "stake_cents": 200,
+    "status": "open"
   }
 ]
