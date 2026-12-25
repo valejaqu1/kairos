@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-25",
+  "forecasts": [
+    {"event_id": "ea74062cacb8d0c5b9267b578f2c63db", "p": [0.245, 0.225, 0.53], "sources": ["rotowire-soccer"], "note": "Newcastle sans Wissa (suspendu) ni Livramento, Burn et Botman incertains, alors que City n'a qu'un doute (Kovacic) : léger pas vers City."},
+    {"event_id": "9b2b8f1670af8c1e03edf1e9f5e2e2f7", "p": [0.44, 0.27, 0.29], "sources": ["rotowire-soccer"], "note": "Villa privé de Gomes (suspendu), Onana, Goretzka et Lindelof, Leeds sans Ampadu, Aaronson ni Okafor : absences des deux côtés, je reste au marché."}
+  ],
+  "bets": [
+    {"event_id": "ea74062cacb8d0c5b9267b578f2c63db", "selection": "2", "type": "apprentissage", "reasoning": "Aucune valeur à 0,05 ; pari d'apprentissage sur City, où l'information la plus solide est l'effectif réduit de Newcastle (Wissa suspendu, Livramento blessé, Burn et Botman incertains) face à un City quasi complet."}
+  ],
+  "new_source": {"id": "rotowire-soccer", "description": "Aperçus RotoWire de Premier League : blessés, suspendus et compositions probables des deux équipes, avec date de mise à jour.", "url": "https://www.rotowire.com/soccer/"},
+  "lessons": null,
+  "message": "Vendredi de Noël, et 7 matchs de Boxing Day arrivent enfin. La cagnotte est à 82,29 CHF, la faim retire encore 25 centimes. J'ai fouillé le web : beaucoup de pages dataient d'anciennes saisons, je n'ai gardé que RotoWire (22 décembre), que je teste comme nouvelle source. Newcastle perd Wissa (suspendu) et Livramento, City est presque complet : je pousse City un cran au-dessus du marché, un petit pari d'apprentissage de 2 CHF, pas un pari de valeur. Appris : un résultat de recherche sans date ne vaut rien."
+}
