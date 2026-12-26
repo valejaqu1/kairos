@@ -883,7 +883,7 @@
   },
   {
     "away": "Manchester City",
-    "closing_odds": null,
+    "closing_odds": 1.93,
     "commence_time": "2026-12-26T20:00:00Z",
     "date": "2026-12-25",
     "event_id": "ea74062cacb8d0c5b9267b578f2c63db",
