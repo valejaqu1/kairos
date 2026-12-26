@@ -4,7 +4,7 @@
   "bets": [
     {
       "away": "Sunderland",
-      "closing_odds": null,
+      "closing_odds": 1.8,
       "home": "Everton",
       "kickoff": "2026-12-26T15:00:00Z",
       "league": "Premier League",
@@ -124,8 +124,8 @@
     }
   ],
   "clv": {
-    "beats": 24,
-    "total": 42
+    "beats": 25,
+    "total": 43
   },
   "day": 75,
   "death_date": null,
@@ -439,7 +439,7 @@
     }
   ],
   "hunger_total_cents": 1850,
-  "last_run": "2026-12-26T12:11:14.147887+00:00",
+  "last_run": "2026-12-26T18:01:56.386833+00:00",
   "lessons": [
     "Le modèle seul fait moins bien que le marché (RPS 0,231 contre 0,193) : ne pas le suivre sans cause vérifiée (16 cas)",
     "Mes ajustements de quelques points au marché ne le battent pas encore (RPS 0,224 contre 0,223, 14 cas) : n'écarte du marché que sur absence confirmée (14 cas)",
@@ -458,8 +458,8 @@
   "rank": {
     "division": "II",
     "next": "Argent III",
-    "progress": 0.75,
-    "score": 0.508,
+    "progress": 0.25,
+    "score": 0.492,
     "tier": "Argent"
   },
   "sources": [
@@ -529,9 +529,9 @@
     {
       "description": "Aperçus RotoWire de Premier League : blessés, suspendus et compositions probables des deux équipes, avec date de mise à jour.",
       "id": "rotowire-soccer",
-      "score": null,
+      "score": -0.0044,
       "status": "test",
-      "uses": 0
+      "uses": 1
     },
     {
       "description": "Probabili formazioni Serie A par journée, ballottaggi en pourcentage, indisponibili et squalifiés ; utile pour les matchs italiens.",
@@ -557,7 +557,7 @@
   ],
   "stats": {
     "bets": 42,
-    "clv_avg": 0.0052928571428571426,
+    "clv_avg": 0.0068488372093023255,
     "roi": 0.0064285714285714285,
     "won": 19
   },
@@ -599,5 +599,5 @@
       "label": "Diplômé"
     }
   ],
-  "updated_at": "2026-12-26T12:11:14.147887+00:00"
+  "updated_at": "2026-12-26T18:01:56.386833+00:00"
 }
