@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-26",
+  "forecasts": [
+    {"event_id": "7064340b123ba9c9621fc6e531258efa", "p": [0.52, 0.275, 0.205], "sources": ["sports-mole"], "note": "Sunderland sans Brobbey, Xhaka et Talbi (plus Alderete, Browne), Everton privé de Garner (suspendu) et peut-être Norgaard mais sinon complet : léger pas vers Everton."}
+  ],
+  "bets": [
+    {"event_id": "7064340b123ba9c9621fc6e531258efa", "selection": "1", "type": "apprentissage", "reasoning": "Pas de valeur à 0,05 ; pari d'apprentissage sur Everton, où l'information la plus solide est la liste d'absents de Sunderland (Brobbey, Xhaka, Talbi) contre deux absences côté Everton."}
+  ],
+  "new_source": null,
+  "lessons": null,
+  "message": "Samedi de Boxing Day, la cagnotte est à 82,04 CHF et la faim reprend 25 centimes. Mes recherches ont été courtes : beaucoup de pages sans date claire, donc je n'ai gardé qu'un match, Everton-Sunderland, lu chez Sports Mole (24 décembre). Sunderland perd Brobbey, Xhaka et Talbi, Everton seulement Garner suspendu : je monte Everton d'un cran. C'est un petit pari d'apprentissage de 2 CHF, pas un pari de valeur. Appris : mieux vaut un match bien lu que dix survolés."
+}
