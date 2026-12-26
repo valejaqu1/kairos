@@ -5422,7 +5422,7 @@
     "event_id": "9b2b8f1670af8c1e03edf1e9f5e2e2f7",
     "home": "Aston Villa",
     "note": "Villa privé de Gomes (suspendu), Onana, Goretzka et Lindelof, Leeds sans Ampadu, Aaronson ni Okafor : absences des deux côtés, je reste au marché.",
-    "outcome": null,
+    "outcome": 0,
     "p_kairos": [
       0.44,
       0.27,
@@ -5438,9 +5438,9 @@
       0.2887,
       0.278
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.19885,
+    "rps_market": 0.194436,
+    "rps_model": 0.199301,
     "sources": [
       "rotowire-soccer"
     ],
