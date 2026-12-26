@@ -901,5 +901,26 @@
     "sport_key": "soccer_epl",
     "stake_cents": 200,
     "status": "open"
+  },
+  {
+    "away": "Sunderland",
+    "closing_odds": null,
+    "commence_time": "2026-12-26T15:00:00Z",
+    "date": "2026-12-26",
+    "event_id": "7064340b123ba9c9621fc6e531258efa",
+    "home": "Everton",
+    "id": "2026-12-26-7064340b123ba9c9621fc6e531258efa-1",
+    "kind": "apprentissage",
+    "odds_median": 1.93,
+    "odds_sim": 1.83,
+    "p_kairos": 0.52,
+    "p_market": 0.5033,
+    "payout_cents": null,
+    "reasoning": "Pas de valeur à 0,05 ; pari d'apprentissage sur Everton, où l'information la plus solide est la liste d'absents de Sunderland (Brobbey, Xhaka, Talbi) contre deux absences côté Everton.",
+    "selection": "1",
+    "settled_date": null,
+    "sport_key": "soccer_epl",
+    "stake_cents": 200,
+    "status": "open"
   }
 ]
