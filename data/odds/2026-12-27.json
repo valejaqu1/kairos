@@ -1,0 +1,74 @@
+{
+  "events": [
+    {
+      "away": "Chelsea",
+      "commence_time": "2026-12-27T14:00:00Z",
+      "event_id": "35e5fdddd98872b3c4efe4a58ce46563",
+      "home": "Coventry City",
+      "median": {
+        "1": 5.0,
+        "2": 1.65,
+        "X": 4.15
+      },
+      "n_books": 25,
+      "p_market": [
+        0.1845,
+        0.2244,
+        0.5911
+      ],
+      "sim": {
+        "1": 4.75,
+        "2": 1.57,
+        "X": 3.94
+      },
+      "sport_key": "soccer_epl"
+    },
+    {
+      "away": "Nottingham Forest",
+      "commence_time": "2026-12-27T16:30:00Z",
+      "event_id": "5b74cd66d034e40568553b0e702b69f1",
+      "home": "Manchester United",
+      "median": {
+        "1": 2.05,
+        "2": 3.4,
+        "X": 3.73
+      },
+      "n_books": 25,
+      "p_market": [
+        0.4712,
+        0.2516,
+        0.2772
+      ],
+      "sim": {
+        "1": 1.95,
+        "2": 3.23,
+        "X": 3.54
+      },
+      "sport_key": "soccer_epl"
+    },
+    {
+      "away": "Arsenal",
+      "commence_time": "2026-12-27T19:00:00Z",
+      "event_id": "66cb0f1b125af7ca4659af3183762b24",
+      "home": "Crystal Palace",
+      "median": {
+        "1": 7.8,
+        "2": 1.4,
+        "X": 5.0
+      },
+      "n_books": 25,
+      "p_market": [
+        0.1149,
+        0.1835,
+        0.7016
+      ],
+      "sim": {
+        "1": 7.41,
+        "2": 1.33,
+        "X": 4.75
+      },
+      "sport_key": "soccer_epl"
+    }
+  ],
+  "fetched_at": "2026-12-27T07:16:16.683659+00:00"
+}

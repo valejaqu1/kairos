@@ -5390,7 +5390,7 @@
     "event_id": "ea74062cacb8d0c5b9267b578f2c63db",
     "home": "Newcastle United",
     "note": "Newcastle sans Wissa (suspendu) ni Livramento, Burn et Botman incertains, alors que City n'a qu'un doute (Kovacic) : léger pas vers City.",
-    "outcome": null,
+    "outcome": 2,
     "p_kairos": [
       0.245,
       0.225,
@@ -5406,9 +5406,9 @@
       0.2597,
       0.4757
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.140462,
+    "rps_market": 0.144978,
+    "rps_model": 0.172452,
     "sources": [
       "rotowire-soccer"
     ],
@@ -5454,7 +5454,7 @@
     "event_id": "7064340b123ba9c9621fc6e531258efa",
     "home": "Everton",
     "note": "Sunderland sans Brobbey, Xhaka et Talbi (plus Alderete, Browne), Everton privé de Garner (suspendu) et peut-être Norgaard mais sinon complet : léger pas vers Everton.",
-    "outcome": null,
+    "outcome": 2,
     "p_kairos": [
       0.52,
       0.275,
@@ -5470,9 +5470,9 @@
       0.3174,
       0.241
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.451213,
+    "rps_market": 0.43367,
+    "rps_model": 0.385546,
     "sources": [
       "sports-mole"
     ],
