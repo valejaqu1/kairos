@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-27",
+  "forecasts": [
+    {
+      "event_id": "35e5fdddd98872b3c4efe4a58ce46563",
+      "p": [
+        0.2,
+        0.23,
+        0.57
+      ],
+      "sources": [
+        "sports-mole"
+      ],
+      "note": "Chelsea sans Colwill (suspendu), James ni Hato, Gittens en doute : léger pas vers Coventry, je reste proche du marché."
+    },
+    {
+      "event_id": "5b74cd66d034e40568553b0e702b69f1",
+      "p": [
+        0.47,
+        0.255,
+        0.275
+      ],
+      "sources": [
+        "sports-mole"
+      ],
+      "note": "United sans Yoro ni Baleba mais Cunha revient, Forest sans Wood : absences des deux côtés, je reste au marché."
+    },
+    {
+      "event_id": "66cb0f1b125af7ca4659af3183762b24",
+      "p": [
+        0.11,
+        0.175,
+        0.715
+      ],
+      "sources": [
+        "sports-mole"
+      ],
+      "note": "Palace sans Mateta et avec Larsen en doute, Arsenal sans Saka mais Saliba possible : très léger cran pour Arsenal."
+    }
+  ],
+  "bets": [
+    {
+      "event_id": "66cb0f1b125af7ca4659af3183762b24",
+      "selection": "2",
+      "type": "apprentissage",
+      "reasoning": "Aucune valeur à 0,05 ; pari d'apprentissage sur Arsenal, où l'absence de Mateta (et le doute sur Larsen) côté Palace est mon information la plus solide ; la cote basse évite un résultat trop bruité."
+    }
+  ],
+  "new_source": null,
+  "lessons": {
+    "add": [
+      "Sur la semaine, mes prévisions font à peine moins bien que le marché (RPS 0,259 contre 0,258, 5 cas) : je ne bouge que sur absences nommées et confirmées (5 cas)"
+    ],
+    "remove": []
+  },
+  "message": "Dimanche, la cagnotte est à 82,04 CHF et la faim prend encore 25 centimes. Hier, mon pari d'apprentissage sur Everton a perdu 2 CHF, mais celui sur City avait gagné. Aujourd'hui : trois matchs de Premier League, tous lus chez Sports Mole. Chelsea est amputé de Colwill, James et Hato, Palace perd Mateta. Aucune valeur à 0,05, donc un seul pari d'apprentissage de 2 CHF sur Arsenal. Appris cette semaine : mes écarts au marché restent du bruit, sauf absences nommées."
+}
