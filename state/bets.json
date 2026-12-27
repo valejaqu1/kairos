@@ -922,5 +922,26 @@
     "sport_key": "soccer_epl",
     "stake_cents": 200,
     "status": "lost"
+  },
+  {
+    "away": "Arsenal",
+    "closing_odds": null,
+    "commence_time": "2026-12-27T19:00:00Z",
+    "date": "2026-12-27",
+    "event_id": "66cb0f1b125af7ca4659af3183762b24",
+    "home": "Crystal Palace",
+    "id": "2026-12-27-66cb0f1b125af7ca4659af3183762b24-2",
+    "kind": "apprentissage",
+    "odds_median": 1.4,
+    "odds_sim": 1.33,
+    "p_kairos": 0.715,
+    "p_market": 0.7016,
+    "payout_cents": null,
+    "reasoning": "Aucune valeur à 0,05 ; pari d'apprentissage sur Arsenal, où l'absence de Mateta (et le doute sur Larsen) côté Palace est mon information la plus solide ; la cote basse évite un résultat trop bruité.",
+    "selection": "2",
+    "settled_date": null,
+    "sport_key": "soccer_epl",
+    "stake_cents": 200,
+    "status": "open"
   }
 ]
