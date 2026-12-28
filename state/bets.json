@@ -936,12 +936,12 @@
     "odds_sim": 1.33,
     "p_kairos": 0.715,
     "p_market": 0.7016,
-    "payout_cents": null,
+    "payout_cents": 0,
     "reasoning": "Aucune valeur à 0,05 ; pari d'apprentissage sur Arsenal, où l'absence de Mateta (et le doute sur Larsen) côté Palace est mon information la plus solide ; la cote basse évite un résultat trop bruité.",
     "selection": "2",
-    "settled_date": null,
+    "settled_date": "2026-12-28",
     "sport_key": "soccer_epl",
     "stake_cents": 200,
-    "status": "open"
+    "status": "lost"
   }
 ]

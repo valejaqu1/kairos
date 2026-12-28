@@ -1,0 +1,74 @@
+{
+  "events": [
+    {
+      "away": "Brighton and Hove Albion",
+      "commence_time": "2026-12-29T19:30:00Z",
+      "event_id": "7b8e9fbe2e01f6d226912da50200056b",
+      "home": "Tottenham Hotspur",
+      "median": {
+        "1": 2.85,
+        "2": 2.48,
+        "X": 3.35
+      },
+      "n_books": 25,
+      "p_market": [
+        0.3332,
+        0.2812,
+        0.3856
+      ],
+      "sim": {
+        "1": 2.71,
+        "2": 2.36,
+        "X": 3.18
+      },
+      "sport_key": "soccer_epl"
+    },
+    {
+      "away": "Leeds United",
+      "commence_time": "2026-12-29T19:30:00Z",
+      "event_id": "11f8dde7b5944d106be79aee8c88f4db",
+      "home": "Hull City",
+      "median": {
+        "1": 4.55,
+        "2": 1.8,
+        "X": 3.55
+      },
+      "n_books": 25,
+      "p_market": [
+        0.2013,
+        0.2617,
+        0.5369
+      ],
+      "sim": {
+        "1": 4.32,
+        "2": 1.71,
+        "X": 3.37
+      },
+      "sport_key": "soccer_epl"
+    },
+    {
+      "away": "Manchester City",
+      "commence_time": "2026-12-29T20:15:00Z",
+      "event_id": "bcbe960e6a5b39536305f784e72be6c9",
+      "home": "Everton",
+      "median": {
+        "1": 5.04,
+        "2": 1.62,
+        "X": 4.2
+      },
+      "n_books": 25,
+      "p_market": [
+        0.1807,
+        0.2191,
+        0.6003
+      ],
+      "sim": {
+        "1": 4.79,
+        "2": 1.54,
+        "X": 3.99
+      },
+      "sport_key": "soccer_epl"
+    }
+  ],
+  "fetched_at": "2026-12-28T07:16:11.759185+00:00"
+}

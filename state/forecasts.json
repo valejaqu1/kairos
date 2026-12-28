@@ -5486,7 +5486,7 @@
     "event_id": "35e5fdddd98872b3c4efe4a58ce46563",
     "home": "Coventry City",
     "note": "Chelsea sans Colwill (suspendu), James ni Hato, Gittens en doute : léger pas vers Coventry, je reste proche du marché.",
-    "outcome": null,
+    "outcome": 2,
     "p_kairos": [
       0.2,
       0.23,
@@ -5502,9 +5502,9 @@
       0.2164,
       0.5713
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.11245,
+    "rps_market": 0.10062,
+    "rps_model": 0.114427,
     "sources": [
       "sports-mole"
     ],
@@ -5518,7 +5518,7 @@
     "event_id": "5b74cd66d034e40568553b0e702b69f1",
     "home": "Manchester United",
     "note": "United sans Yoro ni Baleba mais Cunha revient, Forest sans Wood : absences des deux côtés, je reste au marché.",
-    "outcome": null,
+    "outcome": 0,
     "p_kairos": [
       0.47,
       0.255,
@@ -5534,9 +5534,9 @@
       0.2679,
       0.2862
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.178263,
+    "rps_market": 0.178235,
+    "rps_model": 0.194469,
     "sources": [
       "sports-mole"
     ],
@@ -5550,7 +5550,7 @@
     "event_id": "66cb0f1b125af7ca4659af3183762b24",
     "home": "Crystal Palace",
     "note": "Palace sans Mateta et avec Larsen en doute, Arsenal sans Saka mais Saliba possible : très léger cran pour Arsenal.",
-    "outcome": null,
+    "outcome": 1,
     "p_kairos": [
       0.11,
       0.175,
@@ -5566,9 +5566,9 @@
       0.216,
       0.6718
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.261663,
+    "rps_market": 0.252722,
+    "rps_model": 0.231952,
     "sources": [
       "sports-mole"
     ],
