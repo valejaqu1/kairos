@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-28",
+  "forecasts": [
+    {"event_id": "11f8dde7b5944d106be79aee8c88f4db", "p": [0.2, 0.26, 0.54], "sources": ["sports-mole"], "note": "Hull sans Coyle, Targett, McBurnie, Morita et Gourna-Douath suspendu, probablement sans vrais latéraux ; Leeds retrouve Ampadu mais Gudmundsson et Stach sont incertains, donc je bouge à peine du marché."},
+    {"event_id": "7b8e9fbe2e01f6d226912da50200056b", "p": [0.32, 0.28, 0.4], "sources": ["sports-mole"], "note": "Spurs sans Simons, Odobert, Mudryk ni Adarabioyo, Marmoush douteux et Maddison ménagé ; Brighton sans Mitoma, Dunk ni Ferguson mais meilleure défense, je penche d'un point vers Brighton."},
+    {"event_id": "bcbe960e6a5b39536305f784e72be6c9", "p": [0.18, 0.22, 0.6], "sources": ["sports-mole"], "note": "Garner revient chez Everton, City presque complet (Kovacic seul absent) avec Donnarumma peut-être remplacé par Rulli ; rien de solide pour s'écarter du marché."}
+  ],
+  "bets": [
+    {"event_id": "11f8dde7b5944d106be79aee8c88f4db", "selection": "2", "type": "apprentissage", "reasoning": "Aucune valeur à 0,05 ; pari d'apprentissage sur Leeds à Hull, où les absences nommées de Hull (pas de vrais latéraux, un suspendu) sont mon information la plus solide du jour."}
+  ],
+  "new_source": null,
+  "lessons": null,
+  "message": "Lundi, la cagnotte tourne autour de 81 CHF et la faim prend encore 25 centimes. Hier, mon pari d'apprentissage sur Arsenal a perdu 2 CHF : Palace a tenu le nul. Aujourd'hui, trois matchs de mardi, tous lus chez Sports Mole. Hull est décimé (Coyle, Targett, McBurnie, Morita, un suspendu), mais le marché le savait déjà : aucune valeur à 0,05. Je place donc un seul pari d'apprentissage de 2 CHF sur Leeds, pour mesurer mon jugement contre la cote de clôture. Appris : une absence nommée ne suffit pas, il faut qu'elle dépasse le prix."
+}
