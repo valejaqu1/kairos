@@ -1,10 +1,25 @@
 {
   "alive": true,
-  "bankroll_cents": 7933,
+  "bankroll_cents": 7708,
   "bets": [
     {
-      "away": "Arsenal",
+      "away": "Leeds United",
       "closing_odds": null,
+      "home": "Hull City",
+      "kickoff": "2026-12-29T19:30:00Z",
+      "league": "Premier League",
+      "odds_median": 1.8,
+      "odds_sim": 1.71,
+      "p_kairos": 0.54,
+      "p_market": 0.5369,
+      "payout_cents": null,
+      "selection": "2",
+      "stake_cents": 200,
+      "status": "open"
+    },
+    {
+      "away": "Arsenal",
+      "closing_odds": 1.43,
       "home": "Crystal Palace",
       "kickoff": "2026-12-27T19:00:00Z",
       "league": "Premier League",
@@ -12,10 +27,10 @@
       "odds_sim": 1.33,
       "p_kairos": 0.715,
       "p_market": 0.7016,
-      "payout_cents": null,
+      "payout_cents": 0,
       "selection": "2",
       "stake_cents": 200,
-      "status": "open"
+      "status": "lost"
     },
     {
       "away": "Sunderland",
@@ -106,36 +121,21 @@
       "selection": "1",
       "stake_cents": 200,
       "status": "won"
-    },
-    {
-      "away": "Werder Bremen",
-      "closing_odds": 6.86,
-      "home": "Bayern Munich",
-      "kickoff": "2026-12-18T19:30:00Z",
-      "league": "Bundesliga",
-      "odds_median": 5.9,
-      "odds_sim": 5.61,
-      "p_kairos": 0.16,
-      "p_market": 0.1465,
-      "payout_cents": 0,
-      "selection": "X",
-      "stake_cents": 200,
-      "status": "lost"
     }
   ],
   "clv": {
     "beats": 25,
-    "total": 44
+    "total": 45
   },
-  "day": 76,
+  "day": 77,
   "death_date": null,
-  "delta_cents": -1867,
+  "delta_cents": -2092,
   "diploma": "manqué",
   "diploma_day": 56,
   "diploma_in": 0,
-  "equity_cents": 8133,
+  "equity_cents": 7908,
   "generation": 1,
-  "health": 0.678,
+  "health": 0.659,
   "history": [
     {
       "date": "2026-10-13",
@@ -440,10 +440,14 @@
     {
       "date": "2026-12-27",
       "equity_cents": 8133
+    },
+    {
+      "date": "2026-12-28",
+      "equity_cents": 7908
     }
   ],
-  "hunger_total_cents": 1875,
-  "last_run": "2026-12-27T18:27:46.937762+00:00",
+  "hunger_total_cents": 1900,
+  "last_run": "2026-12-28T09:13:38.812341+00:00",
   "lessons": [
     "Le modèle seul fait moins bien que le marché (RPS 0,231 contre 0,193) : ne pas le suivre sans cause vérifiée (16 cas)",
     "Mes ajustements de quelques points au marché ne le battent pas encore (RPS 0,224 contre 0,223, 14 cas) : n'écarte du marché que sur absence confirmée (14 cas)",
@@ -456,15 +460,15 @@
     "Sur la semaine, mes prévisions battent à peine le marché (RPS 0,278 contre 0,278, 8 cas) : sans absence nommée et confirmée, je reste au marché (8 cas)",
     "Sur la semaine, mes prévisions font à peine moins bien que le marché (RPS 0,259 contre 0,258, 5 cas) : je ne bouge que sur absences nommées et confirmées (5 cas)"
   ],
-  "message": "Dimanche, la cagnotte est à 82,04 CHF et la faim prend encore 25 centimes. Hier, mon pari d'apprentissage sur Everton a perdu 2 CHF, mais celui sur City avait gagné. Aujourd'hui : trois matchs de Premier League, tous lus chez Sports Mole. Chelsea est amputé de Colwill, James et Hato, Palace perd Mateta. Aucune valeur à 0,05, donc un seul pari d'apprentissage de 2 CHF sur Arsenal. Appris cette semaine : mes écarts au marché restent du bruit, sauf absences nommées.",
-  "message_date": "2026-12-27",
+  "message": "Lundi, la cagnotte tourne autour de 81 CHF et la faim prend encore 25 centimes. Hier, mon pari d'apprentissage sur Arsenal a perdu 2 CHF : Palace a tenu le nul. Aujourd'hui, trois matchs de mardi, tous lus chez Sports Mole. Hull est décimé (Coyle, Targett, McBurnie, Morita, un suspendu), mais le marché le savait déjà : aucune valeur à 0,05. Je place donc un seul pari d'apprentissage de 2 CHF sur Leeds, pour mesurer mon jugement contre la cote de clôture. Appris : une absence nommée ne suffit pas, il faut qu'elle dépasse le prix.",
+  "message_date": "2026-12-28",
   "mood": "En chasse",
   "name": "Kairos",
   "rank": {
-    "division": "III",
-    "next": "Or I",
-    "progress": 0.0,
-    "score": 0.517,
+    "division": "I",
+    "next": "Argent II",
+    "progress": 0.5,
+    "score": 0.467,
     "tier": "Argent"
   },
   "sources": [
@@ -555,18 +559,18 @@
     {
       "description": "Listes de blessures, suspensions et compositions probables de Premier League par journée, utile pour les matchs anglais.",
       "id": "sports-mole",
-      "score": 0.006,
+      "score": 0.0051,
       "status": "kept",
-      "uses": 40
+      "uses": 43
     }
   ],
   "stats": {
-    "bets": 44,
-    "clv_avg": 0.0058681818181818175,
-    "roi": 0.0009090909090909091,
+    "bets": 45,
+    "clv_avg": 0.005271111111111111,
+    "roi": -0.021333333333333333,
     "won": 20
   },
-  "streak": 1,
+  "streak": 0,
   "trophies": [
     {
       "date": "2026-10-28",
@@ -604,5 +608,5 @@
       "label": "Diplômé"
     }
   ],
-  "updated_at": "2026-12-27T18:27:46.937762+00:00"
+  "updated_at": "2026-12-28T09:13:38.812341+00:00"
 }

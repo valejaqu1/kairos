@@ -5574,5 +5574,101 @@
     ],
     "sport_key": "soccer_epl",
     "void": false
+  },
+  {
+    "away": "Leeds United",
+    "commence_time": "2026-12-29T19:30:00Z",
+    "date": "2026-12-28",
+    "event_id": "11f8dde7b5944d106be79aee8c88f4db",
+    "home": "Hull City",
+    "note": "Hull sans Coyle, Targett, McBurnie, Morita et Gourna-Douath suspendu, probablement sans vrais latéraux ; Leeds retrouve Ampadu mais Gudmundsson et Stach sont incertains, donc je bouge à peine du marché.",
+    "outcome": null,
+    "p_kairos": [
+      0.2,
+      0.26,
+      0.54
+    ],
+    "p_market": [
+      0.2013,
+      0.2617,
+      0.5369
+    ],
+    "p_model": [
+      0.4353,
+      0.3303,
+      0.2344
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "sports-mole"
+    ],
+    "sport_key": "soccer_epl",
+    "void": false
+  },
+  {
+    "away": "Brighton and Hove Albion",
+    "commence_time": "2026-12-29T19:30:00Z",
+    "date": "2026-12-28",
+    "event_id": "7b8e9fbe2e01f6d226912da50200056b",
+    "home": "Tottenham Hotspur",
+    "note": "Spurs sans Simons, Odobert, Mudryk ni Adarabioyo, Marmoush douteux et Maddison ménagé ; Brighton sans Mitoma, Dunk ni Ferguson mais meilleure défense, je penche d'un point vers Brighton.",
+    "outcome": null,
+    "p_kairos": [
+      0.32,
+      0.28,
+      0.4
+    ],
+    "p_market": [
+      0.3332,
+      0.2812,
+      0.3856
+    ],
+    "p_model": [
+      0.2331,
+      0.3118,
+      0.4551
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "sports-mole"
+    ],
+    "sport_key": "soccer_epl",
+    "void": false
+  },
+  {
+    "away": "Manchester City",
+    "commence_time": "2026-12-29T20:15:00Z",
+    "date": "2026-12-28",
+    "event_id": "bcbe960e6a5b39536305f784e72be6c9",
+    "home": "Everton",
+    "note": "Garner revient chez Everton, City presque complet (Kovacic seul absent) avec Donnarumma peut-être remplacé par Rulli ; rien de solide pour s'écarter du marché.",
+    "outcome": null,
+    "p_kairos": [
+      0.18,
+      0.22,
+      0.6
+    ],
+    "p_market": [
+      0.1807,
+      0.2191,
+      0.6003
+    ],
+    "p_model": [
+      0.2119,
+      0.266,
+      0.522
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "sports-mole"
+    ],
+    "sport_key": "soccer_epl",
+    "void": false
   }
 ]
