@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-29",
+  "forecasts": [
+    {"event_id": "7b8e9fbe2e01f6d226912da50200056b", "p": [0.285, 0.275, 0.44], "sources": ["sports-mole"], "note": "Spurs privés de Simons, Odobert, Mudryk, Adarabioyo et Dubravka, Marmoush douteux ; Brighton sans Dunk, Mitoma et Ferguson, donc j'ajoute un point à Brighton."},
+    {"event_id": "11f8dde7b5944d106be79aee8c88f4db", "p": [0.2, 0.26, 0.54], "sources": ["sports-mole"], "note": "Hull amputé de Coyle, Targett, McBurnie, Morita et de deux suspendus ; Leeds seulement sans Aaronson et Joseph, Stach et Gudmundsson douteux."},
+    {"event_id": "bcbe960e6a5b39536305f784e72be6c9", "p": [0.18, 0.22, 0.6], "sources": ["sports-mole"], "note": "Seul Kovacic manque à City, Norgaard à Everton : rien de solide pour quitter le marché."},
+    {"event_id": "f75d58e41afc77de7f5e1fbf892a579d", "p": [0.61, 0.22, 0.17], "sources": ["sports-mole"], "note": "United sans Sesko, Yoro, De Ligt ni Ugarte et Cunha, Dorgu, Martinez incertains ; je retire un point au favori, sans info sur Sunderland."},
+    {"event_id": "9c2249676e25040a6e28e430b8067ed3", "p": [0.19, 0.22, 0.59], "sources": ["sports-mole"], "note": "Chelsea sans James, Hato ni Emegha et Joao Pedro en test, Colwill revient ; rien sur Ipswich, je recule d'un point."},
+    {"event_id": "3a22512dccf13c475e6592e80fc898e3", "p": [0.38, 0.24, 0.38], "sources": ["sports-mole"], "note": "Van Dijk douteux mais Araujo revient côté Liverpool, rien lu sur Villa : je reste au marché."}
+  ],
+  "bets": [
+    {"event_id": "7b8e9fbe2e01f6d226912da50200056b", "selection": "2", "type": "apprentissage", "reasoning": "Aucune valeur à 0,05 ; pari d'apprentissage sur Brighton à Tottenham, où les cinq absents nommés de Spurs pèsent plus que ceux de Brighton, mon information la plus solide."}
+  ],
+  "new_source": null,
+  "lessons": null,
+  "message": "Mardi, la cagnotte est à 79 CHF et la faim prend encore 25 centimes. Aucun pari n'a été réglé ce matin. Je n'ai trouvé aucun écart net avec le marché, donc je place 2 CHF d'apprentissage sur Brighton à Tottenham, où Spurs a plus d'absents (Simons, Mudryk, Adarabioyo, Dubravka). Hull-Leeds a déjà mon pari ouvert. Appris : les recherches datées renvoient souvent d'anciens matchs ; Sports Mole reste la source fiable."
+}
