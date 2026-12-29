@@ -5576,27 +5576,27 @@
     "void": false
   },
   {
-    "away": "Leeds United",
+    "away": "Brighton and Hove Albion",
     "commence_time": "2026-12-29T19:30:00Z",
-    "date": "2026-12-28",
-    "event_id": "11f8dde7b5944d106be79aee8c88f4db",
-    "home": "Hull City",
-    "note": "Hull sans Coyle, Targett, McBurnie, Morita et Gourna-Douath suspendu, probablement sans vrais latéraux ; Leeds retrouve Ampadu mais Gudmundsson et Stach sont incertains, donc je bouge à peine du marché.",
+    "date": "2026-12-29",
+    "event_id": "7b8e9fbe2e01f6d226912da50200056b",
+    "home": "Tottenham Hotspur",
+    "note": "Spurs privés de Simons, Odobert, Mudryk, Adarabioyo et Dubravka, Marmoush douteux ; Brighton sans Dunk, Mitoma et Ferguson, donc j'ajoute un point à Brighton.",
     "outcome": null,
     "p_kairos": [
-      0.2,
-      0.26,
-      0.54
+      0.285,
+      0.275,
+      0.44
     ],
     "p_market": [
-      0.2013,
-      0.2617,
-      0.5369
+      0.2954,
+      0.2772,
+      0.4274
     ],
     "p_model": [
-      0.4353,
-      0.3303,
-      0.2344
+      0.2182,
+      0.3086,
+      0.4732
     ],
     "rps_kairos": null,
     "rps_market": null,
@@ -5608,27 +5608,27 @@
     "void": false
   },
   {
-    "away": "Brighton and Hove Albion",
+    "away": "Leeds United",
     "commence_time": "2026-12-29T19:30:00Z",
-    "date": "2026-12-28",
-    "event_id": "7b8e9fbe2e01f6d226912da50200056b",
-    "home": "Tottenham Hotspur",
-    "note": "Spurs sans Simons, Odobert, Mudryk ni Adarabioyo, Marmoush douteux et Maddison ménagé ; Brighton sans Mitoma, Dunk ni Ferguson mais meilleure défense, je penche d'un point vers Brighton.",
+    "date": "2026-12-29",
+    "event_id": "11f8dde7b5944d106be79aee8c88f4db",
+    "home": "Hull City",
+    "note": "Hull amputé de Coyle, Targett, McBurnie, Morita et de deux suspendus ; Leeds seulement sans Aaronson et Joseph, Stach et Gudmundsson douteux.",
     "outcome": null,
     "p_kairos": [
-      0.32,
-      0.28,
-      0.4
+      0.2,
+      0.26,
+      0.54
     ],
     "p_market": [
-      0.3332,
-      0.2812,
-      0.3856
+      0.2112,
+      0.2645,
+      0.5243
     ],
     "p_model": [
-      0.2331,
-      0.3118,
-      0.4551
+      0.4421,
+      0.3328,
+      0.2251
     ],
     "rps_kairos": null,
     "rps_market": null,
@@ -5642,10 +5642,10 @@
   {
     "away": "Manchester City",
     "commence_time": "2026-12-29T20:15:00Z",
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "event_id": "bcbe960e6a5b39536305f784e72be6c9",
     "home": "Everton",
-    "note": "Garner revient chez Everton, City presque complet (Kovacic seul absent) avec Donnarumma peut-être remplacé par Rulli ; rien de solide pour s'écarter du marché.",
+    "note": "Seul Kovacic manque à City, Norgaard à Everton : rien de solide pour quitter le marché.",
     "outcome": null,
     "p_kairos": [
       0.18,
@@ -5653,14 +5653,110 @@
       0.6
     ],
     "p_market": [
-      0.1807,
-      0.2191,
-      0.6003
+      0.1783,
+      0.2136,
+      0.6081
     ],
     "p_model": [
-      0.2119,
-      0.266,
-      0.522
+      0.1968,
+      0.2618,
+      0.5414
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "sports-mole"
+    ],
+    "sport_key": "soccer_epl",
+    "void": false
+  },
+  {
+    "away": "Sunderland",
+    "commence_time": "2026-12-30T19:30:00Z",
+    "date": "2026-12-29",
+    "event_id": "f75d58e41afc77de7f5e1fbf892a579d",
+    "home": "Manchester United",
+    "note": "United sans Sesko, Yoro, De Ligt ni Ugarte et Cunha, Dorgu, Martinez incertains ; je retire un point au favori, sans info sur Sunderland.",
+    "outcome": null,
+    "p_kairos": [
+      0.61,
+      0.22,
+      0.17
+    ],
+    "p_market": [
+      0.6247,
+      0.2086,
+      0.1667
+    ],
+    "p_model": [
+      0.51,
+      0.2665,
+      0.2236
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "sports-mole"
+    ],
+    "sport_key": "soccer_epl",
+    "void": false
+  },
+  {
+    "away": "Chelsea",
+    "commence_time": "2026-12-30T20:15:00Z",
+    "date": "2026-12-29",
+    "event_id": "9c2249676e25040a6e28e430b8067ed3",
+    "home": "Ipswich Town",
+    "note": "Chelsea sans James, Hato ni Emegha et Joao Pedro en test, Colwill revient ; rien sur Ipswich, je recule d'un point.",
+    "outcome": null,
+    "p_kairos": [
+      0.19,
+      0.22,
+      0.59
+    ],
+    "p_market": [
+      0.1788,
+      0.2133,
+      0.6079
+    ],
+    "p_model": [
+      0.2032,
+      0.2198,
+      0.577
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "sports-mole"
+    ],
+    "sport_key": "soccer_epl",
+    "void": false
+  },
+  {
+    "away": "Liverpool",
+    "commence_time": "2026-12-30T20:15:00Z",
+    "date": "2026-12-29",
+    "event_id": "3a22512dccf13c475e6592e80fc898e3",
+    "home": "Aston Villa",
+    "note": "Van Dijk douteux mais Araujo revient côté Liverpool, rien lu sur Villa : je reste au marché.",
+    "outcome": null,
+    "p_kairos": [
+      0.38,
+      0.24,
+      0.38
+    ],
+    "p_market": [
+      0.3756,
+      0.2409,
+      0.3835
+    ],
+    "p_model": [
+      0.4217,
+      0.2708,
+      0.3075
     ],
     "rps_kairos": null,
     "rps_market": null,

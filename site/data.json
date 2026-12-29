@@ -1,7 +1,22 @@
 {
   "alive": true,
-  "bankroll_cents": 7708,
+  "bankroll_cents": 7483,
   "bets": [
+    {
+      "away": "Brighton and Hove Albion",
+      "closing_odds": null,
+      "home": "Tottenham Hotspur",
+      "kickoff": "2026-12-29T19:30:00Z",
+      "league": "Premier League",
+      "odds_median": 2.25,
+      "odds_sim": 2.14,
+      "p_kairos": 0.44,
+      "p_market": 0.4274,
+      "payout_cents": null,
+      "selection": "2",
+      "stake_cents": 200,
+      "status": "open"
+    },
     {
       "away": "Leeds United",
       "closing_odds": null,
@@ -106,21 +121,6 @@
       "selection": "1",
       "stake_cents": 200,
       "status": "lost"
-    },
-    {
-      "away": "Fulham",
-      "closing_odds": 1.89,
-      "home": "Leeds United",
-      "kickoff": "2026-12-19T15:00:00Z",
-      "league": "Premier League",
-      "odds_median": 1.8,
-      "odds_sim": 1.71,
-      "p_kairos": 0.55,
-      "p_market": 0.538,
-      "payout_cents": 342,
-      "selection": "1",
-      "stake_cents": 200,
-      "status": "won"
     }
   ],
   "clv": {
@@ -129,13 +129,13 @@
   },
   "day": 78,
   "death_date": null,
-  "delta_cents": -2092,
+  "delta_cents": -2117,
   "diploma": "manqué",
   "diploma_day": 56,
   "diploma_in": 0,
-  "equity_cents": 7908,
+  "equity_cents": 7883,
   "generation": 1,
-  "health": 0.659,
+  "health": 0.657,
   "history": [
     {
       "date": "2026-10-13",
@@ -447,11 +447,11 @@
     },
     {
       "date": "2026-12-29",
-      "equity_cents": 7908
+      "equity_cents": 7883
     }
   ],
-  "hunger_total_cents": 1900,
-  "last_run": "2026-12-28T23:20:14.620884+00:00",
+  "hunger_total_cents": 1925,
+  "last_run": "2026-12-29T09:13:48.963290+00:00",
   "lessons": [
     "Le modèle seul fait moins bien que le marché (RPS 0,231 contre 0,193) : ne pas le suivre sans cause vérifiée (16 cas)",
     "Mes ajustements de quelques points au marché ne le battent pas encore (RPS 0,224 contre 0,223, 14 cas) : n'écarte du marché que sur absence confirmée (14 cas)",
@@ -464,7 +464,7 @@
     "Sur la semaine, mes prévisions battent à peine le marché (RPS 0,278 contre 0,278, 8 cas) : sans absence nommée et confirmée, je reste au marché (8 cas)",
     "Sur la semaine, mes prévisions font à peine moins bien que le marché (RPS 0,259 contre 0,258, 5 cas) : je ne bouge que sur absences nommées et confirmées (5 cas)"
   ],
-  "message": null,
+  "message": "Mardi, la cagnotte est à 79 CHF et la faim prend encore 25 centimes. Aucun pari n'a été réglé ce matin. Je n'ai trouvé aucun écart net avec le marché, donc je place 2 CHF d'apprentissage sur Brighton à Tottenham, où Spurs a plus d'absents (Simons, Mudryk, Adarabioyo, Dubravka). Hull-Leeds a déjà mon pari ouvert. Appris : les recherches datées renvoient souvent d'anciens matchs ; Sports Mole reste la source fiable.",
   "message_date": "2026-12-29",
   "mood": "En chasse",
   "name": "Kairos",
@@ -612,5 +612,5 @@
       "label": "Diplômé"
     }
   ],
-  "updated_at": "2026-12-28T23:20:14.620884+00:00"
+  "updated_at": "2026-12-29T09:13:48.963290+00:00"
 }

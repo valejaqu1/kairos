@@ -964,5 +964,26 @@
     "sport_key": "soccer_epl",
     "stake_cents": 200,
     "status": "open"
+  },
+  {
+    "away": "Brighton and Hove Albion",
+    "closing_odds": null,
+    "commence_time": "2026-12-29T19:30:00Z",
+    "date": "2026-12-29",
+    "event_id": "7b8e9fbe2e01f6d226912da50200056b",
+    "home": "Tottenham Hotspur",
+    "id": "2026-12-29-7b8e9fbe2e01f6d226912da50200056b-2",
+    "kind": "apprentissage",
+    "odds_median": 2.25,
+    "odds_sim": 2.14,
+    "p_kairos": 0.44,
+    "p_market": 0.4274,
+    "payout_cents": null,
+    "reasoning": "Aucune valeur à 0,05 ; pari d'apprentissage sur Brighton à Tottenham, où les cinq absents nommés de Spurs pèsent plus que ceux de Brighton, mon information la plus solide.",
+    "selection": "2",
+    "settled_date": null,
+    "sport_key": "soccer_epl",
+    "stake_cents": 200,
+    "status": "open"
   }
 ]

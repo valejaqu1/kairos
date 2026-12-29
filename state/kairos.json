@@ -76,9 +76,10 @@
     "2026-12-25",
     "2026-12-26",
     "2026-12-27",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
   ],
-  "bankroll_cents": 7683,
+  "bankroll_cents": 7483,
   "death_announced": false,
   "death_date": null,
   "diploma": "manqué",
@@ -395,7 +396,7 @@
     },
     {
       "date": "2026-12-29",
-      "equity_cents": 7908
+      "equity_cents": 7883
     }
   ],
   "hunger_paid_through": "2026-12-29",
@@ -404,9 +405,9 @@
     "date": "2026-12-29"
   },
   "hunger_total_cents": 1925,
-  "last_message": null,
+  "last_message": "Mardi, la cagnotte est à 79 CHF et la faim prend encore 25 centimes. Aucun pari n'a été réglé ce matin. Je n'ai trouvé aucun écart net avec le marché, donc je place 2 CHF d'apprentissage sur Brighton à Tottenham, où Spurs a plus d'absents (Simons, Mudryk, Adarabioyo, Dubravka). Hull-Leeds a déjà mon pari ouvert. Appris : les recherches datées renvoient souvent d'anciens matchs ; Sports Mole reste la source fiable.",
   "last_message_date": "2026-12-29",
-  "last_run": "2026-12-29T07:16:21.017105+00:00",
+  "last_run": "2026-12-29T09:13:48.963290+00:00",
   "name": "Kairos",
   "silent_notified": "2026-12-29",
   "start_date": "2026-10-13",
