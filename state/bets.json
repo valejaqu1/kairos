@@ -946,7 +946,7 @@
   },
   {
     "away": "Leeds United",
-    "closing_odds": null,
+    "closing_odds": 1.76,
     "commence_time": "2026-12-29T19:30:00Z",
     "date": "2026-12-28",
     "event_id": "11f8dde7b5944d106be79aee8c88f4db",
@@ -967,7 +967,7 @@
   },
   {
     "away": "Brighton and Hove Albion",
-    "closing_odds": null,
+    "closing_odds": 2.18,
     "commence_time": "2026-12-29T19:30:00Z",
     "date": "2026-12-29",
     "event_id": "7b8e9fbe2e01f6d226912da50200056b",
