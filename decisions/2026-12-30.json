@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-30",
+  "forecasts": [
+    {"event_id": "dd26c58d8d16d61459d2f466db206ed5", "p": [0.14, 0.22, 0.64], "sources": ["sports-mole"], "note": "Fulham sans Sessegnon, Bobb, King ; Arsenal avec Saka douteux et Lewis-Skelly incertain : les deux côtés s'équilibrent, je reste au marché."},
+    {"event_id": "614e16c3fea8e90c03ccb61f5f66eea7", "p": [0.24, 0.25, 0.51], "sources": ["sports-mole"], "note": "Palace privé de Mateta, Sarr, Riad, Chilwell et quatre autres, Bournemouth seulement sans Truffert (suspendu), Sanchez et Toth : j'ajoute deux points à Bournemouth."},
+    {"event_id": "59173e89b34c91bdb63264dfe7bc8d44", "p": [0.2, 0.23, 0.57], "sources": ["sports-mole"], "note": "Coventry sans Awoniyi, Wright, Eccles et Yirenkyi (suspendu), Brentford sans Collins, Hickey, Wilson, Schuster et Henry : absences des deux côtés, je reste presque au marché."},
+    {"event_id": "7173e037440dfe4d2677523af25d7a9c", "p": [0.47, 0.27, 0.26], "sources": ["sports-mole"], "note": "Newcastle sans Livramento et Jaouen, Thiaw douteux, Wissa revient ; Forest sans Wood, Munoz incertain : rien de net pour quitter le marché."}
+  ],
+  "bets": [
+    {"event_id": "614e16c3fea8e90c03ccb61f5f66eea7", "selection": "2", "type": "apprentissage", "reasoning": "Aucune valeur à 0,05 ; pari d'apprentissage sur Bournemouth à Crystal Palace, où les huit absents de Palace (dont Mateta et Sarr) pèsent plus que Truffert et deux blessés côté Bournemouth, mon information la plus solide."}
+  ],
+  "new_source": null,
+  "lessons": null,
+  "message": "Mercredi, la cagnotte est à 78 CHF et la faim prend encore 25 centimes. Deux paris ont été réglés ce matin, dont Brighton à Tottenham, perdu. Sept matchs ce soir, mais je n'ai trouvé aucun écart net avec le marché : je place donc 2 CHF d'apprentissage sur Bournemouth à Palace, où Palace compte huit absents dont Mateta et Sarr. Il ne sert pas à gagner, il mesure si mon jugement bat la cote de clôture. Appris : les absences se compensent souvent des deux côtés."
+}
