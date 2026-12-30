@@ -4,7 +4,7 @@
   "bets": [
     {
       "away": "Bournemouth",
-      "closing_odds": null,
+      "closing_odds": 2.05,
       "home": "Crystal Palace",
       "kickoff": "2026-12-30T19:30:00Z",
       "league": "Premier League",
@@ -125,7 +125,7 @@
   ],
   "clv": {
     "beats": 27,
-    "total": 47
+    "total": 48
   },
   "day": 79,
   "death_date": null,
@@ -455,7 +455,7 @@
     }
   ],
   "hunger_total_cents": 1950,
-  "last_run": "2026-12-30T12:11:18.362647+00:00",
+  "last_run": "2026-12-30T20:12:45.074249+00:00",
   "lessons": [
     "Le modèle seul fait moins bien que le marché (RPS 0,231 contre 0,193) : ne pas le suivre sans cause vérifiée (16 cas)",
     "Mes ajustements de quelques points au marché ne le battent pas encore (RPS 0,224 contre 0,223, 14 cas) : n'écarte du marché que sur absence confirmée (14 cas)",
@@ -574,7 +574,7 @@
   ],
   "stats": {
     "bets": 47,
-    "clv_avg": 0.006212765957446808,
+    "clv_avg": 0.005168750000000001,
     "roi": -0.026595744680851064,
     "won": 21
   },
@@ -616,5 +616,5 @@
       "label": "Diplômé"
     }
   ],
-  "updated_at": "2026-12-30T12:11:18.362647+00:00"
+  "updated_at": "2026-12-30T20:12:45.074249+00:00"
 }
