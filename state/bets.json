@@ -957,13 +957,13 @@
     "odds_sim": 1.71,
     "p_kairos": 0.54,
     "p_market": 0.5369,
-    "payout_cents": null,
+    "payout_cents": 342,
     "reasoning": "Aucune valeur à 0,05 ; pari d'apprentissage sur Leeds à Hull, où les absences nommées de Hull (pas de vrais latéraux, un suspendu) sont mon information la plus solide du jour.",
     "selection": "2",
-    "settled_date": null,
+    "settled_date": "2026-12-30",
     "sport_key": "soccer_epl",
     "stake_cents": 200,
-    "status": "open"
+    "status": "won"
   },
   {
     "away": "Brighton and Hove Albion",
@@ -978,12 +978,12 @@
     "odds_sim": 2.14,
     "p_kairos": 0.44,
     "p_market": 0.4274,
-    "payout_cents": null,
+    "payout_cents": 0,
     "reasoning": "Aucune valeur à 0,05 ; pari d'apprentissage sur Brighton à Tottenham, où les cinq absents nommés de Spurs pèsent plus que ceux de Brighton, mon information la plus solide.",
     "selection": "2",
-    "settled_date": null,
+    "settled_date": "2026-12-30",
     "sport_key": "soccer_epl",
     "stake_cents": 200,
-    "status": "open"
+    "status": "lost"
   }
 ]

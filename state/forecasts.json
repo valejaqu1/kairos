@@ -5582,7 +5582,7 @@
     "event_id": "7b8e9fbe2e01f6d226912da50200056b",
     "home": "Tottenham Hotspur",
     "note": "Spurs privés de Simons, Odobert, Mudryk, Adarabioyo et Dubravka, Marmoush douteux ; Brighton sans Dunk, Mitoma et Ferguson, donc j'ajoute un point à Brighton.",
-    "outcome": null,
+    "outcome": 1,
     "p_kairos": [
       0.285,
       0.275,
@@ -5598,9 +5598,9 @@
       0.3086,
       0.4732
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.137412,
+    "rps_market": 0.134966,
+    "rps_model": 0.135765,
     "sources": [
       "sports-mole"
     ],
@@ -5614,7 +5614,7 @@
     "event_id": "11f8dde7b5944d106be79aee8c88f4db",
     "home": "Hull City",
     "note": "Hull amputé de Coyle, Targett, McBurnie, Morita et de deux suspendus ; Leeds seulement sans Aaronson et Joseph, Stach et Gudmundsson douteux.",
-    "outcome": null,
+    "outcome": 2,
     "p_kairos": [
       0.2,
       0.26,
@@ -5630,9 +5630,9 @@
       0.3328,
       0.2251
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.1258,
+    "rps_market": 0.135448,
+    "rps_model": 0.397961,
     "sources": [
       "sports-mole"
     ],
@@ -5646,7 +5646,7 @@
     "event_id": "bcbe960e6a5b39536305f784e72be6c9",
     "home": "Everton",
     "note": "Seul Kovacic manque à City, Norgaard à Everton : rien de solide pour quitter le marché.",
-    "outcome": null,
+    "outcome": 1,
     "p_kairos": [
       0.18,
       0.22,
@@ -5662,9 +5662,9 @@
       0.2618,
       0.5414
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.1962,
+    "rps_market": 0.200788,
+    "rps_model": 0.165922,
     "sources": [
       "sports-mole"
     ],
