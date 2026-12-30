@@ -988,7 +988,7 @@
   },
   {
     "away": "Bournemouth",
-    "closing_odds": null,
+    "closing_odds": 2.05,
     "commence_time": "2026-12-30T19:30:00Z",
     "date": "2026-12-30",
     "event_id": "614e16c3fea8e90c03ccb61f5f66eea7",
