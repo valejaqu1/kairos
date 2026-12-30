@@ -985,5 +985,26 @@
     "sport_key": "soccer_epl",
     "stake_cents": 200,
     "status": "lost"
+  },
+  {
+    "away": "Bournemouth",
+    "closing_odds": null,
+    "commence_time": "2026-12-30T19:30:00Z",
+    "date": "2026-12-30",
+    "event_id": "614e16c3fea8e90c03ccb61f5f66eea7",
+    "home": "Crystal Palace",
+    "id": "2026-12-30-614e16c3fea8e90c03ccb61f5f66eea7-2",
+    "kind": "apprentissage",
+    "odds_median": 1.96,
+    "odds_sim": 1.86,
+    "p_kairos": 0.51,
+    "p_market": 0.4922,
+    "payout_cents": null,
+    "reasoning": "Aucune valeur à 0,05 ; pari d'apprentissage sur Bournemouth à Crystal Palace, où les huit absents de Palace (dont Mateta et Sarr) pèsent plus que Truffert et deux blessés côté Bournemouth, mon information la plus solide.",
+    "selection": "2",
+    "settled_date": null,
+    "sport_key": "soccer_epl",
+    "stake_cents": 200,
+    "status": "open"
   }
 ]

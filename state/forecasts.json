@@ -5766,5 +5766,133 @@
     ],
     "sport_key": "soccer_epl",
     "void": false
+  },
+  {
+    "away": "Arsenal",
+    "commence_time": "2026-12-30T19:30:00Z",
+    "date": "2026-12-30",
+    "event_id": "dd26c58d8d16d61459d2f466db206ed5",
+    "home": "Fulham",
+    "note": "Fulham sans Sessegnon, Bobb, King ; Arsenal avec Saka douteux et Lewis-Skelly incertain : les deux côtés s'équilibrent, je reste au marché.",
+    "outcome": null,
+    "p_kairos": [
+      0.14,
+      0.22,
+      0.64
+    ],
+    "p_market": [
+      0.1398,
+      0.2185,
+      0.6416
+    ],
+    "p_model": [
+      0.136,
+      0.2716,
+      0.5924
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "sports-mole"
+    ],
+    "sport_key": "soccer_epl",
+    "void": false
+  },
+  {
+    "away": "Bournemouth",
+    "commence_time": "2026-12-30T19:30:00Z",
+    "date": "2026-12-30",
+    "event_id": "614e16c3fea8e90c03ccb61f5f66eea7",
+    "home": "Crystal Palace",
+    "note": "Palace privé de Mateta, Sarr, Riad, Chilwell et quatre autres, Bournemouth seulement sans Truffert (suspendu), Sanchez et Toth : j'ajoute deux points à Bournemouth.",
+    "outcome": null,
+    "p_kairos": [
+      0.24,
+      0.25,
+      0.51
+    ],
+    "p_market": [
+      0.2557,
+      0.2521,
+      0.4922
+    ],
+    "p_model": [
+      0.2992,
+      0.273,
+      0.4279
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "sports-mole"
+    ],
+    "sport_key": "soccer_epl",
+    "void": false
+  },
+  {
+    "away": "Brentford",
+    "commence_time": "2026-12-30T19:30:00Z",
+    "date": "2026-12-30",
+    "event_id": "59173e89b34c91bdb63264dfe7bc8d44",
+    "home": "Coventry City",
+    "note": "Coventry sans Awoniyi, Wright, Eccles et Yirenkyi (suspendu), Brentford sans Collins, Hickey, Wilson, Schuster et Henry : absences des deux côtés, je reste presque au marché.",
+    "outcome": null,
+    "p_kairos": [
+      0.2,
+      0.23,
+      0.57
+    ],
+    "p_market": [
+      0.2078,
+      0.2314,
+      0.5607
+    ],
+    "p_model": [
+      0.1551,
+      0.2179,
+      0.627
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "sports-mole"
+    ],
+    "sport_key": "soccer_epl",
+    "void": false
+  },
+  {
+    "away": "Nottingham Forest",
+    "commence_time": "2026-12-30T19:30:00Z",
+    "date": "2026-12-30",
+    "event_id": "7173e037440dfe4d2677523af25d7a9c",
+    "home": "Newcastle United",
+    "note": "Newcastle sans Livramento et Jaouen, Thiaw douteux, Wissa revient ; Forest sans Wood, Munoz incertain : rien de net pour quitter le marché.",
+    "outcome": null,
+    "p_kairos": [
+      0.47,
+      0.27,
+      0.26
+    ],
+    "p_market": [
+      0.47,
+      0.2681,
+      0.2619
+    ],
+    "p_model": [
+      0.4562,
+      0.2881,
+      0.2557
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "sports-mole"
+    ],
+    "sport_key": "soccer_epl",
+    "void": false
   }
 ]
