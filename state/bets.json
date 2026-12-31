@@ -1006,5 +1006,26 @@
     "sport_key": "soccer_epl",
     "stake_cents": 200,
     "status": "won"
+  },
+  {
+    "away": "Everton",
+    "closing_odds": null,
+    "commence_time": "2027-01-01T20:00:00Z",
+    "date": "2026-12-31",
+    "event_id": "13207f9928ae7f8b9c7649a7cd22d9db",
+    "home": "Leeds United",
+    "id": "2026-12-31-13207f9928ae7f8b9c7649a7cd22d9db-1",
+    "kind": "apprentissage",
+    "odds_median": 1.79,
+    "odds_sim": 1.7,
+    "p_kairos": 0.55,
+    "p_market": 0.5411,
+    "payout_cents": null,
+    "reasoning": "Pas de valeur à 0,05 ; pari d'apprentissage sur Leeds, où les absences sont légères des deux côtés et mon écart avec le marché reste mince.",
+    "selection": "1",
+    "settled_date": null,
+    "sport_key": "soccer_epl",
+    "stake_cents": 200,
+    "status": "open"
   }
 ]
