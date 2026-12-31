@@ -5678,7 +5678,7 @@
     "event_id": "f75d58e41afc77de7f5e1fbf892a579d",
     "home": "Manchester United",
     "note": "United sans Sesko, Yoro, De Ligt ni Ugarte et Cunha, Dorgu, Martinez incertains ; je retire un point au favori, sans info sur Sunderland.",
-    "outcome": null,
+    "outcome": 0,
     "p_kairos": [
       0.61,
       0.22,
@@ -5694,9 +5694,9 @@
       0.2665,
       0.2236
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.0905,
+    "rps_market": 0.084319,
+    "rps_model": 0.145026,
     "sources": [
       "sports-mole"
     ],
@@ -5710,7 +5710,7 @@
     "event_id": "9c2249676e25040a6e28e430b8067ed3",
     "home": "Ipswich Town",
     "note": "Chelsea sans James, Hato ni Emegha et Joao Pedro en test, Colwill revient ; rien sur Ipswich, je recule d'un point.",
-    "outcome": null,
+    "outcome": 2,
     "p_kairos": [
       0.19,
       0.22,
@@ -5726,9 +5726,9 @@
       0.2198,
       0.577
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.1021,
+    "rps_market": 0.092856,
+    "rps_model": 0.11011,
     "sources": [
       "sports-mole"
     ],
@@ -5742,7 +5742,7 @@
     "event_id": "3a22512dccf13c475e6592e80fc898e3",
     "home": "Aston Villa",
     "note": "Van Dijk douteux mais Araujo revient côté Liverpool, rien lu sur Villa : je reste au marché.",
-    "outcome": null,
+    "outcome": 2,
     "p_kairos": [
       0.38,
       0.24,
@@ -5758,9 +5758,9 @@
       0.2708,
       0.3075
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.2644,
+    "rps_market": 0.260574,
+    "rps_model": 0.328694,
     "sources": [
       "sports-mole"
     ],
@@ -5774,7 +5774,7 @@
     "event_id": "dd26c58d8d16d61459d2f466db206ed5",
     "home": "Fulham",
     "note": "Fulham sans Sessegnon, Bobb, King ; Arsenal avec Saka douteux et Lewis-Skelly incertain : les deux côtés s'équilibrent, je reste au marché.",
-    "outcome": null,
+    "outcome": 2,
     "p_kairos": [
       0.14,
       0.22,
@@ -5790,9 +5790,9 @@
       0.2716,
       0.5924
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.0746,
+    "rps_market": 0.073961,
+    "rps_model": 0.092317,
     "sources": [
       "sports-mole"
     ],
@@ -5806,7 +5806,7 @@
     "event_id": "614e16c3fea8e90c03ccb61f5f66eea7",
     "home": "Crystal Palace",
     "note": "Palace privé de Mateta, Sarr, Riad, Chilwell et quatre autres, Bournemouth seulement sans Truffert (suspendu), Sanchez et Toth : j'ajoute deux points à Bournemouth.",
-    "outcome": null,
+    "outcome": 2,
     "p_kairos": [
       0.24,
       0.25,
@@ -5822,9 +5822,9 @@
       0.273,
       0.4279
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.14885,
+    "rps_market": 0.161622,
+    "rps_model": 0.208467,
     "sources": [
       "sports-mole"
     ],
@@ -5838,7 +5838,7 @@
     "event_id": "59173e89b34c91bdb63264dfe7bc8d44",
     "home": "Coventry City",
     "note": "Coventry sans Awoniyi, Wright, Eccles et Yirenkyi (suspendu), Brentford sans Collins, Hickey, Wilson, Schuster et Henry : absences des deux côtés, je reste presque au marché.",
-    "outcome": null,
+    "outcome": 2,
     "p_kairos": [
       0.2,
       0.23,
@@ -5854,9 +5854,9 @@
       0.2179,
       0.627
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.11245,
+    "rps_market": 0.118039,
+    "rps_model": 0.081593,
     "sources": [
       "sports-mole"
     ],
@@ -5870,7 +5870,7 @@
     "event_id": "7173e037440dfe4d2677523af25d7a9c",
     "home": "Newcastle United",
     "note": "Newcastle sans Livramento et Jaouen, Thiaw douteux, Wissa revient ; Forest sans Wood, Munoz incertain : rien de net pour quitter le marché.",
-    "outcome": null,
+    "outcome": 1,
     "p_kairos": [
       0.47,
       0.27,
@@ -5886,9 +5886,9 @@
       0.2881,
       0.2557
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.14425,
+    "rps_market": 0.144746,
+    "rps_model": 0.13675,
     "sources": [
       "sports-mole"
     ],

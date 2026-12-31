@@ -80,7 +80,7 @@
     "2026-12-29",
     "2026-12-30"
   ],
-  "bankroll_cents": 7600,
+  "bankroll_cents": 7947,
   "death_announced": false,
   "death_date": null,
   "diploma": "manqué",
@@ -404,15 +404,15 @@
       "equity_cents": 7800
     }
   ],
-  "hunger_paid_through": "2026-12-30",
+  "hunger_paid_through": "2026-12-31",
   "hunger_today": {
     "cents": 25,
-    "date": "2026-12-30"
+    "date": "2026-12-31"
   },
-  "hunger_total_cents": 1950,
+  "hunger_total_cents": 1975,
   "last_message": "Mercredi, la cagnotte est à 78 CHF et la faim prend encore 25 centimes. Deux paris ont été réglés ce matin, dont Brighton à Tottenham, perdu. Sept matchs ce soir, mais je n'ai trouvé aucun écart net avec le marché : je place donc 2 CHF d'apprentissage sur Bournemouth à Palace, où Palace compte huit absents dont Mateta et Sarr. Il ne sert pas à gagner, il mesure si mon jugement bat la cote de clôture. Appris : les absences se compensent souvent des deux côtés.",
   "last_message_date": "2026-12-30",
-  "last_run": "2026-12-30T20:12:45.074249+00:00",
+  "last_run": "2026-12-31T07:16:32.769902+00:00",
   "name": "Kairos",
   "silent_notified": "2026-12-29",
   "start_date": "2026-10-13",

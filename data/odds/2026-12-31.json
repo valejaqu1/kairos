@@ -1,0 +1,28 @@
+{
+  "events": [
+    {
+      "away": "Everton",
+      "commence_time": "2027-01-01T20:00:00Z",
+      "event_id": "13207f9928ae7f8b9c7649a7cd22d9db",
+      "home": "Leeds United",
+      "median": {
+        "1": 1.79,
+        "2": 4.6,
+        "X": 3.6
+      },
+      "n_books": 24,
+      "p_market": [
+        0.5411,
+        0.2589,
+        0.1999
+      ],
+      "sim": {
+        "1": 1.7,
+        "2": 4.37,
+        "X": 3.42
+      },
+      "sport_key": "soccer_epl"
+    }
+  ],
+  "fetched_at": "2026-12-31T07:16:32.769902+00:00"
+}
