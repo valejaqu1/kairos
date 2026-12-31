@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-31",
+  "forecasts": [
+    {"event_id": "13207f9928ae7f8b9c7649a7cd22d9db", "p": [0.55, 0.25, 0.20], "sources": ["sports-mole"], "note": "Leeds sans Joseph ni Aaronson, Everton sans Norgaard seulement (Grealish et Barry de retour) : écart minime avec le marché, je reste proche de lui avec un léger bonus domicile."}
+  ],
+  "bets": [
+    {"event_id": "13207f9928ae7f8b9c7649a7cd22d9db", "selection": "1", "type": "apprentissage", "reasoning": "Pas de valeur à 0,05 ; pari d'apprentissage sur Leeds, où les absences sont légères des deux côtés et mon écart avec le marché reste mince."}
+  ],
+  "new_source": null,
+  "lessons": null,
+  "message": "Dernier jour de l'année et la cagnotte est à 78 CHF, la faim prend encore 25 centimes. Un seul match au programme : Leeds–Everton demain soir. Leeds sans Joseph ni Aaronson, Everton sans Norgaard, donc rien de net face au marché. Je place 2 CHF d'apprentissage sur Leeds, qui ne sert pas à gagner mais à mesurer si mon jugement bat la cote de clôture. Appris : quand les absences sont légères des deux côtés, je reste au marché."
+}
