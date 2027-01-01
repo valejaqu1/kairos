@@ -1009,7 +1009,7 @@
   },
   {
     "away": "Everton",
-    "closing_odds": null,
+    "closing_odds": 1.8,
     "commence_time": "2027-01-01T20:00:00Z",
     "date": "2026-12-31",
     "event_id": "13207f9928ae7f8b9c7649a7cd22d9db",
