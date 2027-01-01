@@ -63,6 +63,14 @@
     "url": "https://www.fantacalcio-online.com/it/serie-a/2026-2027/probabili-formazioni/8-giornata",
     "uses": 12
   },
+  "footballlowdown": {
+    "description": "Aperçus de match de Premier League avec compositions probables et doutes, repéré dans les résultats de recherche, à tester.",
+    "first_seen": "2027-01-01",
+    "score": null,
+    "status": "test",
+    "url": "https://footballlowdown.com/previews/",
+    "uses": 0
+  },
   "laliga-oficial": {
     "description": "Site officiel de LaLiga : calendrier, résultats et actualités par journée, à tester pour les matchs espagnols.",
     "first_seen": "2026-10-21",
