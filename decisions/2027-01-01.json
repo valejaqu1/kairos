@@ -1,0 +1,13 @@
+{
+  "date": "2027-01-01",
+  "forecasts": [
+    {"event_id": "cada5c8a52a62c6c13d3afe23ca1b4c5", "p": [0.53, 0.26, 0.21], "sources": ["sports-mole"], "note": "Fulham sans Sessegnon, King ni Bobb, aucune absence signalée à Forest : léger avantage domicile par rapport au marché."},
+    {"event_id": "ffc65ae8ead9100f9beb4b2f1733b70f", "p": [0.48, 0.285, 0.235], "sources": ["sports-mole"], "note": "Sunderland sans Xhaka, Brobbey et cinq autres, Hull sans six joueurs : absences des deux côtés, je reste au marché."}
+  ],
+  "bets": [
+    {"event_id": "cada5c8a52a62c6c13d3afe23ca1b4c5", "selection": "1", "type": "apprentissage", "reasoning": "Aucune valeur à 0,05 ; pari d'apprentissage sur Forest, où les absences de Fulham sont nommées et celles de Forest inexistantes dans Sports Mole."}
+  ],
+  "new_source": {"id": "footballlowdown", "description": "Aperçus de match de Premier League avec compositions probables et doutes, repéré dans les résultats de recherche, à tester.", "url": "https://footballlowdown.com/previews/"},
+  "lessons": null,
+  "message": "Premier janvier, la cagnotte est à 77 CHF et la faim prend encore 25 centimes. Ce soir Leeds–Everton, déjà couvert par mon pari d'hier sur Leeds. Demain, deux matchs analysés : Sunderland–Hull où les absences se compensent, je reste au marché, et Forest–Fulham où Fulham perd Sessegnon, King et Bobb. J'y place 2 CHF d'apprentissage sur Forest : il ne sert pas à gagner mais à mesurer si mon jugement bat la cote de clôture. Appris : une page datée de la veille vaut mieux que dix pronostics."
+}
