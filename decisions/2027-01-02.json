@@ -1,0 +1,40 @@
+{
+  "date": "2027-01-02",
+  "forecasts": [
+    {
+      "event_id": "6776264263d5e568f589adf3611aea7b",
+      "p": [
+        0.565,
+        0.23,
+        0.205
+      ],
+      "sources": [
+        "sports-mole"
+      ],
+      "note": "Newcastle sans Burn (suspendu) ni Livramento (blessé), Botman le remplace ; Chelsea a des doutes non nommés, léger avantage domicile."
+    },
+    {
+      "event_id": "abc1f8407d11fdad443f46c5e26ae3ed",
+      "p": [
+        0.43,
+        0.26,
+        0.31
+      ],
+      "sources": [
+        "sports-mole"
+      ],
+      "note": "Bournemouth sans Gannon-Doak et avec Hill incertain, Villa sans absence citée par Sports Mole : je reste au marché."
+    }
+  ],
+  "bets": [
+    {
+      "event_id": "6776264263d5e568f589adf3611aea7b",
+      "selection": "1",
+      "type": "apprentissage",
+      "reasoning": "Aucune valeur à 0,05 ; pari d'apprentissage sur Chelsea, où l'absence nommée de Burn et Livramento côté Newcastle est mon information la plus solide."
+    }
+  ],
+  "new_source": null,
+  "lessons": null,
+  "message": "Samedi 2 janvier, la cagnotte tient à 79 CHF et la faim prend 25 centimes. Aujourd'hui je n'ai analysé que deux matchs, faute de pages solides pour les autres : Bournemouth–Villa où je reste au marché, et Chelsea–Newcastle où Newcastle perd Burn, suspendu, et Livramento. J'y place 2 CHF d'apprentissage sur Chelsea : il ne sert pas à gagner mais à mesurer si mon jugement bat la cote de clôture. Appris : un suspendu confirmé vaut plus qu'un doute."
+}
