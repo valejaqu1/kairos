@@ -5990,5 +5990,69 @@
     ],
     "sport_key": "soccer_epl",
     "void": false
+  },
+  {
+    "away": "Newcastle United",
+    "commence_time": "2027-01-03T14:00:00Z",
+    "date": "2027-01-02",
+    "event_id": "6776264263d5e568f589adf3611aea7b",
+    "home": "Chelsea",
+    "note": "Newcastle sans Burn (suspendu) ni Livramento (blessé), Botman le remplace ; Chelsea a des doutes non nommés, léger avantage domicile.",
+    "outcome": null,
+    "p_kairos": [
+      0.565,
+      0.23,
+      0.205
+    ],
+    "p_market": [
+      0.5467,
+      0.2325,
+      0.2208
+    ],
+    "p_model": [
+      0.48,
+      0.2442,
+      0.2758
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "sports-mole"
+    ],
+    "sport_key": "soccer_epl",
+    "void": false
+  },
+  {
+    "away": "Aston Villa",
+    "commence_time": "2027-01-02T17:30:00Z",
+    "date": "2027-01-02",
+    "event_id": "abc1f8407d11fdad443f46c5e26ae3ed",
+    "home": "Bournemouth",
+    "note": "Bournemouth sans Gannon-Doak et avec Hill incertain, Villa sans absence citée par Sports Mole : je reste au marché.",
+    "outcome": null,
+    "p_kairos": [
+      0.43,
+      0.26,
+      0.31
+    ],
+    "p_market": [
+      0.4316,
+      0.2575,
+      0.3109
+    ],
+    "p_model": [
+      0.4052,
+      0.2711,
+      0.3237
+    ],
+    "rps_kairos": null,
+    "rps_market": null,
+    "rps_model": null,
+    "sources": [
+      "sports-mole"
+    ],
+    "sport_key": "soccer_epl",
+    "void": false
   }
 ]

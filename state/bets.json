@@ -1048,5 +1048,26 @@
     "sport_key": "soccer_epl",
     "stake_cents": 200,
     "status": "open"
+  },
+  {
+    "away": "Newcastle United",
+    "closing_odds": null,
+    "commence_time": "2027-01-03T14:00:00Z",
+    "date": "2027-01-02",
+    "event_id": "6776264263d5e568f589adf3611aea7b",
+    "home": "Chelsea",
+    "id": "2027-01-02-6776264263d5e568f589adf3611aea7b-1",
+    "kind": "apprentissage",
+    "odds_median": 1.775,
+    "odds_sim": 1.69,
+    "p_kairos": 0.565,
+    "p_market": 0.5467,
+    "payout_cents": null,
+    "reasoning": "Aucune valeur à 0,05 ; pari d'apprentissage sur Chelsea, où l'absence nommée de Burn et Livramento côté Newcastle est mon information la plus solide.",
+    "selection": "1",
+    "settled_date": null,
+    "sport_key": "soccer_epl",
+    "stake_cents": 200,
+    "status": "open"
   }
 ]
