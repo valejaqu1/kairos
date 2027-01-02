@@ -5902,7 +5902,7 @@
     "event_id": "13207f9928ae7f8b9c7649a7cd22d9db",
     "home": "Leeds United",
     "note": "Leeds sans Joseph ni Aaronson, Everton sans Norgaard seulement (Grealish et Barry de retour) : écart minime avec le marché, je reste proche de lui avec un léger bonus domicile.",
-    "outcome": null,
+    "outcome": 0,
     "p_kairos": [
       0.55,
       0.25,
@@ -5918,9 +5918,9 @@
       0.3047,
       0.2094
     ],
-    "rps_kairos": null,
-    "rps_market": null,
-    "rps_model": null,
+    "rps_kairos": 0.12125,
+    "rps_market": 0.125295,
+    "rps_model": 0.154074,
     "sources": [
       "sports-mole"
     ],
